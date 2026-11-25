@@ -1,0 +1,156 @@
+:root {
+    --primary: #10233e;
+    --accent: #245ca8;
+    --background: #f5f6f8;
+    --text: #334155;
+    --white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.header {
+    background: var(--white);
+    border-bottom: 1px solid #ddd;
+}
+
+.header-container {
+    max-width: 1440px;
+    margin: auto;
+    padding: 20px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.logo {
+    color: var(--primary);
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.logo span {
+    display: block;
+    font-size: 12px;
+}
+
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    font-size: 14px;
+}
+
+.nav a:hover,
+.nav a.active {
+    color: var(--accent);
+}
+
+.menu-toggle {
+    display: none;
+}
+
+main {
+    min-height: 75vh;
+}
+
+.hero {
+    background: var(--primary);
+    color: var(--white);
+    padding: 120px 30px;
+}
+
+.hero-content {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 6vw, 72px);
+    margin: 20px 0;
+}
+
+.hero p {
+    line-height: 1.7;
+    max-width: 600px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.btn,
+.btn-outline {
+    display: inline-block;
+    padding: 14px 24px;
+    border-radius: 6px;
+    border: 1px solid var(--white);
+}
+
+.btn {
+    background: var(--accent);
+    border-color: var(--accent);
+}
+
+.page {
+    max-width: 1200px;
+    margin: auto;
+    padding: 60px 24px;
+}
+
+.page h1 {
+    margin-bottom: 20px;
+}
+
+.footer {
+    background: var(--primary);
+    color: var(--white);
+    padding: 40px 30px;
+    line-height: 2;
+}
+
+@media (max-width: 1000px) {
+    .header-container {
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+        background: none;
+        border: none;
+        font-size: 25px;
+        cursor: pointer;
+    }
+
+    .nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .nav.open {
+        display: flex;
+    }
+
+    .hero {
+        padding: 70px 20px;
+    }
+}
