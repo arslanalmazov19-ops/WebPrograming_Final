@@ -12,6 +12,7 @@ const links = [
     { path: '/career', name: 'Карьера' },
     { path: '/projects', name: 'Проекты' },
     { path: '/news', name: 'Новости' },
+    { path: '/interactive', name: 'Интерактив', primary: true },
     { path: '/contacts', name: 'Контакты', primary: true }
 ];
 

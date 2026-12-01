@@ -1,0 +1,80 @@
+import { useRef, useState } from 'react';
+
+export default function TerminalPrompt({ history, onCommand }) {
+    const [value, setValue] = useState('');
+    const inputRef = useRef(null);
+    const position = useRef(null);
+    const draft = useRef('');
+
+    function submit(event) {
+        event.preventDefault();
+        if (!value.trim()) return;
+        onCommand(value);
+        setValue('');
+        position.current = null;
+        inputRef.current?.focus();
+    }
+
+    function recall(event) {
+        if (!history.length || event.nativeEvent.isComposing || event.altKey || event.ctrlKey || event.metaKey) return;
+        if (event.key !== 'ArrowUp' && event.key !== 'ArrowDown') return;
+        event.preventDefault();
+
+        const cursor = position.current ?? history.length;
+        if (cursor === history.length && event.key === 'ArrowUp') draft.current = value;
+        const step = event.key === 'ArrowUp' ? -1 : 1;
+        const next = Math.max(0, Math.min(cursor + step, history.length));
+        if (next === cursor) return;
+        position.current = next === history.length ? null : next;
+        setValue(next === history.length ? draft.current : history[next]);
+    }
+
+    return (
+        <>
+            <form className="terminal-prompt" onSubmit={submit}>
+                <span className="terminal-prefix" aria-hidden="true">se@college:~$</span>
+                <label htmlFor="terminal-command" className="interactive-sr">Команда терминала</label>
+                <input
+                    ref={inputRef}
+                    id="terminal-command"
+                    name="command"
+                    value={value}
+                    onChange={event => setValue(event.target.value)}
+                    onKeyDown={recall}
+                    onBlur={() => { position.current = null; }}
+                    aria-describedby="terminal-keyboard-help"
+                    autoComplete="off"
+                    autoCapitalize="off"
+                    spellCheck={false}
+                    maxLength={160}
+                />
+                <button type="submit" className="terminal-key">Ввод</button>
+            </form>
+            <div className="terminal-history">
+                <p id="terminal-keyboard-help">↑ / ↓ — история команд. Enter — выполнить.</p>
+                <details>
+                    <summary>История команд</summary>
+                    {history.length ? (
+                        <ol>
+                            {history.map((command, index) => (
+                                <li key={index}>
+                                    <button
+                                        type="button"
+                                        className="terminal-key"
+                                        onClick={() => {
+                                            position.current = null;
+                                            setValue(command);
+                                            inputRef.current?.focus();
+                                        }}
+                                    >
+                                        {command}
+                                    </button>
+                                </li>
+                            ))}
+                        </ol>
+                    ) : <p>Команд пока нет.</p>}
+                </details>
+            </div>
+        </>
+    );
+}

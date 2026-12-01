@@ -27,6 +27,7 @@ export default function HomeHero() {
                 <div className="home-actions">
                     <Link className="home-button" to="/contacts">Узнать о поступлении</Link>
                     <Link className="home-button home-button-outline" to="/curriculum">Учебный план</Link>
+                    <Link className="home-button home-button-outline" to="/interactive">IT Challenge и SE Terminal</Link>
                 </div>
             </div>
         </section>
