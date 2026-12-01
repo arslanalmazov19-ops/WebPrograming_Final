@@ -2,6 +2,9 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 
 import Layout from './components/Layout';
 import Home from './pages/Home';
+import About from './pages/About';
+import Curriculum from './pages/Curriculum';
+import Technologies from './pages/Technologies';
 import NotFound from './pages/NotFound';
 
 function Placeholder({ title }) {
@@ -21,14 +24,11 @@ function App() {
 
                     <Route index element={<Home />} />
 
-                    <Route path="about"
-                        element={<Placeholder title="О направлении" />} />
+                    <Route path="about" element={<About />} />
 
-                    <Route path="curriculum"
-                        element={<Placeholder title="Учебный план" />} />
+                    <Route path="curriculum" element={<Curriculum />} />
 
-                    <Route path="technologies"
-                        element={<Placeholder title="Технологии" />} />
+                    <Route path="technologies" element={<Technologies />} />
 
                     <Route path="teachers"
                         element={<Placeholder title="Преподаватели" />} />

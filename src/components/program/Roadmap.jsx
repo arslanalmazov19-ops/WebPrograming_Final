@@ -1,0 +1,83 @@
+import { useId, useRef } from 'react';
+import { useSearchParams } from 'react-router-dom';
+
+export default function Roadmap({ stages }) {
+    const id = useId();
+    const tabList = useRef(null);
+    const [searchParams, setSearchParams] = useSearchParams();
+    const active = stages.find(stage => stage.year === searchParams.get('year')) ?? stages[0];
+
+    function selectYear(year) {
+        if (year === active.year) return;
+        const next = new URLSearchParams(searchParams);
+        next.set('year', year);
+        setSearchParams(next);
+    }
+
+    function handleKeyDown(event, index) {
+        let nextIndex;
+        switch (event.key) {
+            case 'ArrowLeft':
+                nextIndex = (index - 1 + stages.length) % stages.length;
+                break;
+            case 'ArrowRight':
+                nextIndex = (index + 1) % stages.length;
+                break;
+            case 'Home':
+                nextIndex = 0;
+                break;
+            case 'End':
+                nextIndex = stages.length - 1;
+                break;
+            default:
+                return;
+        }
+        event.preventDefault();
+        tabList.current.children[nextIndex].focus();
+        selectYear(stages[nextIndex].year);
+    }
+
+    return (
+        <div className="roadmap">
+            <div className="roadmap-tabs" role="tablist" aria-label="Курс обучения" ref={tabList}>
+                {stages.map(({ year }, index) => (
+                    <button
+                        type="button"
+                        role="tab"
+                        id={id + '-tab-' + year}
+                        key={year}
+                        aria-controls={id + '-panel-' + year}
+                        aria-selected={year === active.year}
+                        tabIndex={year === active.year ? 0 : -1}
+                        onClick={() => selectYear(year)}
+                        onKeyDown={event => handleKeyDown(event, index)}
+                    >
+                        {year} курс
+                    </button>
+                ))}
+            </div>
+            {stages.map(({ year, title, summary, milestones }) => (
+                <div
+                    className="roadmap-panel"
+                    key={year}
+                    role="tabpanel"
+                    id={id + '-panel-' + year}
+                    aria-labelledby={id + '-tab-' + year}
+                    hidden={year !== active.year}
+                    tabIndex={0}
+                >
+                    <h2>{title}</h2>
+                    <p>{summary}</p>
+                    <ol className="roadmap-milestones">
+                        {milestones.map(milestone => (
+                            <li key={milestone.title}>
+                                <h3>{milestone.title}</h3>
+                                <p>{milestone.description}</p>
+                            </li>
+                        ))}
+                    </ol>
+                </div>
+            ))}
+        </div>
+    );
+}
