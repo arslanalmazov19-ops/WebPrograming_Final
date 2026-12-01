@@ -12,7 +12,7 @@ function Layout() {
     useEffect(() => {
         const main = mainRef.current;
         const heading = main.querySelector('h1')?.textContent;
-        document.title = heading && heading !== 'Software Engineering'
+        document.title = pathname !== '/' && heading
             ? heading + ' | Software Engineering'
             : 'Software Engineering | Engineering College';
 

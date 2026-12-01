@@ -1,0 +1,207 @@
+.program-page {
+    --program-tint: #edf4fc;
+    width: min(100% - 2 * var(--page-gutter), var(--content-width));
+    margin-inline: auto;
+    padding-block: clamp(18px, 4vw, 48px) clamp(48px, 8vw, 96px);
+}
+
+.program-intro {
+    padding: clamp(24px, 6vw, 72px);
+    border: 1px solid var(--secondary);
+    border-radius: clamp(18px, 3vw, 34px);
+    background:
+        linear-gradient(90deg, var(--program-tint) 22%, transparent 100%),
+        repeating-linear-gradient(90deg, transparent 0 35px, rgb(28 60 113 / 9%) 35px 36px),
+        repeating-linear-gradient(0deg, transparent 0 35px, rgb(28 60 113 / 9%) 35px 36px),
+        var(--program-tint);
+}
+
+.program-page h1,
+.program-page h2,
+.program-page h3 {
+    color: var(--primary);
+    overflow-wrap: anywhere;
+}
+
+.program-intro h1 {
+    font-size: clamp(2.1rem, 7vw, 5.25rem);
+    font-weight: 780;
+    letter-spacing: -.055em;
+    line-height: 1.03;
+}
+
+.program-intro p {
+    max-width: 58ch;
+    margin-top: 20px;
+    font-size: clamp(1rem, 2vw, 1.25rem);
+    line-height: 1.55;
+}
+
+.program-section,
+.roadmap {
+    margin-top: clamp(28px, 5vw, 58px);
+}
+
+.program-section h2,
+.roadmap-panel h2 {
+    font-size: clamp(1.45rem, 3.4vw, 2.6rem);
+    letter-spacing: -.035em;
+    line-height: 1.12;
+}
+
+.program-section-note,
+.roadmap-panel > p {
+    margin-top: 10px;
+    line-height: 1.55;
+}
+
+.program-topics {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 clamp(16px, 4vw, 48px);
+    margin-top: 20px;
+    list-style: none;
+}
+
+.program-topic {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-content: start;
+    gap: clamp(10px, 2vw, 20px);
+    padding-block: clamp(14px, 2.5vw, 24px);
+    border-top: 1px solid var(--secondary);
+}
+
+.program-topic-icon {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    background: var(--program-tint);
+    color: var(--accent);
+}
+
+.program-topic h3,
+.roadmap-milestones h3 {
+    font-size: clamp(1.05rem, 2vw, 1.3rem);
+    line-height: 1.3;
+}
+
+.program-topic p,
+.roadmap-milestones p {
+    margin-top: 6px;
+    line-height: 1.55;
+    overflow-wrap: anywhere;
+}
+
+.program-notice {
+    margin-top: 24px;
+    padding: 14px 18px;
+    border-left: 3px solid var(--accent);
+    background: var(--program-tint);
+    line-height: 1.55;
+}
+
+.program-notice strong {
+    color: var(--primary);
+}
+
+.roadmap-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(6px, 2vw, 16px);
+    margin-bottom: 16px;
+}
+
+.roadmap-tabs button {
+    min-height: 48px;
+    padding: 8px;
+    border: 1px solid var(--primary);
+    border-radius: 8px;
+    background: var(--white);
+    color: var(--primary);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.roadmap-tabs button:hover {
+    background: var(--program-tint);
+}
+
+.roadmap-tabs button[aria-selected="true"] {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--white);
+}
+
+.roadmap-panel {
+    padding: clamp(18px, 4vw, 40px);
+    border: 1px solid var(--secondary);
+    border-radius: 16px;
+}
+
+.roadmap-milestones {
+    display: grid;
+    gap: 20px;
+    margin-top: 24px;
+    margin-left: .65em;
+    padding-inline-start: 1.65em;
+    border-inline-start: 2px solid var(--secondary);
+}
+
+.roadmap-milestones li {
+    padding-inline-start: .35em;
+}
+
+.roadmap-milestones li::marker {
+    color: var(--primary);
+    font-weight: 750;
+}
+
+.program-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    margin-top: 24px;
+    padding: 10px 18px;
+    border-radius: 8px;
+    background: var(--accent);
+    color: var(--white);
+    font-weight: 700;
+}
+
+.program-link:hover {
+    background: var(--primary);
+}
+
+@keyframes program-enter {
+    from { transform: translateY(8px); }
+    to { transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .program-intro > *,
+    .roadmap-panel:not([hidden]):not(:focus-within) > * {
+        animation: program-enter 320ms ease-out both;
+    }
+
+    .program-link,
+    .roadmap-tabs button {
+        transition: transform 160ms ease;
+    }
+
+    @media (hover: hover) {
+        .program-link:hover,
+        .roadmap-tabs button:hover {
+            transform: translateY(-2px);
+        }
+    }
+}
+
+@media (width <= 620px) {
+    .program-topics {
+        grid-template-columns: 1fr;
+    }
+}
