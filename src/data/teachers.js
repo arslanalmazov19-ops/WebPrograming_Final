@@ -1,2 +1,2 @@
-/** @type {Array<import('./contentTypes').ProfileEntry>} */
+/** @type {import('./contentTypes').TeacherEntry[]} */
 export const teachers = [];

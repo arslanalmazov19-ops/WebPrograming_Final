@@ -1,5 +1,4 @@
 export interface ContentImage {
-    // Use a URL under /images/, such as /images/projects/<filename>.
     src: string;
     alt: string;
     width: number;
@@ -20,4 +19,23 @@ export interface ProfileEntry {
     name: string;
     bio: string;
     image?: ContentImage;
+}
+
+export interface TeacherEntry extends ProfileEntry {
+    subjects: string[];
+}
+
+export interface ProjectEntry extends PreviewEntry {
+    category: string;
+    url?: string;
+}
+
+export interface NewsEntry extends PreviewEntry {
+    category: string;
+    date: string;
+    paragraphs: string[];
+}
+
+export interface OpportunityEntry extends PreviewEntry {
+    url?: string;
 }
