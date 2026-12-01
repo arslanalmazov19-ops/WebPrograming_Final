@@ -46,7 +46,7 @@ export default function Terminal() {
         const id = ++sequence.current;
         setSession(current => ({
             transcript: command === 'clear' ? [] : [...current.transcript.slice(-19), { id, command: raw.trim(), text, demo }],
-            history: [...current.history.slice(-29), raw.trim()],
+            history: [...current.history.slice(-29), { id, command: raw.trim() }],
             announcement: command === 'clear' ? 'Экран очищен.' : demo ? 'Вывод примера: ' + demo.output : text
         }));
     }

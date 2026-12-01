@@ -276,10 +276,18 @@
 
 .college-map-preview,
 .college-map iframe {
-    min-height: 200px;
     width: 100%;
     border: 0;
     border-radius: 10px;
+}
+
+.college-map iframe {
+    display: block;
+    height: clamp(240px, 32vw, 340px);
+}
+
+.college-map-preview {
+    min-height: 200px;
 }
 
 .college-map-preview {

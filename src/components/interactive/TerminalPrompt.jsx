@@ -26,7 +26,7 @@ export default function TerminalPrompt({ history, onCommand }) {
         const next = Math.max(0, Math.min(cursor + step, history.length));
         if (next === cursor) return;
         position.current = next === history.length ? null : next;
-        setValue(next === history.length ? draft.current : history[next]);
+        setValue(next === history.length ? draft.current : history[next].command);
     }
 
     return (
@@ -56,8 +56,8 @@ export default function TerminalPrompt({ history, onCommand }) {
                     <summary>История команд</summary>
                     {history.length ? (
                         <ol>
-                            {history.map((command, index) => (
-                                <li key={index}>
+                            {history.map(({ id, command }) => (
+                                <li key={id}>
                                     <button
                                         type="button"
                                         className="terminal-key"
