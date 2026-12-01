@@ -1,12 +1,26 @@
 import { useEffect, useRef } from 'react';
-import { ArrowUpRight, Camera, Code, FolderOpen, GraduationCap } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import { BookOpen, Braces, Database, GitBranch, LayoutTemplate, Server, Workflow } from 'lucide-react';
+import Admissions from '../components/home/Admissions';
+import FeatureList from '../components/home/FeatureList';
+import HomeHero from '../components/home/HomeHero';
+import PreviewSection from '../components/home/PreviewSection';
+import HomeSection from '../components/home/HomeSection';
+import { achievements } from '../data/achievements';
+import { news } from '../data/news';
+import { projects } from '../data/projects';
 import '../styles/home.css';
 
-const sections = [
-    { to: '/curriculum', label: 'Учебный план', Icon: GraduationCap },
-    { to: '/technologies', label: 'Технологии', Icon: Code },
-    { to: '/projects', label: 'Проекты студентов', Icon: FolderOpen }
+const benefits = [
+    { title: 'От идеи к проекту', description: 'Превращай задачу в работающий продукт, который можно показать и обсудить.', Icon: Workflow },
+    { title: 'От интерфейса до сервера', description: 'Разберись, как пользовательский экран, сервер и данные работают вместе.', Icon: Braces },
+    { title: 'Инженерный подход', description: 'Учись объяснять свои решения, проверять код и улучшать результат.', Icon: BookOpen }
+];
+
+const technologies = [
+    { title: 'Фронтенд', description: 'Интерфейсы и взаимодействие с пользователем.', Icon: LayoutTemplate },
+    { title: 'Бэкенд', description: 'Серверная логика и API.', Icon: Server },
+    { title: 'Базы данных', description: 'Хранение, связи и запросы.', Icon: Database },
+    { title: 'Контроль версий', description: 'История изменений и совместная работа над кодом.', Icon: GitBranch }
 ];
 
 function Home() {
@@ -16,10 +30,10 @@ function Home() {
         if (!('IntersectionObserver' in window)) return;
 
         const observer = new IntersectionObserver(entries => {
-            entries.forEach(entry => {
-                if (!entry.isIntersecting) return;
-                entry.target.classList.add('is-visible');
-                observer.unobserve(entry.target);
+            entries.forEach(({ isIntersecting, target }) => {
+                if (!isIntersecting) return;
+                target.classList.add('is-visible');
+                observer.unobserve(target);
             });
         }, { threshold: 0.12 });
 
@@ -29,41 +43,40 @@ function Home() {
 
     return (
         <div className="home" ref={homeRef}>
-            <section className="hero" aria-labelledby="home-title">
-                <div className="hero-content">
-                    <p className="hero-college" lang="en" translate="no">Engineering College</p>
-                    <h1 id="home-title" lang="en" translate="no">Software Engineering</h1>
-                    <p className="hero-description">
-                        Изучай программирование, создавай проекты
-                        и развивай технологии будущего.
-                    </p>
-                    <div className="hero-buttons">
-                        <Link to="/contacts" className="btn">Поступить</Link>
-                        <Link to="/curriculum" className="btn-outline">Учебный план</Link>
-                    </div>
-                </div>
-                <div className="hero-photo home-reveal">
-                    <div className="hero-photo-placeholder">
-                        <Camera size={30} strokeWidth={1.5} aria-hidden="true" />
-                        <span>Место для фотографии студентов</span>
-                    </div>
-                </div>
-            </section>
+            <HomeHero />
 
-            <section className="home-sections" aria-labelledby="home-sections-title">
-                <h2 id="home-sections-title" className="home-reveal">Изучите направление</h2>
-                <ul className="home-sections-list">
-                    {sections.map(({ to, label, Icon }) => (
-                        <li key={to} className="home-reveal">
-                            <Link to={to} className="home-card">
-                                <Icon size={26} strokeWidth={1.6} aria-hidden="true" />
-                                <span>{label}</span>
-                                <ArrowUpRight className="home-card-arrow" size={18} aria-hidden="true" />
-                            </Link>
-                        </li>
-                    ))}
-                </ul>
-            </section>
+            <HomeSection id="benefits" title="Что даёт направление" link={{ to: '/about', label: 'О направлении' }}>
+                <FeatureList items={benefits} />
+            </HomeSection>
+
+            <HomeSection id="technologies" title="Технологии разработки" link={{ to: '/technologies', label: 'Смотреть технологии' }}>
+                <FeatureList items={technologies} compact />
+            </HomeSection>
+
+            <PreviewSection
+                id="projects"
+                title="Проекты студентов"
+                entries={projects}
+                emptyMessage="Проекты пока не опубликованы."
+                link={{ to: '/projects', label: 'Смотреть проекты' }}
+            />
+
+            <PreviewSection
+                id="achievements"
+                title="Достижения студентов"
+                entries={achievements}
+                emptyMessage="Достижения пока не опубликованы."
+            />
+
+            <PreviewSection
+                id="news"
+                title="Новости направления"
+                entries={news}
+                emptyMessage="Новости пока не опубликованы."
+                link={{ to: '/news', label: 'Все новости' }}
+            />
+
+            <Admissions />
         </div>
     );
 }
