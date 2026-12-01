@@ -4,7 +4,7 @@ import { aboutIntro, benefits, graduateSkills } from '../data/about';
 
 export default function About() {
     return (
-        <ProgramPage title="О направлении" description={aboutIntro}>
+        <ProgramPage variant="about" title="О направлении" description={aboutIntro}>
             <ProgramSection id="program-benefits" title="Преимущества направления">
                 <TopicList items={benefits} />
             </ProgramSection>

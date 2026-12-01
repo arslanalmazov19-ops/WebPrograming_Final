@@ -22,6 +22,22 @@ function Layout() {
         if (navigationType !== 'POP') window.scrollTo(0, 0);
     }, [pathname, navigationType]);
 
+    useEffect(() => {
+        if (!('IntersectionObserver' in window)) return;
+
+        const observer = new IntersectionObserver(entries => {
+            for (const entry of entries) {
+                if (!entry.isIntersecting) continue;
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
+            }
+        }, { rootMargin: '0px 0px -30px' });
+        mainRef.current.querySelectorAll(
+            '.home-reveal, .editorial-reveal, .roadmap, .program-section:not(.editorial-reveal .program-section)'
+        ).forEach(section => observer.observe(section));
+        return () => observer.disconnect();
+    }, [pathname]);
+
     function skipToContent(event) {
         event.preventDefault();
         const main = mainRef.current;
@@ -35,7 +51,7 @@ function Layout() {
             <Header />
 
             <main id="main-content" ref={mainRef} tabIndex={-1}>
-                <Outlet />
+                <div className="route-content" key={pathname}><Outlet /></div>
             </main>
 
             <Footer />

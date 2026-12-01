@@ -4,7 +4,7 @@ import { technologyGroups } from '../data/technologies';
 
 export default function Technologies() {
     return (
-        <ProgramPage
+        <ProgramPage variant="technologies"
             title="Технологии"
             description="Примеры языков и инструментов для разных задач разработки: от интерфейсов и серверов до работы с данными и тестирования."
         >

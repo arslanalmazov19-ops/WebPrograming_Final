@@ -11,11 +11,11 @@ function newsRoute(id) {
 
 export default function News() {
     return (
-        <EditorialPage title="Новости" description="Объявления, события и публикации о направлении Software Engineering.">
+        <EditorialPage variant="news" title="Новости" description="Объявления, события и публикации о направлении Software Engineering.">
             <div className="editorial-reveal">
                 <ProgramSection id="news-list" title="Все публикации">
                     <CategoryEntries
-                        entries={latestNews}
+                        entries={latestNews} kind="news"
                         categories={newsCategories}
                         allLabel="Все категории"
                         emptyMessage="Новости пока не опубликованы."

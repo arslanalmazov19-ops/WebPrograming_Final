@@ -2,7 +2,7 @@ import { useId } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { EntryList } from './ContentLists';
 
-export default function CategoryEntries({ entries, categories, allLabel, emptyMessage, getRoute, layout }) {
+export default function CategoryEntries({ entries, categories, allLabel, emptyMessage, getRoute, layout, kind }) {
     const controlId = useId();
     const [params, setParams] = useSearchParams();
     const requested = params.get('category');
@@ -32,6 +32,7 @@ export default function CategoryEntries({ entries, categories, allLabel, emptyMe
                 emptyMessage={entries.length && selected ? 'В этой категории пока нет записей.' : emptyMessage}
                 getRoute={getRoute}
                 layout={layout}
+                kind={entries.length && selected && !visible.length ? undefined : kind}
             />
         </>
     );

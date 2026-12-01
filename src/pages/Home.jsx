@@ -1,4 +1,3 @@
-import { useEffect, useRef } from 'react';
 import { BookOpen, Braces, Database, GitBranch, LayoutTemplate, Server, Workflow } from 'lucide-react';
 import Admissions from '../components/home/Admissions';
 import FeatureList from '../components/home/FeatureList';
@@ -24,57 +23,42 @@ const technologies = [
 ];
 
 function Home() {
-    const homeRef = useRef(null);
-
-    useEffect(() => {
-        if (!('IntersectionObserver' in window)) return;
-
-        const observer = new IntersectionObserver(entries => {
-            entries.forEach(({ isIntersecting, target }) => {
-                if (!isIntersecting) return;
-                target.classList.add('is-visible');
-                observer.unobserve(target);
-            });
-        }, { threshold: 0.12 });
-
-        homeRef.current.querySelectorAll('.home-reveal').forEach(element => observer.observe(element));
-        return () => observer.disconnect();
-    }, []);
-
     return (
-        <div className="home" ref={homeRef}>
+        <div className="home">
             <HomeHero />
 
             <HomeSection id="benefits" title="Что даёт направление" link={{ to: '/about', label: 'О направлении' }}>
                 <FeatureList items={benefits} />
             </HomeSection>
 
-            <HomeSection id="technologies" title="Технологии разработки" link={{ to: '/technologies', label: 'Смотреть технологии' }}>
+            <HomeSection id="technologies" tone="dark" title="Технологии разработки" link={{ to: '/technologies', label: 'Смотреть технологии' }}>
                 <FeatureList items={technologies} compact />
             </HomeSection>
 
-            <PreviewSection
-                id="projects"
-                title="Проекты студентов"
-                entries={projects}
-                emptyMessage="Проекты пока не опубликованы."
-                link={{ to: '/projects', label: 'Смотреть проекты' }}
-            />
+            <div className="home-shell home-showcase">
+                <PreviewSection
+                    id="projects" kind="project"
+                    title="Проекты студентов"
+                    entries={projects}
+                    emptyMessage="Проекты пока не опубликованы."
+                    link={{ to: '/projects', label: 'Смотреть проекты' }}
+                />
 
-            <PreviewSection
-                id="achievements"
-                title="Достижения студентов"
-                entries={achievements}
-                emptyMessage="Достижения пока не опубликованы."
-            />
+                <PreviewSection
+                    id="achievements" kind="achievement"
+                    title="Достижения студентов"
+                    entries={achievements}
+                    emptyMessage="Достижения пока не опубликованы."
+                />
 
-            <PreviewSection
-                id="news"
-                title="Новости направления"
-                entries={news}
-                emptyMessage="Новости пока не опубликованы."
-                link={{ to: '/news', label: 'Все новости' }}
-            />
+                <PreviewSection
+                    id="news" kind="news"
+                    title="Новости направления"
+                    entries={news}
+                    emptyMessage="Новости пока не опубликованы."
+                    link={{ to: '/news', label: 'Все новости' }}
+                />
+            </div>
 
             <Admissions />
         </div>

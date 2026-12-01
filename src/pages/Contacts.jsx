@@ -6,7 +6,7 @@ import { contacts, questions } from '../data/contacts';
 
 export default function Contacts() {
     return (
-        <EditorialPage title="Контакты" description="Свяжись с колледжем, чтобы задать вопрос о направлении или поступлении.">
+        <EditorialPage variant="contacts" title="Контакты" description="Свяжись с колледжем, чтобы задать вопрос о направлении или поступлении.">
             <div className="contact-layout editorial-reveal">
                 <div>
                     <ProgramSection id="contact-details" title="Связаться с колледжем">

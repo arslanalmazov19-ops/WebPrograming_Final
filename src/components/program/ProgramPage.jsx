@@ -1,13 +1,11 @@
 import { Link } from 'react-router-dom';
+import PageIntro from './PageIntro';
 import '../../styles/program.css';
 
-export default function ProgramPage({ title, description, children }) {
+export default function ProgramPage({ title, description, variant, children }) {
     return (
-        <div className="program-page">
-            <header className="program-intro">
-                <h1>{title}</h1>
-                <p>{description}</p>
-            </header>
+        <div className={'program-page program-page-' + (variant ?? 'article')}>
+            <PageIntro title={title} description={description} variant={variant} />
             {children}
         </div>
     );

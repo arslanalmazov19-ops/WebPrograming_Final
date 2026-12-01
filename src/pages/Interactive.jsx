@@ -6,7 +6,7 @@ import '../styles/interactive.css';
 
 export default function Interactive() {
     return (
-        <ProgramPage
+        <ProgramPage variant="interactive"
             title="Интерактив"
             description="Проверь основы программирования в тесте из восьми вопросов и посмотри, как выглядят небольшие программы на Java, Python и JavaScript."
         >

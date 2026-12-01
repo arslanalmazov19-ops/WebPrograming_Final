@@ -5,7 +5,7 @@ import { careerRoles, careerSkills, internships, partners } from '../data/career
 
 export default function Career() {
     return (
-        <EditorialPage
+        <EditorialPage variant="career"
             title="Карьера"
             description="В разработке можно начать с интерфейсов, серверной логики или тестирования. Сравни задачи и навыки для этих ролей."
         >

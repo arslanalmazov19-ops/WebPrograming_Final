@@ -1,5 +1,5 @@
-import { UserRound } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import ContentPlaceholder, { PlaceholderArtwork } from './ContentPlaceholder';
 
 const dateFormatter = new Intl.DateTimeFormat('ru-RU', { dateStyle: 'long', timeZone: 'UTC' });
 
@@ -22,8 +22,8 @@ export function ContentDate({ date }) {
     return Number.isFinite(timestamp) ? <time dateTime={date}>{dateFormatter.format(timestamp)}</time> : null;
 }
 
-export function ProfileGrid({ profiles, emptyMessage }) {
-    if (!profiles.length) return <p className="editorial-empty">{emptyMessage}</p>;
+export function ProfileGrid({ profiles, emptyMessage, kind }) {
+    if (!profiles.length) return <ContentPlaceholder kind={kind} message={emptyMessage} />;
 
     return (
         <ul className="profile-grid" role="list">
@@ -31,9 +31,7 @@ export function ProfileGrid({ profiles, emptyMessage }) {
                 <li key={id}>
                     <article className="profile-card">
                         {image ? <ContentImage image={image} className="profile-image" /> : (
-                            <div className="profile-image profile-placeholder" aria-hidden="true">
-                                <UserRound size={42} strokeWidth={1.4} />
-                            </div>
+                            <PlaceholderArtwork className="profile-image" kind={kind} />
                         )}
                         <div className="profile-content">
                             <h3>{name}</h3>
@@ -47,8 +45,10 @@ export function ProfileGrid({ profiles, emptyMessage }) {
     );
 }
 
-export function EntryList({ entries, emptyMessage, categories = [], getRoute, layout = 'grid' }) {
-    if (!entries.length) return <p className="editorial-empty">{emptyMessage}</p>;
+export function EntryList({ entries, emptyMessage, categories = [], getRoute, layout = 'grid', kind }) {
+    if (!entries.length) return kind
+        ? <ContentPlaceholder kind={kind} message={emptyMessage} />
+        : <p className="editorial-empty">{emptyMessage}</p>;
 
     return (
         <ul className={'entry-list entry-list-' + layout} role="list">
@@ -57,7 +57,9 @@ export function EntryList({ entries, emptyMessage, categories = [], getRoute, la
                 return (
                     <li key={id}>
                         <article className="entry">
-                            {image ? <ContentImage image={image} className="entry-image" /> : null}
+                            {image
+                                ? <ContentImage image={image} className="entry-image" />
+                                : kind ? <PlaceholderArtwork className="entry-image" kind={kind} /> : null}
                             <div className="entry-text">
                                 {label || date ? (
                                     <p className="entry-meta">

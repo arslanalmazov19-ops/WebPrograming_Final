@@ -147,23 +147,6 @@
     outline-offset: 2px;
 }
 
-.challenge-option:has(:disabled) {
-    cursor: default;
-}
-
-.challenge-option:has(:disabled):not(:checked) {
-    border-color: var(--secondary);
-    background: var(--white);
-}
-
-.challenge-feedback:not(:empty) {
-    margin-top: 14px;
-    padding: 12px;
-    border-inline-start: 3px solid var(--accent);
-    background: #edf4fc;
-    line-height: 1.55;
-}
-
 .interactive-button {
     min-height: 48px;
     margin-top: 16px;

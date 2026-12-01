@@ -1,13 +1,9 @@
-import { Link } from 'react-router-dom';
+import ProgramPage, { ProgramLink } from '../components/program/ProgramPage';
 
-function NotFound() {
+export default function NotFound() {
     return (
-        <section className="page">
-            <h1>404</h1>
-            <p>Страница не найдена.</p>
-            <Link to="/">Вернуться на главную</Link>
-        </section>
+        <ProgramPage variant="not-found" title="404" description="Страница не найдена.">
+            <ProgramLink to="/">Вернуться на главную</ProgramLink>
+        </ProgramPage>
     );
 }
-
-export default NotFound;

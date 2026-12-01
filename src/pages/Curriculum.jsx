@@ -4,7 +4,7 @@ import { curriculum } from '../data/curriculum';
 
 export default function Curriculum() {
     return (
-        <ProgramPage
+        <ProgramPage variant="curriculum"
             title="Учебный план"
             description="Дорожная карта от первых программ до командного проекта. Выбери курс, чтобы посмотреть примеры задач."
         >
