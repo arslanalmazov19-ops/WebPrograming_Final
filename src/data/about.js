@@ -1,15 +1,15 @@
 import { Braces, ClipboardCheck, Code, GitPullRequest, Layers, Workflow } from 'lucide-react';
 
-export const aboutIntro = 'Software Engineering охватывает весь путь программного продукта: от понимания задачи и проектирования до разработки, проверки и сопровождения.';
+export const aboutIntro = 'about.intro';
 
 export const benefits = [
-    { title: 'Работа над реальными задачами', description: 'Практические задания и проекты помогают понять, как применить теорию к конкретной задаче.', Icon: Workflow },
-    { title: 'Целостный взгляд на продукт', description: 'Интерфейс, сервер и данные рассматриваются как связанные части одной системы.', Icon: Layers },
-    { title: 'Качество как часть разработки', description: 'Проверка сценариев, обратная связь и улучшение кода помогают развивать продукт после первой версии.', Icon: ClipboardCheck }
+    { title: 'about.topics.real.title', description: 'about.topics.real.description', Icon: Workflow },
+    { title: 'about.topics.product.title', description: 'about.topics.product.description', Icon: Layers },
+    { title: 'about.topics.quality.title', description: 'about.topics.quality.description', Icon: ClipboardCheck }
 ];
 
 export const graduateSkills = [
-    { title: 'Проектировать решение', description: 'Уточнять требования, разбивать задачу на части и выбирать подход к реализации.', Icon: Braces },
-    { title: 'Разрабатывать и проверять код', description: 'Писать понятный код, воспроизводить ошибки и проверять ключевые сценарии с помощью тестов.', Icon: Code },
-    { title: 'Работать над кодом в команде', description: 'Использовать контроль версий, обсуждать изменения и объяснять технические решения.', Icon: GitPullRequest }
+    { title: 'about.topics.design.title', description: 'about.topics.design.description', Icon: Braces },
+    { title: 'about.topics.code.title', description: 'about.topics.code.description', Icon: Code },
+    { title: 'about.topics.team.title', description: 'about.topics.team.description', Icon: GitPullRequest }
 ];

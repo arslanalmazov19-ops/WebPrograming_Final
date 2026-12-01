@@ -1,19 +1,21 @@
+import { useTranslation } from 'react-i18next';
 import ProgramPage, { ProgramLink } from '../components/program/ProgramPage';
 import Roadmap from '../components/program/Roadmap';
 import { curriculum } from '../data/curriculum';
 
 export default function Curriculum() {
+    const { t } = useTranslation();
     return (
         <ProgramPage variant="curriculum"
-            title="Учебный план"
-            description="Дорожная карта от первых программ до командного проекта. Выбери курс, чтобы посмотреть примеры задач."
+            title={t('nav.curriculum')}
+            description={t('curriculum.description')}
         >
             <p className="program-notice">
-                <strong>Иллюстративная дорожная карта.</strong>{' '}
-                Этапы показывают возможный порядок развития навыков. Официальный учебный план на сайте пока не опубликован.
+                <strong>{t('curriculum.noteTitle')}</strong>{' '}
+                {t('curriculum.note')}
             </p>
             <Roadmap stages={curriculum} />
-            <ProgramLink to="/technologies">Посмотреть языки и инструменты</ProgramLink>
+            <ProgramLink to="/technologies">{t('curriculum.tools')}</ProgramLink>
         </ProgramPage>
     );
 }

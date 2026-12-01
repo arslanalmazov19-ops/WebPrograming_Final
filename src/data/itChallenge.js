@@ -1,67 +1,67 @@
 export const challengeQuestions = [
     {
         id: 'algorithm',
-        topic: 'Основы программирования',
-        prompt: 'Что такое алгоритм?',
-        options: ['Язык программирования', 'Последовательность шагов для решения задачи', 'Место хранения данных', 'Файл с результатом программы'],
+        topic: 'challenge.foundations',
+        prompt: 'challenge.algorithm.prompt',
+        options: ['challenge.algorithm.language', 'challenge.algorithm.steps', 'challenge.algorithm.storage', 'challenge.algorithm.file'],
         correctIndex: 1,
-        explanation: 'Алгоритм описывает порядок действий для решения задачи. Его можно записать словами, схемой или кодом.'
+        explanation: 'challenge.algorithm.explanation'
     },
     {
         id: 'loop',
-        topic: 'Основы программирования',
-        prompt: 'Что выведет этот цикл?',
+        topic: 'challenge.foundations',
+        prompt: 'challenge.loop.prompt',
         code: 'for (let i = 0; i < 3; i++) {\n  console.log(i);\n}',
         options: ['1, 2, 3', '0, 1, 2, 3', '3', '0, 1, 2'],
         correctIndex: 3,
-        explanation: 'Индекс начинается с 0. При i = 3 условие i < 3 становится ложным, поэтому 3 не выводится.'
+        explanation: 'challenge.loop.explanation'
     },
     {
         id: 'java',
         topic: 'Java',
-        prompt: 'Какой тип в Java предназначен для целых чисел?',
+        prompt: 'challenge.java.prompt',
         options: ['int', 'String', 'boolean', 'double'],
         correctIndex: 0,
-        explanation: 'int хранит целые числа. double предназначен для чисел с плавающей точкой, boolean — для логических значений, а String — для текста.'
+        explanation: 'challenge.java.explanation'
     },
     {
         id: 'html',
         topic: 'HTML',
-        prompt: 'Какой HTML-элемент создаёт ссылку на другую страницу?',
+        prompt: 'challenge.html.prompt',
         options: ['<button>', '<p>', '<a>', '<section>'],
         correctIndex: 2,
-        explanation: 'Элемент <a> с атрибутом href создаёт ссылку. href задаёт адрес страницы или другого ресурса.'
+        explanation: 'challenge.html.explanation'
     },
     {
         id: 'css',
         topic: 'CSS',
-        prompt: 'Какое CSS-свойство задаёт внутренний отступ элемента?',
+        prompt: 'challenge.css.prompt',
         options: ['margin', 'padding', 'border', 'gap'],
         correctIndex: 1,
-        explanation: 'padding задаёт расстояние между содержимым элемента и его рамкой. margin задаёт внешний отступ.'
+        explanation: 'challenge.css.explanation'
     },
     {
         id: 'javascript',
         topic: 'JavaScript',
-        prompt: 'Что вернёт выражение 3 === "3"?',
+        prompt: 'challenge.javascript.prompt',
         options: ['true', '3', 'undefined', 'false'],
         correctIndex: 3,
-        explanation: 'Строгое сравнение === учитывает типы значений. Здесь число сравнивается со строкой, поэтому результат — false.'
+        explanation: 'challenge.javascript.explanation'
     },
     {
         id: 'git-status',
         topic: 'Git',
-        prompt: 'Какая команда Git покажет состояние рабочего дерева?',
+        prompt: 'challenge.gitStatus.prompt',
         options: ['git status', 'git log', 'git clone', 'git pull'],
         correctIndex: 0,
-        explanation: 'git status показывает изменения в рабочем дереве, подготовленные к коммиту изменения и неотслеживаемые файлы.'
+        explanation: 'challenge.gitStatus.explanation'
     },
     {
         id: 'git-commit',
         topic: 'Git',
-        prompt: 'Какой командой сохраняют подготовленные изменения в истории Git?',
+        prompt: 'challenge.gitCommit.prompt',
         options: ['git add', 'git diff', 'git commit', 'git branch'],
         correctIndex: 2,
-        explanation: 'git add подготавливает изменения, а git commit записывает подготовленное состояние в историю репозитория.'
+        explanation: 'challenge.gitCommit.explanation'
     }
 ];

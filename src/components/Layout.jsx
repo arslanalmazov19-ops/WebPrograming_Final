@@ -1,20 +1,26 @@
+import { useTranslation } from 'react-i18next';
 import { useEffect, useRef } from 'react';
 import { Outlet, useLocation, useNavigationType } from 'react-router-dom';
 import Header from './Header';
 import Footer from './Footer';
 
 function Layout() {
+    const { t, i18n } = useTranslation();
     const { pathname } = useLocation();
     const navigationType = useNavigationType();
     const lastPath = useRef(pathname);
     const mainRef = useRef(null);
 
     useEffect(() => {
+        const heading = mainRef.current.querySelector('h1')?.textContent;
+        document.documentElement.lang = i18n.resolvedLanguage;
+        document.title = pathname === '/'
+            ? t('common.title')
+            : heading === '404' ? t('notFound.title') : t('common.pageTitle', { page: heading });
+    }, [pathname, t, i18n.resolvedLanguage]);
+
+    useEffect(() => {
         const main = mainRef.current;
-        const heading = main.querySelector('h1')?.textContent;
-        document.title = pathname !== '/' && heading
-            ? heading + ' | Software Engineering'
-            : 'Software Engineering | Engineering College';
 
         if (lastPath.current === pathname) return;
         lastPath.current = pathname;
@@ -47,7 +53,7 @@ function Layout() {
 
     return (
         <>
-            <a className="skip-link" href="#main-content" onClick={skipToContent}>Перейти к содержанию</a>
+            <a className="skip-link" href="#main-content" onClick={skipToContent}>{t('common.skip')}</a>
             <Header />
 
             <main id="main-content" ref={mainRef} tabIndex={-1}>

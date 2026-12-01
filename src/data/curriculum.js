@@ -2,32 +2,32 @@
 export const curriculum = [
     {
         year: '1',
-        title: 'Основы разработки',
-        summary: 'Решать небольшие задачи кодом и самостоятельно проверять результат.',
+        title: 'curriculum.foundations.title',
+        summary: 'curriculum.foundations.summary',
         milestones: [
-            { title: 'Разобрать задачу', description: 'Определить входные данные, ожидаемый результат и пограничные случаи.' },
-            { title: 'Написать программу', description: 'Использовать условия, циклы, функции и коллекции.' },
-            { title: 'Проверить и сохранить решение', description: 'Воспроизвести ошибки, проверить разные входные данные и сохранить изменения в Git.' }
+            { title: 'curriculum.foundations.analyze.title', description: 'curriculum.foundations.analyze.description' },
+            { title: 'curriculum.foundations.write.title', description: 'curriculum.foundations.write.description' },
+            { title: 'curriculum.foundations.verify.title', description: 'curriculum.foundations.verify.description' }
         ]
     },
     {
         year: '2',
-        title: 'Разработка приложений',
-        summary: 'Соединить интерфейс, сервер и базу данных в одном приложении.',
+        title: 'curriculum.applications.title',
+        summary: 'curriculum.applications.summary',
         milestones: [
-            { title: 'Создать интерфейс', description: 'Продумать действия пользователя, состояние приложения и обработку ошибок.' },
-            { title: 'Подключить сервер и данные', description: 'Определить модель данных, спроектировать API и связать его с интерфейсом.' },
-            { title: 'Проверить важные сценарии', description: 'Покрыть тестами ключевую логику и проверить, как части приложения работают вместе.' }
+            { title: 'curriculum.applications.interface.title', description: 'curriculum.applications.interface.description' },
+            { title: 'curriculum.applications.server.title', description: 'curriculum.applications.server.description' },
+            { title: 'curriculum.applications.test.title', description: 'curriculum.applications.test.description' }
         ]
     },
     {
         year: '3',
-        title: 'Командный проект',
-        summary: 'Пройти путь от постановки задачи до демонстрации работающего продукта.',
+        title: 'curriculum.team.title',
+        summary: 'curriculum.team.summary',
         milestones: [
-            { title: 'Спланировать работу', description: 'Согласовать требования, распределить задачи и определить критерии готовности.' },
-            { title: 'Собрать и проверить продукт', description: 'Объединить изменения команды, провести ревью кода и исправить найденные проблемы.' },
-            { title: 'Представить результат', description: 'Подготовить демонстрацию и документацию, собрать обратную связь и наметить улучшения.' }
+            { title: 'curriculum.team.plan.title', description: 'curriculum.team.plan.description' },
+            { title: 'curriculum.team.build.title', description: 'curriculum.team.build.description' },
+            { title: 'curriculum.team.present.title', description: 'curriculum.team.present.description' }
         ]
     }
 ];

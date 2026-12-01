@@ -36,7 +36,7 @@ export default function TypingCode({ source, language }) {
     }, [complete, source]);
 
     return (
-        <div className="terminal-code">
+        <div className="terminal-code" translate="no">
             <p lang="en" translate="no">{language}</p>
             <pre className={complete ? 'terminal-source' : 'terminal-source terminal-source-typing'}>
                 <code className="terminal-source-full">{source}</code>

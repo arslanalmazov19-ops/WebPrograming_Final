@@ -1,18 +1,20 @@
+import { useTranslation } from 'react-i18next';
 import { useEffect, useRef, useState } from 'react';
 
 function QuestionOptions({ question, selected, onSelect }) {
+    const { t } = useTranslation();
     return (
         <fieldset className="challenge-options" aria-labelledby="challenge-question">
-            <legend className="interactive-sr">Варианты ответа</legend>
+            <legend className="interactive-sr">{t('challenge.options')}</legend>
             {question.options.map((option, index) => (
-                <label className="challenge-option" key={option}>
+                <label className="challenge-option" key={question.id + '-' + index}>
                     <input
                         type="radio"
                         name={question.id}
                         checked={selected === index}
                         onChange={() => onSelect(index)}
                     />
-                    <span>{option}</span>
+                    <span>{t(option, { defaultValue: option })}</span>
                 </label>
             ))}
         </fieldset>
@@ -20,28 +22,33 @@ function QuestionOptions({ question, selected, onSelect }) {
 }
 
 function ChallengeResult({ questions, answers, headingRef, onRestart }) {
+    const { t } = useTranslation();
     const score = answers.filter((answer, i) => answer === questions[i].correctIndex).length;
     return (
         <div className="challenge-result">
-            <h3 ref={headingRef} tabIndex={-1}>Результат: {score} из {questions.length}</h3>
+            <h3 ref={headingRef} tabIndex={-1}>{t('challenge.result', { score, total: questions.length })}</h3>
             <details>
-                <summary>Разбор ответов</summary>
+                <summary>{t('challenge.review')}</summary>
                 <ol>
                     {questions.map(({ id, prompt, options, correctIndex, explanation }, i) => (
                         <li key={id}>
-                            <strong>{prompt}</strong>
-                            <p>Твой ответ: {options[answers[i]]}. Правильный ответ: {options[correctIndex]}.</p>
-                            <p>{explanation}</p>
+                            <strong>{t(prompt)}</strong>
+                            <p>{t('challenge.answer', {
+                                selected: t(options[answers[i]], { defaultValue: options[answers[i]] }),
+                                correct: t(options[correctIndex], { defaultValue: options[correctIndex] })
+                            })}</p>
+                            <p>{t(explanation)}</p>
                         </li>
                     ))}
                 </ol>
             </details>
-            <button className="interactive-button" type="button" onClick={onRestart}>Пройти заново</button>
+            <button className="interactive-button" type="button" onClick={onRestart}>{t('challenge.restart')}</button>
         </div>
     );
 }
 
 export default function Challenge({ questions }) {
+    const { t } = useTranslation();
     const [selected, setSelected] = useState(null);
     const [answers, setAnswers] = useState([]);
     const headingRef = useRef(null);
@@ -74,20 +81,20 @@ export default function Challenge({ questions }) {
         <section className="challenge-panel" id="it-challenge" aria-labelledby="challenge-title" tabIndex={-1}>
             <h2 id="challenge-title" lang="en" translate="no">IT Challenge</h2>
             <div className="challenge-progress">
-                <p>{question ? 'Вопрос ' + (index + 1) + ' из ' + questions.length : 'Тест завершён'}</p>
+                <p>{question ? t('challenge.progress', { current: index + 1, total: questions.length }) : t('challenge.complete')}</p>
                 <span>{index} / {questions.length}</span>
-                <progress max={questions.length} value={index} aria-label="Вопросов с ответом" />
+                <progress max={questions.length} value={index} aria-label={t('challenge.answered')} />
             </div>
             {question ? (
                 <form onSubmit={handleSubmit}>
                     <div className="challenge-question">
-                        <p className="challenge-topic">{question.topic}</p>
-                        <h3 id="challenge-question" ref={headingRef} tabIndex={-1}>{question.prompt}</h3>
-                        {question.code ? <pre className="challenge-code"><code>{question.code}</code></pre> : null}
+                        <p className="challenge-topic">{t(question.topic, { defaultValue: question.topic })}</p>
+                        <h3 id="challenge-question" ref={headingRef} tabIndex={-1}>{t(question.prompt)}</h3>
+                        {question.code ? <pre className="challenge-code" translate="no"><code>{question.code}</code></pre> : null}
                     </div>
                     <QuestionOptions key={question.id} question={question} selected={selected} onSelect={setSelected} />
                     <button className="interactive-button" disabled={selected === null} type="submit">
-                        {index === questions.length - 1 ? 'Завершить тест' : 'Следующий вопрос'}
+                        {index === questions.length - 1 ? t('challenge.finish') : t('challenge.next')}
                     </button>
                 </form>
             ) : (

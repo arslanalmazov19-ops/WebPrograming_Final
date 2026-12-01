@@ -17,11 +17,11 @@ export const terminalDemos = new Map([
 ]);
 
 export const terminalHelp = [
-    ['help', 'Показать команды'],
-    ['clear', 'Очистить экран'],
-    ['about', 'О направлении Software Engineering'],
-    ['skills', 'Навыки программной инженерии'],
-    ['run java', 'Показать пример сложения'],
-    ['run python', 'Показать пример цикла'],
-    ['run javascript', 'Показать пример работы с массивом']
+    ['help', 'terminal.help.list'],
+    ['clear', 'terminal.help.clear'],
+    ['about', 'terminal.help.about'],
+    ['skills', 'terminal.help.skills'],
+    ['run java', 'terminal.help.java'],
+    ['run python', 'terminal.help.python'],
+    ['run javascript', 'terminal.help.javascript']
 ];

@@ -4,52 +4,53 @@ import {
     GraduationCap, House, Mail, Newspaper, Terminal, UsersRound
 } from 'lucide-react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
+import LanguageSwitcher from './LanguageSwitcher';
 import '../styles/header.css';
 
 const groups = [
     {
-        title: 'Обучение',
+        title: 'nav.study',
         links: [
-            { path: '/about', name: 'О направлении', description: 'Преимущества и навыки', Icon: GraduationCap, primary: true },
-            { path: '/curriculum', name: 'Учебный план', description: 'Дорожная карта трёх курсов', Icon: BookOpen, primary: true },
-            { path: '/technologies', name: 'Технологии', description: 'Языки и инструменты', Icon: CodeXml },
-            { path: '/teachers', name: 'Преподаватели', description: 'Команда направления', Icon: UsersRound }
+            { path: '/about', name: 'nav.about', description: 'nav.aboutDescription', Icon: GraduationCap, primary: true },
+            { path: '/curriculum', name: 'nav.curriculum', description: 'nav.curriculumDescription', Icon: BookOpen, primary: true },
+            { path: '/technologies', name: 'nav.technologies', description: 'nav.technologiesDescription', Icon: CodeXml },
+            { path: '/teachers', name: 'nav.teachers', description: 'nav.teachersDescription', Icon: UsersRound }
         ]
     },
     {
-        title: 'Практика и карьера',
+        title: 'nav.practice',
         links: [
-            { path: '/projects', name: 'Проекты', description: 'Работы и достижения студентов', Icon: FolderCode },
-            { path: '/career', name: 'Карьера', description: 'Профессии и стажировки', Icon: BriefcaseBusiness },
-            { path: '/interactive', name: 'Интерактив', description: 'Тест и терминал', Icon: Terminal, primary: true }
+            { path: '/projects', name: 'nav.projects', description: 'nav.projectsDescription', Icon: FolderCode },
+            { path: '/career', name: 'nav.career', description: 'nav.careerDescription', Icon: BriefcaseBusiness },
+            { path: '/interactive', name: 'nav.interactive', description: 'nav.interactiveDescription', Icon: Terminal, primary: true }
         ]
     },
     {
-        title: 'Колледж',
+        title: 'nav.college',
         links: [
-            { path: '/', name: 'Главная', description: 'Обзор направления', Icon: House },
-            { path: '/news', name: 'Новости', description: 'События и объявления', Icon: Newspaper },
-            { path: '/contacts', name: 'Контакты', description: 'Адрес, карта и обратная связь', Icon: Mail, primary: true }
+            { path: '/', name: 'nav.home', description: 'nav.homeDescription', Icon: House },
+            { path: '/news', name: 'nav.news', description: 'nav.newsDescription', Icon: Newspaper },
+            { path: '/contacts', name: 'nav.contacts', description: 'nav.contactsDescription', Icon: Mail, primary: true }
         ]
     }
 ];
 
-const primaryLinks = groups.flatMap(group => group.links).filter(link => link.primary).map(({ path, name }) => (
-    <NavLink key={path} to={path}>{name}</NavLink>
-));
+const primaryLinks = groups.flatMap(group => group.links).filter(link => link.primary);
 
 function MenuGroup({ group, onNavigate }) {
+    const { t } = useTranslation();
     return (
         <div className="nav-group">
-            <p className="nav-group-title">{group.title}</p>
+            <p className="nav-group-title">{t(group.title)}</p>
             <ul role="list">
                 {group.links.map(({ path, name, description, Icon }) => (
                     <li key={path}>
                         <NavLink to={path} end={path === '/'} onClick={onNavigate}>
                             <span className="nav-group-icon"><Icon size={19} aria-hidden="true" /></span>
                             <span className="nav-group-copy">
-                                <span>{name}</span>
-                                <small>{description}</small>
+                                <span>{t(name)}</span>
+                                <small>{t(description)}</small>
                             </span>
                             <ArrowUpRight size={14} className="nav-group-arrow" aria-hidden="true" />
                         </NavLink>
@@ -61,6 +62,7 @@ function MenuGroup({ group, onNavigate }) {
 }
 
 function NavigationMenu() {
+    const { t } = useTranslation();
     const [menuOpen, setMenuOpen] = useState(false);
     const menuRef = useRef(null);
     const toggleRef = useRef(null);
@@ -102,9 +104,10 @@ function NavigationMenu() {
                 aria-expanded={menuOpen}
                 onClick={() => setMenuOpen(open => !open)}
             >
-                Меню <ChevronDown size={16} aria-hidden="true" />
+                {t('nav.menu')} <ChevronDown size={16} aria-hidden="true" />
             </button>
             <div className="nav-dropdown" id="header-links" inert={!menuOpen}>
+                <LanguageSwitcher className="language-switcher-menu" />
                 {groups.map(group => <MenuGroup key={group.title} group={group} onNavigate={closeMenu} />)}
             </div>
         </div>
@@ -112,6 +115,7 @@ function NavigationMenu() {
 }
 
 export default function Header() {
+    const { t } = useTranslation();
     const { key } = useLocation();
 
     return (
@@ -121,8 +125,11 @@ export default function Header() {
                     <span className="logo-mark">E|C</span>
                     <span>Engineering College</span>
                 </Link>
-                <nav className="nav" aria-label="Основная навигация">
-                    <div className="nav-primary">{primaryLinks}</div>
+                <nav className="nav" aria-label={t('nav.label')}>
+                    <div className="nav-primary">
+                        {primaryLinks.map(({ path, name }) => <NavLink key={path} to={path}>{t(name)}</NavLink>)}
+                    </div>
+                    <LanguageSwitcher className="language-switcher-header" />
                     <NavigationMenu key={key} />
                 </nav>
             </div>

@@ -3,22 +3,22 @@ import { Braces, Code, Database, FlaskConical, GitBranch, Layers, Server, Termin
 export const technologyGroups = [
     {
         id: 'languages',
-        title: 'Языки программирования и запросов',
+        title: 'technologies.languages',
         items: [
-            { title: 'JavaScript', description: 'Добавляет интерактивность в веб-интерфейсы и используется в серверной разработке.', Icon: Braces },
-            { title: 'TypeScript', description: 'Дополняет JavaScript проверкой типов и помогает выявлять ошибки в коде до запуска.', Icon: Code },
-            { title: 'Python', description: 'Подходит для автоматизации, серверных приложений и обработки данных.', Icon: Terminal },
-            { title: 'SQL', description: 'Позволяет выбирать, объединять и изменять данные в реляционных базах.', Icon: Database }
+            { title: 'JavaScript', description: 'technologies.javascript', Icon: Braces },
+            { title: 'TypeScript', description: 'technologies.typescript', Icon: Code },
+            { title: 'Python', description: 'technologies.python', Icon: Terminal },
+            { title: 'SQL', description: 'technologies.sql', Icon: Database }
         ]
     },
     {
         id: 'tools',
-        title: 'Библиотеки и инструменты',
+        title: 'technologies.tools',
         items: [
-            { title: 'React', description: 'Библиотека для сборки интерфейсов из переиспользуемых компонентов.', Icon: Layers },
-            { title: 'Node.js', description: 'Среда для запуска JavaScript вне браузера, например для API и инструментов разработки.', Icon: Server },
-            { title: 'Git', description: 'Хранит историю изменений и помогает объединять работу нескольких разработчиков.', Icon: GitBranch },
-            { title: 'Vitest', description: 'Запускает автоматические тесты JavaScript и TypeScript.', Icon: FlaskConical }
+            { title: 'React', description: 'technologies.react', Icon: Layers },
+            { title: 'Node.js', description: 'technologies.node', Icon: Server },
+            { title: 'Git', description: 'technologies.git', Icon: GitBranch },
+            { title: 'Vitest', description: 'technologies.vitest', Icon: FlaskConical }
         ]
     }
 ];

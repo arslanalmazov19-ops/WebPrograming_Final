@@ -1,36 +1,45 @@
 import { useEffect, useRef, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { Terminal as TerminalIcon } from 'lucide-react';
 import TerminalPrompt from './TerminalPrompt';
 import TypingCode from './TypingCode';
 import { terminalDemos, terminalHelp } from '../../data/terminalDemos';
 
 const replies = new Map([
-    ['help', terminalHelp.map(([command, description]) => command + ' — ' + description).join('\n')],
-    ['about', 'Software Engineering — проектирование, разработка, тестирование и сопровождение программных продуктов.'],
-    ['skills', 'Алгоритмы, программирование, тестирование, Git и командная работа.']
+    ['about', 'terminal.about'],
+    ['skills', 'terminal.skills']
 ]);
 
 const quickCommands = ['help', ...terminalDemos.keys()];
-const initialTranscript = [{ id: 0, text: 'Введи help, чтобы увидеть доступные команды.' }];
+const initialTranscript = [{ id: 0, reply: 'terminal.welcome' }];
 
-function TerminalEntry({ entry, latest }) {
+function renderReply(entry, t) {
+    if (entry.demo) return t('terminal.result') + ' ' + entry.demo.output;
+    if (entry.reply === 'help') {
+        return terminalHelp.map(([command, description]) => command + ' — ' + t(description)).join('\n');
+    }
+    return t(entry.reply);
+}
+
+function TerminalEntry({ entry, latest, t }) {
     return (
         <li className="terminal-entry">
-            {entry.command ? <p className="terminal-echo"><span aria-hidden="true">$ </span>{entry.command}</p> : null}
+            {entry.command ? <p className="terminal-echo" translate="no"><span aria-hidden="true">$ </span>{entry.command}</p> : null}
             {entry.demo ? (
                 <>
                     {latest
                         ? <TypingCode source={entry.demo.source} language={entry.demo.language} />
-                        : <div className="terminal-code"><p lang="en" translate="no">{entry.demo.language}</p><pre><code>{entry.demo.source}</code></pre></div>}
-                    <p className="terminal-result">Вывод примера: <span>{entry.demo.output}</span></p>
+                        : <div className="terminal-code" translate="no"><p lang="en">{entry.demo.language}</p><pre><code>{entry.demo.source}</code></pre></div>}
+                    <p className="terminal-result">{t('terminal.result')} <span translate="no">{entry.demo.output}</span></p>
                 </>
-            ) : <p>{entry.text}</p>}
+            ) : <p>{renderReply(entry, t)}</p>}
         </li>
     );
 }
 
 export default function Terminal() {
-    const [session, setSession] = useState({ transcript: initialTranscript, history: [], announcement: '' });
+    const { t } = useTranslation();
+    const [session, setSession] = useState({ transcript: initialTranscript, history: [], announcement: null });
     const outputRef = useRef(null);
     const sequence = useRef(0);
 
@@ -42,12 +51,12 @@ export default function Terminal() {
     function run(raw) {
         const command = raw.trim().replace(/\s+/g, ' ').toLowerCase();
         const demo = terminalDemos.get(command);
-        const text = replies.get(command) ?? 'Неизвестная команда. Введи help для списка команд.';
-        const id = ++sequence.current;
+        const reply = command === 'help' ? 'help' : replies.get(command) ?? 'terminal.unknown';
+        const entry = { id: ++sequence.current, command: raw.trim(), reply, demo };
         setSession(current => ({
-            transcript: command === 'clear' ? [] : [...current.transcript.slice(-19), { id, command: raw.trim(), text, demo }],
-            history: [...current.history.slice(-29), { id, command: raw.trim() }],
-            announcement: command === 'clear' ? 'Экран очищен.' : demo ? 'Вывод примера: ' + demo.output : text
+            transcript: command === 'clear' ? [] : [...current.transcript.slice(-19), entry],
+            history: [...current.history.slice(-29), { id: entry.id, command: entry.command }],
+            announcement: command === 'clear' ? { reply: 'terminal.cleared' } : entry
         }));
     }
 
@@ -57,22 +66,22 @@ export default function Terminal() {
                 <TerminalIcon size={20} aria-hidden="true" />
                 <h2 id="terminal-title" lang="en" translate="no">SE Terminal</h2>
             </div>
-            <p className="terminal-intro">Демонстрационный терминал с готовыми примерами кода и вывода.</p>
-            <div className="terminal-shortcuts" role="group" aria-label="Быстрые команды">
+            <p className="terminal-intro">{t('terminal.description')}</p>
+            <div className="terminal-shortcuts" role="group" aria-label={t('terminal.shortcuts')}>
                 {quickCommands.map(command => (
-                    <button type="button" className="terminal-key" key={command} onClick={() => run(command)}>
+                    <button type="button" className="terminal-key" key={command} translate="no" onClick={() => run(command)}>
                         {command}
                     </button>
                 ))}
             </div>
-            <div className="terminal-output" ref={outputRef} role="region" aria-label="Вывод терминала" tabIndex={0}>
+            <div className="terminal-output" ref={outputRef} role="region" aria-label={t('terminal.output')} tabIndex={0}>
                 <ol role="list">
                     {session.transcript.map((entry, index) => (
-                        <TerminalEntry key={entry.id} entry={entry} latest={index === session.transcript.length - 1} />
+                        <TerminalEntry key={entry.id} entry={entry} latest={index === session.transcript.length - 1} t={t} />
                     ))}
                 </ol>
             </div>
-            <div className="interactive-sr" role="status">{session.announcement}</div>
+            <div className="interactive-sr" role="status">{session.announcement ? renderReply(session.announcement, t) : null}</div>
             <TerminalPrompt history={session.history} onCommand={run} />
         </section>
     );

@@ -1,6 +1,8 @@
+import { useTranslation } from 'react-i18next';
 import { useRef, useState } from 'react';
 
 export default function TerminalPrompt({ history, onCommand }) {
+    const { t } = useTranslation();
     const [value, setValue] = useState('');
     const inputRef = useRef(null);
     const position = useRef(null);
@@ -33,7 +35,7 @@ export default function TerminalPrompt({ history, onCommand }) {
         <>
             <form className="terminal-prompt" onSubmit={submit}>
                 <span className="terminal-prefix" aria-hidden="true">se@college:~$</span>
-                <label htmlFor="terminal-command" className="interactive-sr">Команда терминала</label>
+                <label htmlFor="terminal-command" className="interactive-sr">{t('terminal.command')}</label>
                 <input
                     ref={inputRef}
                     id="terminal-command"
@@ -48,12 +50,12 @@ export default function TerminalPrompt({ history, onCommand }) {
                     spellCheck={false}
                     maxLength={160}
                 />
-                <button type="submit" className="terminal-key">Ввод</button>
+                <button type="submit" className="terminal-key">{t('terminal.submit')}</button>
             </form>
             <div className="terminal-history">
-                <p id="terminal-keyboard-help">↑ / ↓ — история команд. Enter — выполнить.</p>
+                <p id="terminal-keyboard-help">{t('terminal.keyboard')}</p>
                 <details>
-                    <summary>История команд</summary>
+                    <summary>{t('terminal.history')}</summary>
                     {history.length ? (
                         <ol>
                             {history.map(({ id, command }) => (
@@ -72,7 +74,7 @@ export default function TerminalPrompt({ history, onCommand }) {
                                 </li>
                             ))}
                         </ol>
-                    ) : <p>Команд пока нет.</p>}
+                    ) : <p>{t('terminal.emptyHistory')}</p>}
                 </details>
             </div>
         </>

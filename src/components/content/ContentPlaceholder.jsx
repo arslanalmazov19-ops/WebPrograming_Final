@@ -1,12 +1,13 @@
+import { useTranslation } from 'react-i18next';
 import { Award, FolderCode, Image, Newspaper, UserRound, UsersRound } from 'lucide-react';
 import '../../styles/placeholders.css';
 
 const contentKinds = {
-    teacher: { Icon: UserRound, label: 'Фото преподавателей' },
-    student: { Icon: UsersRound, label: 'Фото студентов' },
-    project: { Icon: FolderCode, label: 'Изображение проекта' },
-    achievement: { Icon: Award, label: 'Фото достижения' },
-    news: { Icon: Newspaper, label: 'Обложка новости' }
+    teacher: { Icon: UserRound, label: 'content.teacherImage' },
+    student: { Icon: UsersRound, label: 'content.studentImage' },
+    project: { Icon: FolderCode, label: 'content.projectImage' },
+    achievement: { Icon: Award, label: 'content.achievementImage' },
+    news: { Icon: Newspaper, label: 'content.newsImage' }
 };
 
 export function PlaceholderArtwork({ kind, className = '' }) {
@@ -19,12 +20,13 @@ export function PlaceholderArtwork({ kind, className = '' }) {
 }
 
 export default function ContentPlaceholder({ kind, message }) {
+    const { t } = useTranslation();
     const { label } = contentKinds[kind];
     return (
         <div className={'content-placeholder content-placeholder-' + kind}>
             <PlaceholderArtwork kind={kind} />
             <div className="content-placeholder-copy">
-                <p className="content-placeholder-label">{label}</p>
+                <p className="content-placeholder-label">{t(label)}</p>
                 <p>{message}</p>
             </div>
         </div>
