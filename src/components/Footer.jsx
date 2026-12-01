@@ -1,15 +1,17 @@
 import { Link } from 'react-router-dom';
 
+const copyrightYear = new Date().getFullYear();
+
 function Footer() {
     return (
         <footer className="footer">
-            <h2>Engineering College</h2>
+            <h2 lang="en" translate="no">Engineering College</h2>
 
-            <p>Software Engineering</p>
+            <p lang="en" translate="no">Software Engineering</p>
 
             <Link to="/contacts">Контакты</Link>
 
-            <p>© {new Date().getFullYear()} Engineering College</p>
+            <p>© {copyrightYear} <span lang="en" translate="no">Engineering College</span></p>
         </footer>
     );
 }
