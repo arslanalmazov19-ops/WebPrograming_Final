@@ -6,6 +6,7 @@ import { ContentDate, ContentImage } from '../components/content/ContentLists';
 import { ProgramLink } from '../components/program/ProgramPage';
 import { news, newsCategories } from '../data/news';
 import NotFound from './NotFound';
+import PhotoFeature from '../components/content/PhotoFeature';
 
 export default function NewsDetail() {
     const { t, i18n } = useTranslation();
@@ -23,7 +24,9 @@ export default function NewsDetail() {
                     {category ? <span>{t(category)}</span> : null}
                     <ContentDate date={article.date} />
                 </div>
-                {article.image ? <ContentImage image={article.image} className="news-cover" /> : null}
+                {article.image ? <ContentImage image={article.image} className="news-cover" /> : (
+                    <PhotoFeature kind="news" label="content.newsImage" />
+                )}
                 {article.paragraphs.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
                 <ProgramLink to="/news">{t('news.back')}</ProgramLink>
             </article>

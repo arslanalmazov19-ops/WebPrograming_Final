@@ -32,7 +32,7 @@ export default function Career() {
             </div>
             <div className="editorial-reveal">
                 <ProgramSection id="career-partners" title={t('career.partners')}>
-                    <EntryList entries={partners} emptyMessage={t('career.partnersEmpty')} />
+                    <EntryList entries={partners} kind="partner" emptyMessage={t('career.partnersEmpty')} />
                 </ProgramSection>
                 <ProgramSection id="career-internships" title={t('career.internships')}>
                     <EntryList entries={internships} emptyMessage={t('career.internshipsEmpty')} layout="rows" />

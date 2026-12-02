@@ -66,9 +66,110 @@
     font-weight: 750;
 }
 
+.content-placeholder-fields {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px 8px;
+    margin-block: 6px 9px;
+    list-style: none;
+    color: var(--primary);
+    font-size: .8rem;
+    line-height: 1.35;
+}
+
+.content-placeholder-fields li {
+    padding: 3px 7px;
+    border-radius: 5px;
+    background: #edf2fa;
+}
+
+.content-placeholder-teacher .content-placeholder-fields,
+.content-placeholder-student .content-placeholder-fields {
+    display: grid;
+    justify-items: start;
+    gap: 4px;
+}
+
+.content-placeholder-news .content-placeholder-fields li,
+.content-placeholder-achievement .content-placeholder-fields li,
+.content-placeholder-partner .content-placeholder-fields li {
+    border-inline-start: 2px solid #a0bad7;
+    border-radius: 0;
+    background: transparent;
+}
+
+.content-placeholder-partner {
+    grid-template-columns: minmax(88px, .28fr) minmax(0, 1fr);
+}
+
+.media-placeholder-partner { background: #e4eeeb; color: #28584e; }
+.media-placeholder-college { background: #e3ebf6; }
+.media-placeholder-student-life { background: #e9e8f0; color: #51456a; }
+.media-placeholder-program { background: #e2ece9; color: #31564d; }
+
+.home-photo-features {
+    display: grid;
+    grid-template-columns: minmax(0, 1.22fr) minmax(0, 1fr);
+    gap: clamp(12px, 2.5vw, 24px);
+}
+
+.photo-feature {
+    overflow: hidden;
+    border: 1px solid #c8d2df;
+    border-radius: 14px;
+    background: var(--white);
+}
+
+.photo-feature-media {
+    display: block;
+    width: 100%;
+    height: clamp(145px, 22vw, 240px);
+    object-fit: cover;
+}
+
+.photo-feature .media-placeholder-art { display: grid; }
+
+.photo-feature figcaption {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 4px 16px;
+    padding: 11px 15px;
+    color: var(--primary);
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.photo-feature figcaption small { color: var(--text); font-weight: 400; }
+
+.photo-feature-program {
+    max-width: 56rem;
+    margin-top: 14px;
+}
+
+.entry-partner .entry-image {
+    object-fit: contain;
+    padding: 16px;
+    background: #eaf1ee;
+}
+
+.entry-author {
+    color: var(--primary);
+    font-size: .85rem;
+    font-weight: 650;
+    overflow-wrap: anywhere;
+}
+
+@media (width <= 850px) {
+    .home-photo-features figcaption { display: grid; }
+}
+
 @media (width <= 540px) {
     .content-placeholder {
         grid-template-columns: minmax(0, .52fr) minmax(0, 1fr);
         min-height: 112px;
     }
+
+    .home-photo-features { grid-template-columns: minmax(0, 1fr); }
 }

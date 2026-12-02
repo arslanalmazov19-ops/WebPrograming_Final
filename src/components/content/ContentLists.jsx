@@ -63,11 +63,11 @@ export function EntryList({ entries, emptyMessage, categories = [], getRoute, la
     return (
         <ul className={'entry-list entry-list-' + layout} role="list">
             {entries.map(entry => {
-                const { id, title, summary, image, date, category, url } = localizeEntry(entry, i18n.resolvedLanguage);
+                const { id, title, summary, image, date, category, url, author } = localizeEntry(entry, i18n.resolvedLanguage);
                 const label = categories.find(item => item.id === category)?.label;
                 return (
                     <li key={id}>
-                        <article className="entry">
+                        <article className={kind === 'partner' ? 'entry entry-partner' : 'entry'}>
                             {image
                                 ? <ContentImage image={image} className="entry-image" />
                                 : kind ? <PlaceholderArtwork className="entry-image" kind={kind} /> : null}
@@ -79,6 +79,7 @@ export function EntryList({ entries, emptyMessage, categories = [], getRoute, la
                                     </p>
                                 ) : null}
                                 <h3>{getRoute ? <Link to={getRoute(id)}>{title}</Link> : title}</h3>
+                                {author ? <p className="entry-author">{t('content.byAuthor', { author })}</p> : null}
                                 <p>{summary}</p>
                                 {url ? <a href={url} className="editorial-link" aria-label={t('content.moreAbout', { title })}>{t('content.more')}</a> : null}
                             </div>
