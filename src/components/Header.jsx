@@ -6,6 +6,7 @@ import {
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import LanguageSwitcher from './LanguageSwitcher';
+import EmiSettings from './emi/EmiSettings';
 import '../styles/header.css';
 
 const groups = [
@@ -108,6 +109,7 @@ function NavigationMenu() {
             </button>
             <div className="nav-dropdown" id="header-links" inert={!menuOpen}>
                 <LanguageSwitcher className="language-switcher-menu" />
+                <EmiSettings />
                 {groups.map(group => <MenuGroup key={group.title} group={group} onNavigate={closeMenu} />)}
             </div>
         </div>

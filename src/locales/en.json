@@ -370,7 +370,126 @@
     }
   },
   "mascot": {
-    "name": "EMI"
+    "name": "EMI",
+    "tap": "Tap EMI",
+    "states": {
+      "idle": "Floating",
+      "greeting": "Greeting",
+      "typing": "Typing",
+      "coding": "Running code",
+      "thinking": "Thinking",
+      "happy": "Happy",
+      "surprised": "Surprised",
+      "sleeping": "Sleeping",
+      "success": "Command completed",
+      "unknown": "Unknown command",
+      "loading": "Loading"
+    },
+    "lines": {
+      "idle": "Try the help command.",
+      "greeting": "Hi! I’m Emi.",
+      "typing": "Let’s write some code!",
+      "coding": "Running the code…",
+      "thinking": "Let’s see what happens…",
+      "loading": "Loading the example…",
+      "happy": "Hooray!",
+      "surprised": "Oh!",
+      "sleeping": "I think it’s time for a little rest.",
+      "success": "Great work!",
+      "unknown": "I don’t know that command. Try help.",
+      "quiz": "I’m following your progress. Good luck!",
+      "quizPerfect": "All {{total, number}} correct! Great work!",
+      "quizFinished": "You got {{score, number}} out of {{total, number}}. Thanks for taking the quiz!",
+      "tickle": "Hey, that tickles!",
+      "laugh": "Hee-hee. Okay, that was funny!",
+      "awake": "I’m awake! What shall we do?"
+    },
+    "preview": {
+      "description": "Enter a command in SE Terminal or start IT Challenge. Tap EMI for a hint.",
+      "states": "States",
+      "motion": "Animate EMI",
+      "automaticSpeech": "Automatic EMI messages"
+    },
+    "tips": {
+      "terminal": "Try help",
+      "challenge": "Good luck!",
+      "tickle": "That tickles!"
+    },
+    "speech": {
+      "welcome": [
+        "Hi! I'm Emi.",
+        "Good to see you!",
+        "I'm here if you need me."
+      ],
+      "demo": [
+        "Let's see what happens…",
+        "Running the example.",
+        "Here's a bit of code."
+      ],
+      "success": [
+        "That command worked!",
+        "Done!",
+        "We did it."
+      ],
+      "unknown": [
+        "I don't know that command.",
+        "Try typing help.",
+        "Check the command name."
+      ],
+      "quizStart": [
+        "Good luck with the quiz!",
+        "Let's start. I'm right here.",
+        "Take your time."
+      ],
+      "quizEnd": [
+        "Quiz complete!",
+        "That's all the questions.",
+        "Thanks for taking the quiz!"
+      ],
+      "sleep": [
+        "Time for a little rest.",
+        "I'll take a short nap.",
+        "Yawn. Be right back."
+      ],
+      "awake": [
+        "I'm back!",
+        "I'm awake. Shall we continue?",
+        "Rested and ready!"
+      ],
+      "tap": [
+        "Nice to meet you!",
+        "I see you!"
+      ],
+      "quizTap": [
+        "You've got this!",
+        "Read at your own pace."
+      ],
+      "tickle": [
+        "Hey, that tickles!",
+        "Hee-hee, you got me!"
+      ],
+      "ambient": [
+        "A short break can help.",
+        "I like short commands.",
+        "It's cozy by the terminal.",
+        "Read code one line at a time.",
+        "What shall we build today?",
+        "Small steps count, too.",
+        "There goes the cursor again.",
+        "I like this blue glow.",
+        "Got a project idea?",
+        "I wonder what this code does.",
+        "One example is a good start.",
+        "I like seeing you work."
+      ]
+    },
+    "settings": {
+      "title": "EMI Settings",
+      "visible": "Show EMI",
+      "animate": "Animate EMI",
+      "automaticSpeech": "Automatic EMI Messages",
+      "description": "EMI is an unofficial character of the Software Engineering site."
+    }
   },
   "categories": {
     "web": "Web",

@@ -1,12 +1,17 @@
 import { useTranslation } from 'react-i18next';
 import { useRef, useState } from 'react';
 
-export default function TerminalPrompt({ history, onCommand }) {
+export default function TerminalPrompt({ history, onCommand, onDraftChange }) {
     const { t } = useTranslation();
     const [value, setValue] = useState('');
     const inputRef = useRef(null);
     const position = useRef(null);
     const draft = useRef('');
+
+    function changeDraft(next) {
+        setValue(next);
+        onDraftChange?.(next);
+    }
 
     function submit(event) {
         event.preventDefault();
@@ -28,7 +33,7 @@ export default function TerminalPrompt({ history, onCommand }) {
         const next = Math.max(0, Math.min(cursor + step, history.length));
         if (next === cursor) return;
         position.current = next === history.length ? null : next;
-        setValue(next === history.length ? draft.current : history[next].command);
+        changeDraft(next === history.length ? draft.current : history[next].command);
     }
 
     return (
@@ -41,7 +46,7 @@ export default function TerminalPrompt({ history, onCommand }) {
                     id="terminal-command"
                     name="command"
                     value={value}
-                    onChange={event => setValue(event.target.value)}
+                    onChange={event => changeDraft(event.target.value)}
                     onKeyDown={recall}
                     onBlur={() => { position.current = null; }}
                     aria-describedby="terminal-keyboard-help"
@@ -65,7 +70,7 @@ export default function TerminalPrompt({ history, onCommand }) {
                                         className="terminal-key"
                                         onClick={() => {
                                             position.current = null;
-                                            setValue(command);
+                                            changeDraft(command);
                                             inputRef.current?.focus();
                                         }}
                                     >

@@ -234,6 +234,32 @@
     color: #b7cdf0;
 }
 
+.emi-settings {
+    grid-column: 1 / -1;
+    align-self: start;
+    padding-bottom: 4px;
+    border-bottom: 1px solid #485774;
+}
+
+.emi-settings summary {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    width: fit-content;
+    min-height: 42px;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: .85rem;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+.emi-settings summary:hover { background: #2b3a54; }
+.emi-settings-options { display: flex; flex-wrap: wrap; gap: 0 16px; padding: 0 8px 5px; }
+.emi-settings-options label { display: flex; align-items: center; gap: 7px; min-height: 40px; font-size: .84rem; cursor: pointer; }
+.emi-settings-options input { accent-color: #a8ccff; }
+.emi-settings-options p { flex-basis: 100%; color: #c5d2e6; font-size: .78rem; }
+
 @media (prefers-reduced-motion: no-preference) {
     .menu-toggle svg {
         transition: transform 180ms ease;

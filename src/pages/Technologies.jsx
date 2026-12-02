@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next';
 import ProgramPage, { ProgramLink, ProgramSection } from '../components/program/ProgramPage';
 import TopicList from '../components/program/TopicList';
+import EmiSlot from '../components/emi/EmiSlot';
 import { technologyGroups } from '../data/technologies';
 
 export default function Technologies() {
@@ -16,6 +17,7 @@ export default function Technologies() {
                 </ProgramSection>
             ))}
             <ProgramLink to="/curriculum">{t('common.roadmap')}</ProgramLink>
+            <EmiSlot destination="technologies" />
         </ProgramPage>
     );
 }

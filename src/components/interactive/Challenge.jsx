@@ -21,9 +21,13 @@ function QuestionOptions({ question, selected, onSelect }) {
     );
 }
 
+function scoreAnswers(questions, answers) {
+    return answers.filter((answer, i) => answer === questions[i].correctIndex).length;
+}
+
 function ChallengeResult({ questions, answers, headingRef, onRestart }) {
     const { t } = useTranslation();
-    const score = answers.filter((answer, i) => answer === questions[i].correctIndex).length;
+    const score = scoreAnswers(questions, answers);
     return (
         <div className="challenge-result">
             <h3 ref={headingRef} tabIndex={-1}>{t('challenge.result', { score, total: questions.length })}</h3>
@@ -47,7 +51,7 @@ function ChallengeResult({ questions, answers, headingRef, onRestart }) {
     );
 }
 
-export default function Challenge({ questions }) {
+export default function Challenge({ questions, onReaction }) {
     const { t } = useTranslation();
     const [selected, setSelected] = useState(null);
     const [answers, setAnswers] = useState([]);
@@ -69,12 +73,18 @@ export default function Challenge({ questions }) {
         shouldFocus.current = true;
         setAnswers(current => [...current, selected]);
         setSelected(null);
+        if (onReaction) {
+            const total = questions.length;
+            if (index + 1 === total) onReaction('result', { score: scoreAnswers(questions, [...answers, selected]), total });
+            else onReaction('quiz');
+        }
     }
 
     function restart() {
         shouldFocus.current = true;
         setAnswers([]);
         setSelected(null);
+        onReaction?.('quiz');
     }
 
     return (
@@ -92,7 +102,10 @@ export default function Challenge({ questions }) {
                         <h3 id="challenge-question" ref={headingRef} tabIndex={-1}>{t(question.prompt)}</h3>
                         {question.code ? <pre className="challenge-code" translate="no"><code>{question.code}</code></pre> : null}
                     </div>
-                    <QuestionOptions key={question.id} question={question} selected={selected} onSelect={setSelected} />
+                    <QuestionOptions key={question.id} question={question} selected={selected} onSelect={option => {
+                        setSelected(option);
+                        onReaction?.(index === 0 && selected === null ? 'quizStart' : 'quiz');
+                    }} />
                     <button className="interactive-button" disabled={selected === null} type="submit">
                         {index === questions.length - 1 ? t('challenge.finish') : t('challenge.next')}
                     </button>

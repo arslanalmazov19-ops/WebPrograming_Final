@@ -2,6 +2,7 @@ import { Trans, useTranslation } from 'react-i18next';
 import { ArrowUpRight, CodeXml } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { homeContent } from '../../data/home';
+import EmiSlot from '../emi/EmiSlot';
 
 const headline = ['home.headlineCode', 'home.headlineBuild', 'home.headlineFuture'];
 
@@ -52,6 +53,7 @@ export default function HomeHero() {
                 <Link className="hero-interactive-link" to="/interactive">{t('home.interactive')}</Link>
             </div>
             <CodeWindow />
+            <EmiSlot destination="home" />
         </section>
     );
 }

@@ -37,7 +37,7 @@ function TerminalEntry({ entry, latest, t }) {
     );
 }
 
-export default function Terminal() {
+export default function Terminal({ onDraftChange, onReaction }) {
     const { t } = useTranslation();
     const [session, setSession] = useState({ transcript: initialTranscript, history: [], announcement: null });
     const outputRef = useRef(null);
@@ -52,6 +52,7 @@ export default function Terminal() {
         const command = raw.trim().replace(/\s+/g, ' ').toLowerCase();
         const demo = terminalDemos.get(command);
         const reply = command === 'help' ? 'help' : replies.get(command) ?? 'terminal.unknown';
+        onReaction?.(demo ? 'demo' : reply === 'terminal.unknown' && command !== 'clear' ? 'unknown' : 'success');
         const entry = { id: ++sequence.current, command: raw.trim(), reply, demo };
         setSession(current => ({
             transcript: command === 'clear' ? [] : [...current.transcript.slice(-19), entry],
@@ -82,7 +83,7 @@ export default function Terminal() {
                 </ol>
             </div>
             <div className="interactive-sr" role="status">{session.announcement ? renderReply(session.announcement, t) : null}</div>
-            <TerminalPrompt history={session.history} onCommand={run} />
+            <TerminalPrompt history={session.history} onCommand={run} onDraftChange={onDraftChange} />
         </section>
     );
 }
