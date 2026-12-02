@@ -1,1 +1,177 @@
-# WebPrograming_Final
+# Software Engineering — Engineering College
+
+![React 19, Vite, and i18next with KG, RU, and EN](docs/technology-badges.svg)
+
+## Project Overview
+
+This final web programming project introduces the Software Engineering program at Engineering College. It combines a program guide with a quiz and a browser-based terminal demonstration. The site is a responsive React single-page application with route navigation, local content, and three language options.
+
+## Team Members and Responsibilities
+
+The contributor labels below come from the repository history. The labels alone do not establish separate identities.
+
+| Contributor or role | Responsibilities evidenced in the project |
+| --- | --- |
+| `arslan` | Application structure and routes, program and content pages, contact map, IT Challenge, SE Terminal, localization, and EMI integration. |
+| `F52` | Repository initialization, site redesign, and improvements to the interactive experience. |
+| Content partner workflow | Prepare verified records, approved photographs, and localized content through the [Content Guide](docs/content-guide.md). |
+
+## Main Features
+
+- Responsive navigation with a language switcher and persistent EMI preferences.
+- Program overview, a three-stage curriculum roadmap, technologies, and career information.
+- Data-driven teacher, project, achievement, and news views with empty states for unpublished content.
+- Contact information, a map, an FAQ, and a validated form that opens a draft in the visitor’s email client.
+- An eight-question IT Challenge, SE Terminal with preset code examples, and EMI, the site’s digital companion.
+
+## Website Pages
+
+| Page | Route | What visitors can do |
+| --- | --- | --- |
+| Home | `/` | Explore the program and find links to admissions and interactive features. |
+| About | `/about` | Read about the program’s benefits and graduate skills. |
+| Curriculum | `/curriculum` | Explore an illustrative roadmap of learning stages and milestones. |
+| Technologies | `/technologies` | Browse languages, libraries, and development tools. |
+| Teachers | `/teachers` | Browse published teacher profiles. |
+| Career | `/career` | Explore roles, skills, partners, and internship information when available. |
+| Projects | `/projects` | Browse projects by category and find student profiles and achievements. |
+| News | `/news` | Filter announcements, events, and other published updates. |
+| News article | `/news/:id` | Read an individual article. |
+| Contacts | `/contacts` | Find contact details, use the map and FAQ, or draft an email. |
+| Interactive | `/interactive` | Take IT Challenge and try SE Terminal. |
+| Not found | Other paths | Return to the home page from a localized 404. |
+
+## Interactive IT Challenge
+
+IT Challenge presents eight multiple-choice questions on programming fundamentals, Java, HTML, CSS, JavaScript, and Git. Visitors answer one question at a time and can track their progress. The final screen shows the score and a review with each selected answer, the correct answer, and an explanation. Review is available after all eight questions are submitted. The quiz can be restarted.
+
+## SE Terminal
+
+SE Terminal is a client-side demonstration that displays predefined snippets and outputs. It accepts the following commands and stores a short command history that visitors can revisit with **↑** and **↓**.
+
+| Command | Action |
+| --- | --- |
+| `help` | Lists supported commands. |
+| `about` | Describes Software Engineering. |
+| `skills` | Lists relevant skills. |
+| `clear` | Clears the visible terminal output. |
+| `run java` | Shows a short Java program and its output. |
+| `run python` | Shows a Python loop and its output. |
+| `run javascript` | Shows a JavaScript array example and its output. |
+
+The browser displays the bundled examples. The terminal does not execute arbitrary code or start a shell.
+
+## Meet EMI
+
+EMI is the website’s unofficial digital pet. She wears a white hood with illuminated ears and an `EMI` hoodie with an `EC` sleeve mark. Her dark digital face has glowing eye strips and pink freckles. A two-layer SVG halo frames the hood, and a light ring below suggests floating.
+
+EMI floats, blinks, follows the pointer with her eyes and head, and can wave or type on a miniature laptop. Her face shows expressions and symbols such as a heart, a question mark, a code mark, a check mark, loading dots, and `Zzz`. She moves between the terminal and the quiz on the Interactive page and also appears on Home and Technologies. Quiz interactions stay neutral until the test is complete.
+
+EMI has **42 contextual and ambient lines in each of the three languages**. Messages type into a small bubble above her. She speaks at key moments and occasionally during idle time, with ambient messages paused during the quiz and sleep. **Menu → EMI Settings** lets visitors hide EMI, disable her animations, or turn off automatic messages. These preferences are stored locally, and animations honor the browser’s reduced-motion preference.
+
+## Multilingual Support
+
+| Language | Switcher | Locale | Translation catalog |
+| --- | --- | --- | --- |
+| Kyrgyz | KG | `ky` | [ky.json](src/locales/ky.json) |
+| Russian | RU | `ru` | [ru.json](src/locales/ru.json) |
+| English | EN | `en` | [en.json](src/locales/en.json) |
+
+i18next and react-i18next translate the interface, quiz, terminal feedback, and EMI dialogue. The site restores a saved selection or uses the first supported browser language, with Russian as the fallback. The selection updates the document language and page title. Content records can supply translations per field, as described in the [Content Guide](docs/content-guide.md).
+
+## Technologies Used
+
+| Technology | Role |
+| --- | --- |
+| React 19 and JavaScript | Components, state, and interaction logic. |
+| React Router | Client-side routing and deep links. |
+| Vite | Local development and production builds. |
+| CSS, SVG, and Lucide React | Responsive layouts, animations, EMI artwork, and interface icons. |
+| i18next and react-i18next | Localization and language switching. |
+| Oxlint | Static lint checks. |
+| Vercel | Optional static hosting with an SPA rewrite in [vercel.json](vercel.json). |
+
+## Project Structure
+
+```text
+src/
+  App.jsx                    Application routes
+  i18n.js                    Language initialization and persistence
+  pages/                     Route-level views
+  components/
+    home/                    Home page sections
+    program/                 Program layouts and roadmap
+    content/                 Listings, contact form, and empty states
+    interactive/             IT Challenge and SE Terminal
+    emi/                     Artwork, behavior, dialogue, and preferences
+  data/                      Program content, content types, quiz, and terminal examples
+  locales/                   Kyrgyz, Russian, and English catalogs
+  styles/                    Responsive and component styles
+public/                      Static assets and image references
+docs/                        Project guides and screenshots
+```
+
+## Installation and Local Development
+
+Use Node.js **22.12 or newer** and npm.
+
+```bash
+git clone --branch feature/interactive https://github.com/arslanalmazov19-ops/WebPrograming_Final.git
+cd WebPrograming_Final
+npm ci
+npm run dev
+```
+
+Open the URL printed by Vite, typically `http://localhost:5173`.
+
+| Command | Purpose |
+| --- | --- |
+| `npm run dev` | Starts the development server. |
+| `npm run lint` | Runs Oxlint. |
+| `npm run build` | Writes the production build to `dist/`. |
+| `npm run preview` | Serves the production build locally after a successful build. |
+
+## AI Skills
+
+These development-time skills guided the work. The pinned sources are recorded in [skills-lock.json](skills-lock.json). See also the [AI Skills Guide](docs/skills.md).
+
+| Skill | How it was applied |
+| --- | --- |
+| `frontend-design` | Review layout, visual hierarchy, spacing, and EMI’s placement in the interface. |
+| `vercel-react-best-practices` | Review React component boundaries, lazy-load EMI, and limit updates during movement and speech. |
+| `web-design-guidelines` | Check keyboard access, accessible labels, reduced motion, and responsive behavior. |
+
+## Screenshots
+
+**Home on desktop**
+
+![English home page with the program introduction, navigation, and EMI beside the code illustration](docs/screenshots/home.jpg)
+
+**Interactive page on desktop**
+
+![IT Challenge next to SE Terminal, showing the Python example and its output](docs/screenshots/interactive.jpg)
+
+**Technologies on mobile**
+
+<img src="docs/screenshots/technologies-mobile.jpg" width="375" alt="Kyrgyz Technologies page at a mobile viewport width">
+
+## Live Demo
+
+A public deployment URL has not been verified. To try the current project, run `npm run dev` or build it and run `npm run preview`. The Vercel rewrite is included for deployments that need direct links to client-side routes.
+
+## AI Usage
+
+OpenAI’s ChatGPT/Codex was used as a development assistant. It helped draft and revise React components, styles, translations, EMI’s SVG and behavior, browser checks, and documentation. The project team supplied requirements and visual references and directed revisions. The deployed application uses local content, bundled examples, and scripted EMI dialogue. It does not call an AI service at runtime.
+
+## Testing
+
+Run `npm run lint` and `npm run build` before publishing. This repository currently uses browser checks alongside lint and build verification.
+
+| Browser check | Expected result |
+| --- | --- |
+| Routes and responsive layout | Home, Interactive, and Technologies render at desktop and mobile widths. A direct link to an unknown route shows the localized 404. |
+| Languages and preferences | Switch KG, RU, and EN. Reload and confirm the language and EMI preferences persist. |
+| IT Challenge | Complete all eight questions, confirm the score and explanations appear afterward, and restart. |
+| SE Terminal | Run a bundled demo, try an unknown command, recall history, and clear the screen. |
+| EMI | Check placement, terminal and quiz reactions, reduced motion, and the hide and automatic-message controls. |
+| Contacts | Check required-field validation and confirm the valid form prepares an email draft. |
