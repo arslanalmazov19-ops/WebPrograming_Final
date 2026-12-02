@@ -1,4 +1,4 @@
-const textFields = ['name', 'bio', 'subjects', 'title', 'summary', 'paragraphs'];
+const textFields = ['name', 'bio', 'subjects', 'title', 'summary', 'paragraphs', 'author'];
 
 function localize(value, language) {
     if (value == null || typeof value === 'string' || Array.isArray(value)) return value;

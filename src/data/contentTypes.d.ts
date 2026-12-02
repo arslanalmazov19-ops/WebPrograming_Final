@@ -33,6 +33,7 @@ export interface TeacherEntry extends ProfileEntry {
 
 export interface ProjectEntry extends PreviewEntry {
     category: string;
+    author?: Localized<string>;
     url?: string;
 }
 

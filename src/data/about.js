@@ -1,5 +1,8 @@
 import { Braces, ClipboardCheck, Code, GitPullRequest, Layers, Workflow } from 'lucide-react';
 
+/** @type {import('./contentTypes').ContentImage | null} */
+export const aboutPhoto = null;
+
 export const aboutIntro = 'about.intro';
 
 export const benefits = [

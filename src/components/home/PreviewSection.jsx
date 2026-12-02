@@ -5,19 +5,20 @@ import ContentPlaceholder, { PlaceholderArtwork } from '../content/ContentPlaceh
 import { ContentDate, ContentImage } from '../content/ContentLists';
 
 export default function PreviewSection({ id, title, entries, emptyMessage, link, kind }) {
-    const { i18n } = useTranslation();
+    const { t, i18n } = useTranslation();
     return (
         <HomeSection id={id} title={title} link={link}>
             {entries.length ? (
                 <ul className="home-previews" role="list">
                     {entries.slice(0, 3).map(entry => {
-                        const { id: entryId, title, summary, date, image } = localizeEntry(entry, i18n.resolvedLanguage);
+                        const { id: entryId, title, summary, date, image, author } = localizeEntry(entry, i18n.resolvedLanguage);
                         return (
                             <li key={entryId}>
                                 <article className="home-preview">
                                     {image ? <ContentImage image={image} /> : <PlaceholderArtwork kind={kind} />}
                                     <ContentDate date={date} />
                                     <h3>{title}</h3>
+                                    {author ? <p className="entry-author">{t('content.byAuthor', { author })}</p> : null}
                                     <p>{summary}</p>
                                 </article>
                             </li>

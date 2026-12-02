@@ -234,6 +234,29 @@
     "back": "Back to News"
   },
   "content": {
+    "photos": {
+      "homeTitle": "College and Student Life",
+      "college": "College Photo",
+      "students": "Student Life Photo",
+      "aboutTitle": "Program Photography",
+      "program": "Program Photo",
+      "pending": "Photo has yet to be published.",
+      "logo": "Partner Logo"
+    },
+    "fields": {
+      "name": "Name",
+      "subjects": "Subjects",
+      "bio": "Biography",
+      "title": "Title",
+      "author": "Author",
+      "description": "Description",
+      "headline": "Headline",
+      "date": "Date",
+      "teaser": "Teaser",
+      "company": "Company Name",
+      "collaboration": "Collaboration Description"
+    },
+    "byAuthor": "By {{author}}",
     "category": "Category",
     "count": "Entries found: {{count, number}}",
     "emptyCategory": "This category has no entries yet.",
