@@ -1,0 +1,19 @@
+@keyframes route-in {
+    from { transform: translateY(5px); }
+    to { transform: translateY(0); }
+}
+
+@keyframes section-in {
+    from { transform: translateY(9px); }
+    to { transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .route-content {
+        animation: route-in 270ms ease-out;
+    }
+
+    :is(.home-reveal, .editorial-reveal, .program-section, .roadmap).is-visible:not(:focus-within) {
+        animation: section-in 420ms cubic-bezier(.2, .7, .2, 1);
+    }
+}

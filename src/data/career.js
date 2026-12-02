@@ -1,14 +1,14 @@
 export const careerRoles = [
-    { title: 'Фронтенд-разработчик', description: 'Создаёт интерфейсы, адаптирует их под разные экраны и проверяет сценарии с точки зрения пользователя.', skills: 'HTML, CSS, JavaScript, доступность' },
-    { title: 'Бэкенд-разработчик', description: 'Проектирует серверную логику и API, работает с данными и обрабатывает ошибки приложения.', skills: 'Язык серверной разработки, HTTP, SQL, тестирование' },
-    { title: 'Инженер по тестированию', description: 'Проверяет, как приложение ведёт себя в разных условиях, воспроизводит ошибки и помогает команде проверять исправления.', skills: 'Тест-кейсы, баг-репорты, основы автоматизации' }
+    { title: 'career.frontend.title', description: 'career.frontend.description', skills: 'career.frontend.skills' },
+    { title: 'career.backend.title', description: 'career.backend.description', skills: 'career.backend.skills' },
+    { title: 'career.qa.title', description: 'career.qa.description', skills: 'career.qa.skills' }
 ];
 
 export const careerSkills = [
-    'Читать чужой код и объяснять свои решения.',
-    'Работать с Git и участвовать в ревью кода.',
-    'Проверять результат тестами и документировать работу.',
-    'Собирать портфолио с понятным описанием задачи и своего вклада.'
+    'career.read',
+    'career.review',
+    'career.test',
+    'career.portfolio'
 ];
 
 /** @type {import('./contentTypes').OpportunityEntry[]} */

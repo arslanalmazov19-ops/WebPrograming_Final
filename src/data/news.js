@@ -1,7 +1,7 @@
 export const newsCategories = [
-    { id: 'announcements', label: 'Объявления' },
-    { id: 'events', label: 'События' },
-    { id: 'education', label: 'Обучение' }
+    { id: 'announcements', label: 'categories.announcements' },
+    { id: 'events', label: 'categories.events' },
+    { id: 'education', label: 'nav.study' }
 ];
 
 /** @type {import('./contentTypes').NewsEntry[]} */

@@ -1,7 +1,9 @@
+import { useTranslation } from 'react-i18next';
 import { useId, useRef } from 'react';
 import { useSearchParams } from 'react-router-dom';
 
 export default function Roadmap({ stages }) {
+    const { t } = useTranslation();
     const id = useId();
     const tabList = useRef(null);
     const [searchParams, setSearchParams] = useSearchParams();
@@ -39,7 +41,7 @@ export default function Roadmap({ stages }) {
 
     return (
         <div className="roadmap">
-            <div className="roadmap-tabs" role="tablist" aria-label="Курс обучения" ref={tabList}>
+            <div className="roadmap-tabs" role="tablist" aria-label={t('curriculum.yearLabel')} ref={tabList}>
                 {stages.map(({ year }, index) => (
                     <button
                         type="button"
@@ -52,7 +54,7 @@ export default function Roadmap({ stages }) {
                         onClick={() => selectYear(year)}
                         onKeyDown={event => handleKeyDown(event, index)}
                     >
-                        {year} курс
+                        {t('curriculum.year', { year })}
                     </button>
                 ))}
             </div>
@@ -66,13 +68,13 @@ export default function Roadmap({ stages }) {
                     hidden={year !== active.year}
                     tabIndex={0}
                 >
-                    <h2>{title}</h2>
-                    <p>{summary}</p>
+                    <h2>{t(title)}</h2>
+                    <p>{t(summary)}</p>
                     <ol className="roadmap-milestones">
                         {milestones.map(milestone => (
                             <li key={milestone.title}>
-                                <h3>{milestone.title}</h3>
-                                <p>{milestone.description}</p>
+                                <h3>{t(milestone.title)}</h3>
+                                <p>{t(milestone.description)}</p>
                             </li>
                         ))}
                     </ol>

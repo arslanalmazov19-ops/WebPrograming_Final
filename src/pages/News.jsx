@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next';
 import { ProgramSection } from '../components/program/ProgramPage';
 import EditorialPage from '../components/content/EditorialPage';
 import CategoryEntries from '../components/content/CategoryEntries';
@@ -10,15 +11,16 @@ function newsRoute(id) {
 }
 
 export default function News() {
+    const { t } = useTranslation();
     return (
-        <EditorialPage title="Новости" description="Объявления, события и публикации о направлении Software Engineering.">
+        <EditorialPage variant="news" title={t('nav.news')} description={t('news.description')}>
             <div className="editorial-reveal">
-                <ProgramSection id="news-list" title="Все публикации">
+                <ProgramSection id="news-list" title={t('news.all')}>
                     <CategoryEntries
-                        entries={latestNews}
+                        entries={latestNews} kind="news"
                         categories={newsCategories}
-                        allLabel="Все категории"
-                        emptyMessage="Новости пока не опубликованы."
+                        allLabel={t('news.allCategories')}
+                        emptyMessage={t('content.emptyNews')}
                         layout="rows"
                         getRoute={newsRoute}
                     />

@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { useTranslation } from 'react-i18next';
 import { BookOpen, Braces, Database, GitBranch, LayoutTemplate, Server, Workflow } from 'lucide-react';
 import Admissions from '../components/home/Admissions';
 import FeatureList from '../components/home/FeatureList';
@@ -11,70 +11,56 @@ import { projects } from '../data/projects';
 import '../styles/home.css';
 
 const benefits = [
-    { title: 'От идеи к проекту', description: 'Превращай задачу в работающий продукт, который можно показать и обсудить.', Icon: Workflow },
-    { title: 'От интерфейса до сервера', description: 'Разберись, как пользовательский экран, сервер и данные работают вместе.', Icon: Braces },
-    { title: 'Инженерный подход', description: 'Учись объяснять свои решения, проверять код и улучшать результат.', Icon: BookOpen }
+    { title: 'home.features.idea.title', description: 'home.features.idea.description', Icon: Workflow },
+    { title: 'home.features.stack.title', description: 'home.features.stack.description', Icon: Braces },
+    { title: 'home.features.engineering.title', description: 'home.features.engineering.description', Icon: BookOpen }
 ];
 
 const technologies = [
-    { title: 'Фронтенд', description: 'Интерфейсы и взаимодействие с пользователем.', Icon: LayoutTemplate },
-    { title: 'Бэкенд', description: 'Серверная логика и API.', Icon: Server },
-    { title: 'Базы данных', description: 'Хранение, связи и запросы.', Icon: Database },
-    { title: 'Контроль версий', description: 'История изменений и совместная работа над кодом.', Icon: GitBranch }
+    { title: 'home.features.frontend.title', description: 'home.features.frontend.description', Icon: LayoutTemplate },
+    { title: 'home.features.backend.title', description: 'home.features.backend.description', Icon: Server },
+    { title: 'home.features.database.title', description: 'home.features.database.description', Icon: Database },
+    { title: 'home.features.git.title', description: 'home.features.git.description', Icon: GitBranch }
 ];
 
 function Home() {
-    const homeRef = useRef(null);
-
-    useEffect(() => {
-        if (!('IntersectionObserver' in window)) return;
-
-        const observer = new IntersectionObserver(entries => {
-            entries.forEach(({ isIntersecting, target }) => {
-                if (!isIntersecting) return;
-                target.classList.add('is-visible');
-                observer.unobserve(target);
-            });
-        }, { threshold: 0.12 });
-
-        homeRef.current.querySelectorAll('.home-reveal').forEach(element => observer.observe(element));
-        return () => observer.disconnect();
-    }, []);
-
+    const { t } = useTranslation();
     return (
-        <div className="home" ref={homeRef}>
+        <div className="home">
             <HomeHero />
 
-            <HomeSection id="benefits" title="Что даёт направление" link={{ to: '/about', label: 'О направлении' }}>
+            <HomeSection id="benefits" title={t('home.benefits')} link={{ to: '/about', label: t('nav.about') }}>
                 <FeatureList items={benefits} />
             </HomeSection>
 
-            <HomeSection id="technologies" title="Технологии разработки" link={{ to: '/technologies', label: 'Смотреть технологии' }}>
+            <HomeSection id="technologies" tone="dark" title={t('home.technologies')} link={{ to: '/technologies', label: t('home.viewTechnologies') }}>
                 <FeatureList items={technologies} compact />
             </HomeSection>
 
-            <PreviewSection
-                id="projects"
-                title="Проекты студентов"
-                entries={projects}
-                emptyMessage="Проекты пока не опубликованы."
-                link={{ to: '/projects', label: 'Смотреть проекты' }}
-            />
+            <div className="home-shell home-showcase">
+                <PreviewSection
+                    id="projects" kind="project"
+                    title={t('projects.title')}
+                    entries={projects}
+                    emptyMessage={t('content.emptyProjects')}
+                    link={{ to: '/projects', label: t('home.viewProjects') }}
+                />
 
-            <PreviewSection
-                id="achievements"
-                title="Достижения студентов"
-                entries={achievements}
-                emptyMessage="Достижения пока не опубликованы."
-            />
+                <PreviewSection
+                    id="achievements" kind="achievement"
+                    title={t('home.achievements')}
+                    entries={achievements}
+                    emptyMessage={t('content.emptyAchievements')}
+                />
 
-            <PreviewSection
-                id="news"
-                title="Новости направления"
-                entries={news}
-                emptyMessage="Новости пока не опубликованы."
-                link={{ to: '/news', label: 'Все новости' }}
-            />
+                <PreviewSection
+                    id="news" kind="news"
+                    title={t('home.news')}
+                    entries={news}
+                    emptyMessage={t('content.emptyNews')}
+                    link={{ to: '/news', label: t('home.allNews') }}
+                />
+            </div>
 
             <Admissions />
         </div>

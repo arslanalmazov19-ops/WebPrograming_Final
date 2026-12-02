@@ -1,0 +1,290 @@
+.program-intro {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(160px, .46fr);
+    align-items: center;
+    gap: clamp(18px, 4.2vw, 60px);
+    overflow: hidden;
+    padding: clamp(20px, 4.3vw, 56px);
+    border-radius: 19px;
+    background: #f3f4f7;
+    color: var(--text);
+}
+
+.intro-copy {
+    min-width: 0;
+}
+
+.program-intro h1 {
+    font-size: clamp(1.75rem, 4.35vw, 3.65rem);
+    font-weight: 780;
+    letter-spacing: -.048em;
+    line-height: 1.06;
+}
+
+.program-intro p {
+    max-width: 59ch;
+    margin-top: 12px;
+    font-size: clamp(1rem, 1.6vw, 1.125rem);
+    line-height: 1.54;
+}
+
+.intro-photo {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.program-intro-photo::before {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(110deg, #111e36 15%, rgb(17 30 54 / 92%) 65%, rgb(17 30 54 / 78%));
+    content: "";
+}
+
+.program-page :is(.program-intro-photo, .program-intro-technologies, .program-intro-career, .program-intro-interactive) {
+    color: #eef4ff;
+}
+
+.program-intro:is(.program-intro-photo, .program-intro-technologies, .program-intro-career, .program-intro-interactive) h1 {
+    color: #ffffff;
+}
+
+.intro-art {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(5px, 1vw, 12px);
+    color: var(--primary);
+}
+
+.intro-art-tile {
+    display: grid;
+    flex: 0 1 auto;
+    place-items: center;
+    width: clamp(48px, 7vw, 78px);
+    min-width: 0;
+    aspect-ratio: 1;
+    border: 1px solid #b9c6d9;
+    border-radius: 14px;
+    background: #fff;
+}
+
+.intro-art-tile svg {
+    width: clamp(23px, 3vw, 36px);
+}
+
+.program-intro-about {
+    border-block-end: 1px solid #c8d2df;
+    border-radius: 0;
+    background: var(--white);
+}
+
+.program-intro-about .intro-art-tile + .intro-art-tile {
+    position: relative;
+    margin-inline-start: 9px;
+}
+
+.program-intro-about .intro-art-tile + .intro-art-tile::before {
+    position: absolute;
+    inset: 50% auto auto -16px;
+    width: 16px;
+    border-top: 1px dashed #7d91af;
+    content: "";
+}
+
+.program-intro-curriculum {
+    grid-template-columns: minmax(0, 1fr) auto;
+    border-inline-start: 4px solid var(--accent);
+    background: #f0f1f4;
+}
+
+.intro-steps {
+    gap: 8px;
+    font: 700 clamp(.9rem, 2vw, 1.4rem)/1 Consolas, 'Courier New', monospace;
+}
+
+.intro-steps span {
+    display: grid;
+    place-items: center;
+    width: clamp(34px, 5vw, 60px);
+    aspect-ratio: 1;
+    border: 1px solid #9bacbf;
+    border-radius: 50%;
+    background: #fff;
+}
+
+.intro-steps span:first-child {
+    border-color: var(--primary);
+    background: var(--primary);
+    color: var(--white);
+}
+
+.program-intro-technologies {
+    grid-template-columns: minmax(0, 1fr) auto;
+    background: linear-gradient(122deg, #151a25, #203451);
+}
+
+.program-intro-technologies .intro-art {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+}
+
+.program-intro-technologies .intro-art-tile,
+.program-intro-interactive .intro-art-tile {
+    border-color: #7387a7;
+    background: #1c2d49;
+    color: #c6dbff;
+}
+
+.program-intro-teachers {
+    border: 1px solid #d5d5df;
+    background: linear-gradient(100deg, #f7f6f5, #e9e9ef);
+}
+
+.program-intro-teachers .intro-art-tile {
+    width: clamp(54px, 9vw, 96px);
+    aspect-ratio: 4 / 5;
+    border-radius: 45% 45% 12px 12px;
+}
+
+.program-intro-teachers .intro-art-tile:last-child {
+    margin-inline-start: -20px;
+    transform: translateY(12px);
+}
+
+.program-intro-career {
+    grid-template-columns: minmax(130px, .35fr) minmax(0, 1fr);
+    background: linear-gradient(108deg, #1c2a41 12%, #244b85 100%);
+}
+
+.program-intro-career .intro-art {
+    order: -1;
+    align-items: flex-end;
+    padding-block: 12px;
+}
+
+.program-intro-career .intro-art-tile {
+    border-color: #c1d3ed;
+    color: #1c3c71;
+}
+
+.program-intro-career .intro-art-tile:nth-child(2) {
+    margin-bottom: 12px;
+}
+
+.program-intro-career .intro-art-tile:nth-child(3) {
+    margin-bottom: 24px;
+}
+
+.program-intro-projects {
+    border-block-start: 3px solid var(--accent);
+    border-radius: 4px 4px 19px 19px;
+    background: #f5f2ed;
+}
+
+.program-intro-projects .intro-art-tile {
+    width: clamp(68px, 10vw, 112px);
+    aspect-ratio: 5 / 4;
+    border-radius: 10px;
+    transform: rotate(-9deg);
+}
+
+.program-intro-projects .intro-art-tile:last-child {
+    margin-inline-start: -25px;
+    transform: translateY(14px) rotate(9deg);
+}
+
+.program-intro-news {
+    grid-template-columns: minmax(0, 1fr) auto;
+    border-block: 1px solid #c3cbd5;
+    border-radius: 0;
+    background: #f6f7f8;
+}
+
+.program-intro-news .intro-art-tile {
+    width: clamp(54px, 8vw, 86px);
+    border-radius: 50%;
+    border-color: #a4b4ca;
+}
+
+.program-intro-article {
+    grid-template-columns: minmax(0, 1fr);
+    width: min(100%, 82ch);
+    margin-inline: auto;
+    padding: 12px 0 24px;
+    border-bottom: 2px solid var(--primary);
+    border-radius: 0;
+    background: transparent;
+}
+
+.program-intro-article h1 {
+    font-size: clamp(1.65rem, 4vw, 3.25rem);
+}
+
+.program-intro-contacts {
+    grid-template-columns: minmax(0, 1fr) auto;
+    padding-block: clamp(16px, 3.25vw, 40px);
+    border: 1px solid #c8d2df;
+    background: var(--white);
+}
+
+.program-intro-contacts .intro-art-tile {
+    border-radius: 50%;
+    background: #eaf0f9;
+}
+
+.program-intro-interactive {
+    background: radial-gradient(ellipse at 75% 100%, #294273 0, #161c27 76%);
+}
+
+.program-intro-interactive .intro-art-tile {
+    aspect-ratio: 6 / 5;
+    width: clamp(64px, 9vw, 95px);
+}
+
+.program-intro-not-found {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    width: min(100%, 660px);
+    margin-inline: auto;
+    border: 1px dashed #8fa3c0;
+    background: #f1f4f8;
+    text-align: center;
+}
+
+.program-page-not-found {
+    text-align: center;
+}
+
+@media (width <= 620px) {
+    .program-intro {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    .program-intro .intro-art {
+        justify-content: flex-start;
+        padding: 0;
+    }
+
+    .program-intro-technologies .intro-art {
+        grid-template-columns: repeat(4, auto);
+    }
+
+    .program-intro-career .intro-art {
+        order: 0;
+        align-items: center;
+    }
+
+    .program-intro-career .intro-art-tile:nth-child(n) {
+        margin-bottom: 0;
+    }
+}

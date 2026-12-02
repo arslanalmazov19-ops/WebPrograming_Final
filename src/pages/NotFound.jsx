@@ -1,13 +1,11 @@
-import { Link } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
+import ProgramPage, { ProgramLink } from '../components/program/ProgramPage';
 
-function NotFound() {
+export default function NotFound() {
+    const { t } = useTranslation();
     return (
-        <section className="page">
-            <h1>404</h1>
-            <p>Страница не найдена.</p>
-            <Link to="/">Вернуться на главную</Link>
-        </section>
+        <ProgramPage variant="not-found" title="404" description={t('notFound.description')}>
+            <ProgramLink to="/">{t('notFound.home')}</ProgramLink>
+        </ProgramPage>
     );
 }
-
-export default NotFound;

@@ -1,44 +1,55 @@
+import { useTranslation } from 'react-i18next';
 import { Mail, MapPin, Phone } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 export function ContactDetails({ contacts }) {
+    const { t } = useTranslation();
     return (
         <div className="contact-details">
             <address>
                 <a href={'mailto:' + contacts.email}><Mail size={21} aria-hidden="true" />{contacts.email}</a>
                 <a href={'tel:' + contacts.phone.value}><Phone size={21} aria-hidden="true" />{contacts.phone.label}</a>
-                <p><MapPin size={21} aria-hidden="true" />{contacts.address}</p>
+                <p><MapPin size={21} aria-hidden="true" />{t(contacts.address)}</p>
             </address>
-            <a className="editorial-link" href={contacts.sourceUrl}>Официальная страница контактов</a>
+            <a className="editorial-link" href={contacts.sourceUrl}>{t('contacts.official')}</a>
         </div>
     );
 }
 
 export function CollegeMap({ mapUrl, mapEmbedUrl }) {
+    const { t } = useTranslation();
     return (
         <div className="college-map">
+            <a className="editorial-link" href={mapUrl}>{t('contacts.openMap')}</a>
             {mapEmbedUrl ? (
-                <iframe src={mapEmbedUrl} title="Расположение Engineering College на карте" loading="lazy" referrerPolicy="no-referrer" />
+                <iframe
+                    src={mapEmbedUrl}
+                    title={t('contacts.mapLabel')}
+                    loading="lazy"
+                    referrerPolicy="no-referrer"
+                    width={540}
+                    height={320}
+                />
             ) : (
                 <div className="college-map-preview">
                     <MapPin size={34} strokeWidth={1.6} aria-hidden="true" />
                     <p>Engineering College</p>
                 </div>
             )}
-            <a className="editorial-link" href={mapUrl}>Открыть адрес на карте</a>
         </div>
     );
 }
 
 export function FaqAccordion({ questions }) {
+    const { t } = useTranslation();
     return (
         <div className="contact-faq">
             {questions.map(({ id, question, answer, to, link }) => (
                 <details key={id} name="contact-faq">
-                    <summary>{question}</summary>
+                    <summary>{t(question)}</summary>
                     <div className="faq-answer">
-                        <p>{answer}</p>
-                        {to ? <Link className="editorial-link" to={to}>{link}</Link> : null}
+                        <p>{t(answer)}</p>
+                        {to ? <Link className="editorial-link" to={to}>{t(link)}</Link> : null}
                     </div>
                 </details>
             ))}

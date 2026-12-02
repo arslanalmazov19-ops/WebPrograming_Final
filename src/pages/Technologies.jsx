@@ -1,19 +1,23 @@
+import { useTranslation } from 'react-i18next';
 import ProgramPage, { ProgramLink, ProgramSection } from '../components/program/ProgramPage';
 import TopicList from '../components/program/TopicList';
+import EmiSlot from '../components/emi/EmiSlot';
 import { technologyGroups } from '../data/technologies';
 
 export default function Technologies() {
+    const { t } = useTranslation();
     return (
-        <ProgramPage
-            title="Технологии"
-            description="Примеры языков и инструментов для разных задач разработки: от интерфейсов и серверов до работы с данными и тестирования."
+        <ProgramPage variant="technologies"
+            title={t('nav.technologies')}
+            description={t('technologies.description')}
         >
             {technologyGroups.map(({ id, title, items }) => (
-                <ProgramSection key={id} id={id} title={title}>
+                <ProgramSection key={id} id={id} title={t(title)}>
                     <TopicList items={items} productNames />
                 </ProgramSection>
             ))}
-            <ProgramLink to="/curriculum">Открыть дорожную карту</ProgramLink>
+            <ProgramLink to="/curriculum">{t('common.roadmap')}</ProgramLink>
+            <EmiSlot destination="technologies" />
         </ProgramPage>
     );
 }

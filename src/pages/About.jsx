@@ -1,18 +1,20 @@
+import { useTranslation } from 'react-i18next';
 import ProgramPage, { ProgramLink, ProgramSection } from '../components/program/ProgramPage';
 import TopicList from '../components/program/TopicList';
 import { aboutIntro, benefits, graduateSkills } from '../data/about';
 
 export default function About() {
+    const { t } = useTranslation();
     return (
-        <ProgramPage title="О направлении" description={aboutIntro}>
-            <ProgramSection id="program-benefits" title="Преимущества направления">
+        <ProgramPage variant="about" title={t('nav.about')} description={t(aboutIntro)}>
+            <ProgramSection id="program-benefits" title={t('about.benefits')}>
                 <TopicList items={benefits} />
             </ProgramSection>
-            <ProgramSection id="graduate-skills" title="Навыки выпускника">
-                <p className="program-section-note">К этим навыкам стоит стремиться при освоении программной инженерии.</p>
+            <ProgramSection id="graduate-skills" title={t('about.skills')}>
+                <p className="program-section-note">{t('about.skillsNote')}</p>
                 <TopicList items={graduateSkills} />
             </ProgramSection>
-            <ProgramLink to="/curriculum">Открыть дорожную карту</ProgramLink>
+            <ProgramLink to="/curriculum">{t('common.roadmap')}</ProgramLink>
         </ProgramPage>
     );
 }

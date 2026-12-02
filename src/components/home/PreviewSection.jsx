@@ -1,34 +1,31 @@
+import { useTranslation } from 'react-i18next';
+import { localizeEntry } from '../../data/localizeEntry';
 import HomeSection from './HomeSection';
+import ContentPlaceholder, { PlaceholderArtwork } from '../content/ContentPlaceholder';
+import { ContentDate, ContentImage } from '../content/ContentLists';
 
-const dateFormatter = new Intl.DateTimeFormat('ru-RU', { dateStyle: 'long', timeZone: 'UTC' });
-
-export default function PreviewSection({ id, title, entries, emptyMessage, link }) {
+export default function PreviewSection({ id, title, entries, emptyMessage, link, kind }) {
+    const { i18n } = useTranslation();
     return (
         <HomeSection id={id} title={title} link={link}>
             {entries.length ? (
                 <ul className="home-previews" role="list">
-                    {entries.slice(0, 3).map(({ id: entryId, title, summary, date, image }) => (
-                        <li key={entryId}>
-                            <article className="home-preview">
-                                {image ? (
-                                    <img
-                                        src={image.src}
-                                        alt={image.alt}
-                                        width={image.width}
-                                        height={image.height}
-                                        loading="lazy"
-                                        decoding="async"
-                                    />
-                                ) : null}
-                                {date ? <time dateTime={date}>{dateFormatter.format(new Date(date))}</time> : null}
-                                <h3>{title}</h3>
-                                <p>{summary}</p>
-                            </article>
-                        </li>
-                    ))}
+                    {entries.slice(0, 3).map(entry => {
+                        const { id: entryId, title, summary, date, image } = localizeEntry(entry, i18n.resolvedLanguage);
+                        return (
+                            <li key={entryId}>
+                                <article className="home-preview">
+                                    {image ? <ContentImage image={image} /> : <PlaceholderArtwork kind={kind} />}
+                                    <ContentDate date={date} />
+                                    <h3>{title}</h3>
+                                    <p>{summary}</p>
+                                </article>
+                            </li>
+                        );
+                    })}
                 </ul>
             ) : (
-                <p className="home-empty">{emptyMessage}</p>
+                <ContentPlaceholder kind={kind} message={emptyMessage} />
             )}
         </HomeSection>
     );

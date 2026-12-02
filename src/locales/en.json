@@ -1,0 +1,502 @@
+{
+  "nav": {
+    "study": "Study",
+    "practice": "Practice & Careers",
+    "college": "College",
+    "about": "About the Program",
+    "curriculum": "Curriculum",
+    "technologies": "Technologies",
+    "teachers": "Teachers",
+    "projects": "Projects",
+    "career": "Careers",
+    "interactive": "Interactive",
+    "home": "Home",
+    "news": "News",
+    "contacts": "Contact",
+    "aboutDescription": "Benefits and skills",
+    "curriculumDescription": "Three-year roadmap",
+    "technologiesDescription": "Languages and tools",
+    "teachersDescription": "Program team",
+    "projectsDescription": "Student work and achievements",
+    "careerDescription": "Roles and internships",
+    "interactiveDescription": "Quiz and terminal",
+    "homeDescription": "Program overview",
+    "newsDescription": "Events and announcements",
+    "contactsDescription": "Address, map, and feedback",
+    "menu": "Menu",
+    "label": "Main navigation",
+    "language": "Site language"
+  },
+  "common": {
+    "skip": "Skip to Content",
+    "roadmap": "View the Roadmap",
+    "contactCollege": "Contact the College",
+    "title": "Software Engineering | Engineering College",
+    "pageTitle": "{{page}} | Software Engineering"
+  },
+  "home": {
+    "benefits": "What You’ll Learn",
+    "technologies": "Development Technologies",
+    "viewTechnologies": "Explore Technologies",
+    "viewProjects": "Browse Projects",
+    "achievements": "Student Achievements",
+    "news": "Program News",
+    "allNews": "All News",
+    "headlineCode": "Code.",
+    "headlineBuild": "Build.",
+    "headlineFuture": "Change the Future.",
+    "editorUnderstand": "Understand the problem",
+    "editorCode": "Write the code",
+    "editorCheck": "Check the result",
+    "heroDescription": "Learn to code and build projects at <college>Engineering College</college>.",
+    "admissions": "Learn About Admissions",
+    "interactive": "IT Challenge and SE Terminal",
+    "admissionsTitle": "Applying to <program>Software Engineering</program>",
+    "admissionsDescription": "Contact the college to learn about admission requirements and ask questions about the program.",
+    "features": {
+      "idea": {
+        "title": "From Idea to Project",
+        "description": "Turn a task into a working product you can demonstrate and discuss."
+      },
+      "stack": {
+        "title": "From Interface to Server",
+        "description": "Learn how the interface, server, and data work together."
+      },
+      "engineering": {
+        "title": "Engineering Practice",
+        "description": "Learn to explain your decisions, test your code, and improve the result."
+      },
+      "frontend": {
+        "title": "Frontend",
+        "description": "Interfaces and user interaction."
+      },
+      "backend": {
+        "title": "Backend",
+        "description": "Server logic and APIs."
+      },
+      "database": {
+        "title": "Databases",
+        "description": "Storage, relationships, and queries."
+      },
+      "git": {
+        "title": "Version Control",
+        "description": "Change history and collaboration on code."
+      }
+    }
+  },
+  "about": {
+    "benefits": "Program Benefits",
+    "skills": "Graduate Skills",
+    "skillsNote": "Work toward these skills as you learn software engineering.",
+    "intro": "Software engineering covers the entire software lifecycle, from understanding the problem and designing a solution to development, testing, and maintenance.",
+    "topics": {
+      "real": {
+        "title": "Solve Real Problems",
+        "description": "Hands-on assignments and projects show how to apply theory to a concrete problem."
+      },
+      "product": {
+        "title": "See the Whole Product",
+        "description": "The interface, server, and data are connected parts of one system."
+      },
+      "quality": {
+        "title": "Build Quality In",
+        "description": "Testing scenarios, gathering feedback, and improving code help the product evolve after its first release."
+      },
+      "design": {
+        "title": "Design a Solution",
+        "description": "Clarify requirements, break the problem into parts, and choose an implementation approach."
+      },
+      "code": {
+        "title": "Write and Test Code",
+        "description": "Write readable code, reproduce bugs, and use tests to verify key scenarios."
+      },
+      "team": {
+        "title": "Collaborate on Code",
+        "description": "Use version control, discuss changes, and explain technical decisions."
+      }
+    }
+  },
+  "curriculum": {
+    "description": "Follow the roadmap from your first programs to a team project. Choose a year to see example tasks.",
+    "noteTitle": "Sample Roadmap.",
+    "note": "These stages show one way to build your skills. The official curriculum has yet to be published on this site.",
+    "tools": "Explore Languages and Tools",
+    "yearLabel": "Year of study",
+    "year": "Year {{year}}",
+    "foundations": {
+      "title": "Development Foundations",
+      "summary": "Solve small problems with code and check your own results.",
+      "analyze": {
+        "title": "Analyze the Problem",
+        "description": "Identify inputs, expected results, and edge cases."
+      },
+      "write": {
+        "title": "Write a Program",
+        "description": "Use conditionals, loops, functions, and collections."
+      },
+      "verify": {
+        "title": "Test and Save the Solution",
+        "description": "Reproduce bugs, test different inputs, and save your changes in Git."
+      }
+    },
+    "applications": {
+      "title": "Application Development",
+      "summary": "Connect an interface, a server, and a database in one application.",
+      "interface": {
+        "title": "Build an Interface",
+        "description": "Plan user actions, application state, and error handling."
+      },
+      "server": {
+        "title": "Connect the Server and Data",
+        "description": "Define a data model, design an API, and connect it to the interface."
+      },
+      "test": {
+        "title": "Test Key Scenarios",
+        "description": "Cover core logic with tests and check how the parts of the application work together."
+      }
+    },
+    "team": {
+      "title": "Team Project",
+      "summary": "Go from defining a problem to demonstrating a working product.",
+      "plan": {
+        "title": "Plan the Work",
+        "description": "Agree on requirements, assign tasks, and define what counts as done."
+      },
+      "build": {
+        "title": "Build and Test the Product",
+        "description": "Merge the team’s changes, review the code, and fix any issues you find."
+      },
+      "present": {
+        "title": "Present the Result",
+        "description": "Prepare a demo and documentation, gather feedback, and identify improvements."
+      }
+    }
+  },
+  "technologies": {
+    "description": "Explore languages and tools for building interfaces and servers, working with data, and testing software.",
+    "languages": "Programming and Query Languages",
+    "tools": "Libraries and Tools",
+    "javascript": "Adds interactivity to web interfaces and can also run on the server.",
+    "typescript": "Adds type checking to JavaScript to help catch errors before running the code.",
+    "python": "Useful for automation, server applications, and data processing.",
+    "sql": "Retrieves, joins, and updates data in relational databases.",
+    "react": "A library for building interfaces from reusable components.",
+    "node": "A runtime for JavaScript outside the browser, for example in APIs and development tools.",
+    "git": "Tracks changes and helps developers combine their work.",
+    "vitest": "Runs automated tests for JavaScript and TypeScript."
+  },
+  "teachers": {
+    "description": "Meet the Software Engineering team.",
+    "team": "Teaching Team"
+  },
+  "career": {
+    "description": "You can start in software development by building interfaces, writing server logic, or testing software. Compare the work and skills for each role.",
+    "roles": "Roles and Career Paths",
+    "usefulSkills": "Useful Skills",
+    "skills": "Skills to Get Started",
+    "tools": "Explore Technologies",
+    "partners": "Partners",
+    "partnersEmpty": "Partner information has yet to be published.",
+    "internships": "Internships",
+    "internshipsEmpty": "No internships have been posted yet.",
+    "frontend": {
+      "title": "Frontend Developer",
+      "description": "Builds interfaces, adapts them for different screens, and tests flows from the user’s perspective.",
+      "skills": "HTML, CSS, JavaScript, accessibility"
+    },
+    "backend": {
+      "title": "Backend Developer",
+      "description": "Designs server logic and APIs, works with data, and handles application errors.",
+      "skills": "A server-side language, HTTP, SQL, testing"
+    },
+    "qa": {
+      "title": "Test Engineer",
+      "description": "Checks how an application behaves under different conditions, reproduces bugs, and helps the team verify fixes.",
+      "skills": "Test cases, bug reports, automation basics"
+    },
+    "read": "Read other people’s code and explain your decisions.",
+    "review": "Work with Git and take part in code reviews.",
+    "test": "Use tests to check results and document your work.",
+    "portfolio": "Build a portfolio that clearly explains each problem and your contribution."
+  },
+  "projects": {
+    "title": "Student Projects",
+    "description": "Student work, creator profiles, and program achievements.",
+    "gallery": "Project Gallery",
+    "all": "All Projects",
+    "students": "Students",
+    "achievements": "Achievements"
+  },
+  "news": {
+    "description": "Announcements, events, and articles from the Software Engineering program.",
+    "all": "All Posts",
+    "allCategories": "All Categories",
+    "back": "Back to News"
+  },
+  "content": {
+    "category": "Category",
+    "count": "Entries found: {{count, number}}",
+    "emptyCategory": "This category has no entries yet.",
+    "more": "Read More",
+    "moreAbout": "Read more about “{{title}}”",
+    "teacherImage": "Teacher Photos",
+    "studentImage": "Student Photos",
+    "projectImage": "Project Image",
+    "achievementImage": "Achievement Photo",
+    "newsImage": "News Cover",
+    "emptyTeachers": "Teacher profiles have yet to be published.",
+    "emptyStudents": "Student profiles have yet to be published.",
+    "emptyProjects": "No projects have been published yet.",
+    "emptyAchievements": "No achievements have been published yet.",
+    "emptyNews": "No news has been published yet."
+  },
+  "contacts": {
+    "description": "Contact the college with questions about the program or admissions.",
+    "addressMap": "Address and Map",
+    "write": "Write an Email",
+    "faq": "Frequently Asked Questions",
+    "official": "Official Contact Page",
+    "openMap": "Open in Google Maps",
+    "mapLabel": "Map of Engineering College, 23 Sukhe-Bator Street, Bishkek",
+    "address": "23 Sukhe-Bator Street, Bishkek, Kyrgyzstan",
+    "admissions": {
+      "question": "Where Can I Confirm Admission Requirements?",
+      "answer": "Email the college or call the number on this page to confirm deadlines, required documents, and admission requirements."
+    },
+    "curriculum": {
+      "question": "Where Can I Find the Curriculum?",
+      "answer": "The site has a program roadmap. Contact the college to request the approved curriculum."
+    },
+    "location": {
+      "question": "How Do I Find the College?",
+      "answer": "The address and map link are in the Address and Map section on this page."
+    }
+  },
+  "form": {
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "nameError": "Enter at least 2 characters for your name.",
+    "emailError": "Enter a valid email address.",
+    "messageError": "Enter at least 10 characters for your message.",
+    "subject": "Question About Software Engineering",
+    "body": "Name: {{name}}\nEmail: {{email}}\n\n{{message}}",
+    "description": "This form creates a draft you can send from your email app.",
+    "prepare": "Prepare Email",
+    "ready": "Your draft is ready to open in your email app.",
+    "open": "Open Email App"
+  },
+  "notFound": {
+    "description": "Page not found.",
+    "title": "404 · Page Not Found",
+    "home": "Back to Home"
+  },
+  "interactive": {
+    "description": "Test your programming fundamentals with eight questions, then explore short programs in Java, Python, and JavaScript.",
+    "onPage": "On This Page"
+  },
+  "challenge": {
+    "options": "Answer choices",
+    "result": "Score: {{score, number}} out of {{total, number}}",
+    "review": "Review Answers",
+    "answer": "Your answer: {{selected}}. Correct answer: {{correct}}.",
+    "restart": "Try Again",
+    "progress": "Question {{current, number}} of {{total, number}}",
+    "complete": "Quiz complete",
+    "answered": "Questions answered",
+    "finish": "Finish Quiz",
+    "next": "Next Question",
+    "foundations": "Programming Fundamentals",
+    "algorithm": {
+      "prompt": "What is an algorithm?",
+      "language": "A programming language",
+      "steps": "A sequence of steps for solving a problem",
+      "storage": "A place to store data",
+      "file": "A file containing a program’s output",
+      "explanation": "An algorithm describes the steps for solving a problem. You can express it in words, a diagram, or code."
+    },
+    "loop": {
+      "prompt": "What will this loop print?",
+      "explanation": "The index starts at 0. When i = 3, the condition i < 3 is false, so the loop does not print 3."
+    },
+    "java": {
+      "prompt": "Which Java type stores whole numbers?",
+      "explanation": "int stores integers. double stores floating-point numbers, boolean stores logical values, and String stores text."
+    },
+    "html": {
+      "prompt": "Which HTML element creates a link to another page?",
+      "explanation": "The <a> element creates a link with the href attribute. href gives the address of a page or another resource."
+    },
+    "css": {
+      "prompt": "Which CSS property sets the space inside an element’s border?",
+      "explanation": "padding sets the space between the content and the border. margin sets the space outside the border."
+    },
+    "javascript": {
+      "prompt": "What does the expression 3 === \"3\" return?",
+      "explanation": "Strict equality (===) checks value types. The comparison is between a number and a string, so it returns false."
+    },
+    "gitStatus": {
+      "prompt": "Which Git command shows the state of the working tree?",
+      "explanation": "git status shows working tree changes, staged changes, and untracked files."
+    },
+    "gitCommit": {
+      "prompt": "Which command saves staged changes in Git history?",
+      "explanation": "git add stages changes, and git commit records the staged state in the repository history."
+    }
+  },
+  "terminal": {
+    "welcome": "Type help to see available commands.",
+    "about": "Software Engineering covers designing, developing, testing, and maintaining software.",
+    "skills": "Algorithms, programming, testing, Git, and teamwork.",
+    "unknown": "Unknown command. Type help for the command list.",
+    "cleared": "Screen cleared.",
+    "result": "Example output:",
+    "description": "A demo terminal with code examples and their output.",
+    "shortcuts": "Quick commands",
+    "output": "Terminal output",
+    "command": "Terminal command",
+    "submit": "Run",
+    "keyboard": "↑ / ↓ to browse history. Enter to run.",
+    "history": "Command History",
+    "emptyHistory": "No commands yet.",
+    "help": {
+      "list": "List commands",
+      "clear": "Clear the screen",
+      "about": "About the Software Engineering program",
+      "skills": "Software engineering skills",
+      "java": "Show an addition example",
+      "python": "Show a loop example",
+      "javascript": "Show an array example"
+    }
+  },
+  "mascot": {
+    "name": "EMI",
+    "tap": "Tap EMI",
+    "states": {
+      "idle": "Floating",
+      "greeting": "Greeting",
+      "typing": "Typing",
+      "coding": "Running code",
+      "thinking": "Thinking",
+      "happy": "Happy",
+      "surprised": "Surprised",
+      "sleeping": "Sleeping",
+      "success": "Command completed",
+      "unknown": "Unknown command",
+      "loading": "Loading"
+    },
+    "lines": {
+      "idle": "Try the help command.",
+      "greeting": "Hi! I’m Emi.",
+      "typing": "Let’s write some code!",
+      "coding": "Running the code…",
+      "thinking": "Let’s see what happens…",
+      "loading": "Loading the example…",
+      "happy": "Hooray!",
+      "surprised": "Oh!",
+      "sleeping": "I think it’s time for a little rest.",
+      "success": "Great work!",
+      "unknown": "I don’t know that command. Try help.",
+      "quiz": "I’m following your progress. Good luck!",
+      "quizPerfect": "All {{total, number}} correct! Great work!",
+      "quizFinished": "You got {{score, number}} out of {{total, number}}. Thanks for taking the quiz!",
+      "tickle": "Hey, that tickles!",
+      "laugh": "Hee-hee. Okay, that was funny!",
+      "awake": "I’m awake! What shall we do?"
+    },
+    "preview": {
+      "description": "Enter a command in SE Terminal or start IT Challenge. Tap EMI for a hint.",
+      "states": "States",
+      "motion": "Animate EMI",
+      "automaticSpeech": "Automatic EMI messages"
+    },
+    "tips": {
+      "terminal": "Try help",
+      "challenge": "Good luck!",
+      "tickle": "That tickles!"
+    },
+    "speech": {
+      "welcome": [
+        "Hi! I'm Emi.",
+        "Good to see you!",
+        "I'm here if you need me."
+      ],
+      "demo": [
+        "Let's see what happens…",
+        "Running the example.",
+        "Here's a bit of code."
+      ],
+      "success": [
+        "That command worked!",
+        "Done!",
+        "We did it."
+      ],
+      "unknown": [
+        "I don't know that command.",
+        "Try typing help.",
+        "Check the command name."
+      ],
+      "quizStart": [
+        "Good luck with the quiz!",
+        "Let's start. I'm right here.",
+        "Take your time."
+      ],
+      "quizEnd": [
+        "Quiz complete!",
+        "That's all the questions.",
+        "Thanks for taking the quiz!"
+      ],
+      "sleep": [
+        "Time for a little rest.",
+        "I'll take a short nap.",
+        "Yawn. Be right back."
+      ],
+      "awake": [
+        "I'm back!",
+        "I'm awake. Shall we continue?",
+        "Rested and ready!"
+      ],
+      "tap": [
+        "Nice to meet you!",
+        "I see you!"
+      ],
+      "quizTap": [
+        "You've got this!",
+        "Read at your own pace."
+      ],
+      "tickle": [
+        "Hey, that tickles!",
+        "Hee-hee, you got me!"
+      ],
+      "ambient": [
+        "A short break can help.",
+        "I like short commands.",
+        "It's cozy by the terminal.",
+        "Read code one line at a time.",
+        "What shall we build today?",
+        "Small steps count, too.",
+        "There goes the cursor again.",
+        "I like this blue glow.",
+        "Got a project idea?",
+        "I wonder what this code does.",
+        "One example is a good start.",
+        "I like seeing you work."
+      ]
+    },
+    "settings": {
+      "title": "EMI Settings",
+      "visible": "Show EMI",
+      "animate": "Animate EMI",
+      "automaticSpeech": "Automatic EMI Messages",
+      "description": "EMI is an unofficial character of the Software Engineering site."
+    }
+  },
+  "categories": {
+    "web": "Web",
+    "mobile": "Mobile Apps",
+    "data": "Data & AI",
+    "other": "Other",
+    "announcements": "Announcements",
+    "events": "Events"
+  }
+}

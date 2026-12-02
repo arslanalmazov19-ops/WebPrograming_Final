@@ -1,8 +1,10 @@
+import { useTranslation } from 'react-i18next';
 import { useId } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { EntryList } from './ContentLists';
 
-export default function CategoryEntries({ entries, categories, allLabel, emptyMessage, getRoute, layout }) {
+export default function CategoryEntries({ entries, categories, allLabel, emptyMessage, getRoute, layout, kind }) {
+    const { t } = useTranslation();
     const controlId = useId();
     const [params, setParams] = useSearchParams();
     const requested = params.get('category');
@@ -19,19 +21,20 @@ export default function CategoryEntries({ entries, categories, allLabel, emptyMe
     return (
         <>
             <div className="category-bar">
-                <label htmlFor={controlId}>Категория</label>
+                <label htmlFor={controlId}>{t('content.category')}</label>
                 <select id={controlId} name="category" value={selected} onChange={changeCategory}>
                     <option value="">{allLabel}</option>
-                    {categories.map(({ id, label }) => <option key={id} value={id}>{label}</option>)}
+                    {categories.map(({ id, label }) => <option key={id} value={id}>{t(label)}</option>)}
                 </select>
-                <p role="status">Найдено записей: {visible.length}</p>
+                <p role="status">{t('content.count', { count: visible.length })}</p>
             </div>
             <EntryList
                 entries={visible}
                 categories={categories}
-                emptyMessage={entries.length && selected ? 'В этой категории пока нет записей.' : emptyMessage}
+                emptyMessage={entries.length && selected ? t('content.emptyCategory') : emptyMessage}
                 getRoute={getRoute}
                 layout={layout}
+                kind={entries.length && selected && !visible.length ? undefined : kind}
             />
         </>
     );

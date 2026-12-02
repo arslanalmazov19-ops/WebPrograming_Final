@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next';
 import { ProgramSection } from '../components/program/ProgramPage';
 import EditorialPage from '../components/content/EditorialPage';
 import CategoryEntries from '../components/content/CategoryEntries';
@@ -7,19 +8,20 @@ import { projects, projectCategories } from '../data/projects';
 import { students } from '../data/students';
 
 export default function Projects() {
+    const { t } = useTranslation();
     return (
-        <EditorialPage title="Проекты студентов" description="Студенческие работы, профили авторов и достижения направления.">
+        <EditorialPage variant="projects" title={t('projects.title')} description={t('projects.description')}>
             <div className="editorial-reveal">
-                <ProgramSection id="project-gallery" title="Галерея проектов">
-                    <CategoryEntries entries={projects} categories={projectCategories} allLabel="Все проекты" emptyMessage="Проекты пока не опубликованы." />
+                <ProgramSection id="project-gallery" title={t('projects.gallery')}>
+                    <CategoryEntries entries={projects} kind="project" categories={projectCategories} allLabel={t('projects.all')} emptyMessage={t('content.emptyProjects')} />
                 </ProgramSection>
             </div>
-            <div className="editorial-reveal">
-                <ProgramSection id="project-students" title="Студенты">
-                    <ProfileGrid profiles={students} emptyMessage="Профили студентов пока не опубликованы." />
+            <div className="editorial-reveal project-community">
+                <ProgramSection id="project-students" title={t('projects.students')}>
+                    <ProfileGrid profiles={students} kind="student" emptyMessage={t('content.emptyStudents')} />
                 </ProgramSection>
-                <ProgramSection id="project-achievements" title="Достижения">
-                    <EntryList entries={achievements} emptyMessage="Достижения пока не опубликованы." layout="rows" />
+                <ProgramSection id="project-achievements" title={t('projects.achievements')}>
+                    <EntryList entries={achievements} kind="achievement" emptyMessage={t('content.emptyAchievements')} layout="rows" />
                 </ProgramSection>
             </div>
         </EditorialPage>
