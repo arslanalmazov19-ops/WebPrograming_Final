@@ -13,7 +13,7 @@ export default function Roadmap({ stages }) {
         if (year === active.year) return;
         const next = new URLSearchParams(searchParams);
         next.set('year', year);
-        setSearchParams(next);
+        setSearchParams(next, { preventScrollReset: true });
     }
 
     function handleKeyDown(event, index) {
@@ -40,9 +40,9 @@ export default function Roadmap({ stages }) {
     }
 
     return (
-        <div className="roadmap">
+        <div className="roadmap" style={{ '--roadmap-progress': (stages.indexOf(active) + 1) / stages.length }}>
             <div className="roadmap-tabs" role="tablist" aria-label={t('curriculum.yearLabel')} ref={tabList}>
-                {stages.map(({ year }, index) => (
+                {stages.map(({ year, title }, index) => (
                     <button
                         type="button"
                         role="tab"
@@ -54,11 +54,12 @@ export default function Roadmap({ stages }) {
                         onClick={() => selectYear(year)}
                         onKeyDown={event => handleKeyDown(event, index)}
                     >
-                        {t('curriculum.year', { year })}
+                        <span className="roadmap-tab-year">{t('curriculum.year', { year })}</span>
+                        <span className="roadmap-tab-title">{t(title)}</span>
                     </button>
                 ))}
             </div>
-            {stages.map(({ year, title, summary, milestones }) => (
+            {stages.map(({ year, title, milestones }) => (
                 <div
                     className="roadmap-panel"
                     key={year}
@@ -69,13 +70,9 @@ export default function Roadmap({ stages }) {
                     tabIndex={0}
                 >
                     <h2>{t(title)}</h2>
-                    <p>{t(summary)}</p>
                     <ol className="roadmap-milestones">
                         {milestones.map(milestone => (
-                            <li key={milestone.title}>
-                                <h3>{t(milestone.title)}</h3>
-                                <p>{t(milestone.description)}</p>
-                            </li>
+                            <li key={milestone}>{t(milestone)}</li>
                         ))}
                     </ol>
                 </div>

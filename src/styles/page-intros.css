@@ -121,7 +121,9 @@
     background: #fff;
 }
 
-.intro-steps span:first-child {
+.program-page-curriculum:has(.roadmap-tabs button:nth-child(1)[aria-selected="true"]) .intro-steps span:nth-of-type(1),
+.program-page-curriculum:has(.roadmap-tabs button:nth-child(2)[aria-selected="true"]) .intro-steps span:nth-of-type(2),
+.program-page-curriculum:has(.roadmap-tabs button:nth-child(3)[aria-selected="true"]) .intro-steps span:nth-of-type(3) {
     border-color: var(--primary);
     background: var(--primary);
     color: var(--white);

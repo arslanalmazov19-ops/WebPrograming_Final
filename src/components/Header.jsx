@@ -3,7 +3,8 @@ import {
     ArrowUpRight, BookOpen, BriefcaseBusiness, ChevronDown, CodeXml, FolderCode,
     GraduationCap, House, Mail, Newspaper, Terminal, UsersRound
 } from 'lucide-react';
-import { Link, NavLink, useLocation } from 'react-router-dom';
+import { useLocation } from 'react-router-dom';
+import Link, { SiteNavLink as NavLink } from './SiteLink';
 import { useTranslation } from 'react-i18next';
 import LanguageSwitcher from './LanguageSwitcher';
 import EmiSettings from './emi/EmiSettings';

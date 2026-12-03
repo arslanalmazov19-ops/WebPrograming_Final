@@ -45,6 +45,63 @@ export default function Terminal({ onDraftChange, onReaction }) {
 
     useEffect(() => {
         const output = outputRef.current;
+        let touch;
+
+        function atScrollableEdge(delta) {
+            const limit = output.scrollHeight - output.clientHeight;
+            return limit > 1 && (delta < 0 ? output.scrollTop <= 1 : output.scrollTop >= limit - 1);
+        }
+
+        function handOffWheel(event) {
+            if (!event.cancelable || event.ctrlKey || event.shiftKey || Math.abs(event.deltaX) >= Math.abs(event.deltaY)) return;
+            if (!atScrollableEdge(event.deltaY)) return;
+
+            // Some wheel sequences stay latched to the output after it reaches an edge.
+            event.preventDefault();
+            const unit = event.deltaMode === 1 ? parseFloat(getComputedStyle(output).lineHeight)
+                : event.deltaMode === 2 ? window.innerHeight : 1;
+            window.scrollBy(0, event.deltaY * unit);
+        }
+
+        function rememberTouch(event) {
+            if (event.touches.length !== 1) {
+                touch = null;
+                return;
+            }
+            const { clientX, clientY } = event.touches[0];
+            touch = { x: clientX, startY: clientY, y: clientY };
+        }
+
+        function handOffTouch(event) {
+            if (!touch || !event.cancelable || event.touches.length !== 1) return;
+            const { clientX, clientY } = event.touches[0];
+            const delta = touch.y - clientY;
+            touch.y = clientY;
+            if (Math.abs(touch.startY - clientY) <= Math.abs(touch.x - clientX) || !delta || !atScrollableEdge(delta)) return;
+            event.preventDefault();
+            window.scrollBy(0, delta);
+        }
+
+        function resetTouch() {
+            touch = null;
+        }
+
+        output.addEventListener('wheel', handOffWheel, { passive: false });
+        output.addEventListener('touchstart', rememberTouch, { passive: true });
+        output.addEventListener('touchmove', handOffTouch, { passive: false });
+        output.addEventListener('touchend', resetTouch);
+        output.addEventListener('touchcancel', resetTouch);
+        return () => {
+            output.removeEventListener('wheel', handOffWheel);
+            output.removeEventListener('touchstart', rememberTouch);
+            output.removeEventListener('touchmove', handOffTouch);
+            output.removeEventListener('touchend', resetTouch);
+            output.removeEventListener('touchcancel', resetTouch);
+        };
+    }, []);
+
+    useEffect(() => {
+        const output = outputRef.current;
         output.scrollTop = output.scrollHeight;
     }, [session.transcript]);
 

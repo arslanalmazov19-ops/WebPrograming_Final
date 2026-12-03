@@ -19,10 +19,10 @@ const benefits = [
 ];
 
 const technologies = [
-    { title: 'home.features.frontend.title', description: 'home.features.frontend.description', Icon: LayoutTemplate },
-    { title: 'home.features.backend.title', description: 'home.features.backend.description', Icon: Server },
-    { title: 'home.features.database.title', description: 'home.features.database.description', Icon: Database },
-    { title: 'home.features.git.title', description: 'home.features.git.description', Icon: GitBranch }
+    { title: 'home.features.frontend.title', description: 'home.features.frontend.description', Icon: LayoutTemplate, to: '/technologies#tech-react' },
+    { title: 'home.features.backend.title', description: 'home.features.backend.description', Icon: Server, to: '/technologies#tech-node' },
+    { title: 'home.features.database.title', description: 'home.features.database.description', Icon: Database, to: '/technologies#tech-sql' },
+    { title: 'home.features.git.title', description: 'home.features.git.description', Icon: GitBranch, to: '/technologies#tech-git' }
 ];
 
 function Home() {

@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next';
 import { Mail, MapPin, Phone } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import Link from '../SiteLink';
 
 export function ContactDetails({ contacts }) {
     const { t } = useTranslation();
