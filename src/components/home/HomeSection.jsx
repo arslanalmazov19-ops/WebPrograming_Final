@@ -1,5 +1,5 @@
 import { ArrowUpRight } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import Link from '../SiteLink';
 
 export default function HomeSection({ id, title, link, tone, children }) {
     return (

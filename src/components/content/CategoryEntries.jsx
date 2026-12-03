@@ -15,7 +15,7 @@ export default function CategoryEntries({ entries, categories, allLabel, emptyMe
         const next = new URLSearchParams(params);
         if (event.target.value) next.set('category', event.target.value);
         else next.delete('category');
-        setParams(next);
+        setParams(next, { preventScrollReset: true });
     }
 
     return (

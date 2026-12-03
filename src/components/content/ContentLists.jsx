@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next';
 import { localizeEntry } from '../../data/localizeEntry';
-import { Link } from 'react-router-dom';
+import Link from '../SiteLink';
 import ContentPlaceholder, { PlaceholderArtwork } from './ContentPlaceholder';
 
 const dateFormatters = Object.fromEntries(['ky', 'ru', 'en'].map(language => [

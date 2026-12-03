@@ -1,6 +1,6 @@
 import { Trans, useTranslation } from 'react-i18next';
 import { ArrowUpRight, CodeXml } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import Link from '../SiteLink';
 import { homeContent } from '../../data/home';
 import EmiSlot from '../emi/EmiSlot';
 

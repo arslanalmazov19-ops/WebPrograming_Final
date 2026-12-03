@@ -376,31 +376,6 @@
     line-height: 1.55;
 }
 
-@keyframes editorial-enter {
-    from { transform: translateY(9px); }
-    to { transform: translateY(0); }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-    .contact-faq details[open] .faq-answer {
-        animation: editorial-enter 380ms ease-out both;
-    }
-
-    @media (hover: hover) {
-        .editorial-button,
-        .profile-card,
-        .entry-list-grid .entry {
-            transition: transform 160ms ease;
-        }
-
-        .editorial-button:hover,
-        .profile-card:hover,
-        .entry-list-grid .entry:hover {
-            transform: translateY(-2px);
-        }
-    }
-}
-
 @media (width <= 900px) {
     .profile-grid,
     .entry-list-grid {

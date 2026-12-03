@@ -26,16 +26,6 @@
     gap: clamp(16px, 3vw, 32px);
 }
 
-.interactive-sr {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    padding: 0;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
-}
-
 .challenge-panel,
 .terminal-panel {
     min-width: 0;
@@ -265,7 +255,7 @@
     min-height: 200px;
     max-height: 360px;
     overflow: auto;
-    overscroll-behavior: contain;
+    overscroll-behavior: auto;
     padding: 12px;
     border: 1px solid var(--terminal-edge);
     border-radius: 8px;
@@ -364,21 +354,12 @@
     gap: 6px;
     max-height: 220px;
     overflow: auto;
-    overscroll-behavior: contain;
+    overscroll-behavior: auto;
     padding: 6px;
     scroll-padding-block: 6px;
 }
 
-@keyframes interactive-appear {
-    from { transform: translateY(8px); }
-    to { transform: translateY(0); }
-}
-
 @media (prefers-reduced-motion: no-preference) {
-    .interactive-grid > section {
-        animation: interactive-appear 320ms ease-out both;
-    }
-
     .interactive-button,
     .terminal-key {
         transition: transform 150ms ease;

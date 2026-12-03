@@ -117,58 +117,36 @@
     }
   },
   "curriculum": {
-    "description": "Follow the roadmap from your first programs to a team project. Choose a year to see example tasks.",
-    "noteTitle": "Sample Roadmap.",
-    "note": "These stages show one way to build your skills. The official curriculum has yet to be published on this site.",
+    "description": "Three years of professional development, from getting to know the program to launching a project of your own.",
+    "noteTitle": "Program roadmap.",
+    "note": "A project team member supplied this overview. Contact the college for the approved curriculum.",
     "tools": "Explore Languages and Tools",
     "yearLabel": "Year of study",
     "year": "Year {{year}}",
-    "foundations": {
-      "title": "Development Foundations",
-      "summary": "Solve small problems with code and check your own results.",
-      "analyze": {
-        "title": "Analyze the Problem",
-        "description": "Identify inputs, expected results, and edge cases."
+    "stages": {
+      "1": {
+        "title": "Foundation",
+        "milestones": {
+          "1": "Condensed general education program for grades 10 and 11",
+          "2": "Work on team projects",
+          "3": "Introduction to the chosen field"
+        }
       },
-      "write": {
-        "title": "Write a Program",
-        "description": "Use conditionals, loops, functions, and collections."
+      "2": {
+        "title": "Professional Development",
+        "milestones": {
+          "1": "Study programming languages",
+          "2": "Work in teams",
+          "3": "Complete a mandatory internship"
+        }
       },
-      "verify": {
-        "title": "Test and Save the Solution",
-        "description": "Reproduce bugs, test different inputs, and save your changes in Git."
-      }
-    },
-    "applications": {
-      "title": "Application Development",
-      "summary": "Connect an interface, a server, and a database in one application.",
-      "interface": {
-        "title": "Build an Interface",
-        "description": "Plan user actions, application state, and error handling."
-      },
-      "server": {
-        "title": "Connect the Server and Data",
-        "description": "Define a data model, design an API, and connect it to the interface."
-      },
-      "test": {
-        "title": "Test Key Scenarios",
-        "description": "Cover core logic with tests and check how the parts of the application work together."
-      }
-    },
-    "team": {
-      "title": "Team Project",
-      "summary": "Go from defining a problem to demonstrating a working product.",
-      "plan": {
-        "title": "Plan the Work",
-        "description": "Agree on requirements, assign tasks, and define what counts as done."
-      },
-      "build": {
-        "title": "Build and Test the Product",
-        "description": "Merge the team’s changes, review the code, and fix any issues you find."
-      },
-      "present": {
-        "title": "Present the Result",
-        "description": "Prepare a demo and documentation, gather feedback, and identify improvements."
+      "3": {
+        "title": "Preparing for the Future",
+        "milestones": {
+          "1": "Prepare for the diploma project",
+          "2": "Prepare to apply to institutions abroad",
+          "3": "Create and launch your own projects"
+        }
       }
     }
   },

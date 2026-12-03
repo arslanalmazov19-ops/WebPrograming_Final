@@ -1,13 +1,13 @@
 import { useTranslation } from 'react-i18next';
-import { useEffect, useRef } from 'react';
-import { Outlet, useLocation, useNavigationType } from 'react-router-dom';
+import { useEffect, useLayoutEffect, useRef } from 'react';
+import { Outlet, ScrollRestoration, useLocation } from 'react-router-dom';
 import Header from './Header';
 import Footer from './Footer';
+import useSurfaceMotion from './useSurfaceMotion';
 
 function Layout() {
     const { t, i18n } = useTranslation();
-    const { pathname } = useLocation();
-    const navigationType = useNavigationType();
+    const { pathname, hash } = useLocation();
     const lastPath = useRef(pathname);
     const mainRef = useRef(null);
 
@@ -19,17 +19,19 @@ function Layout() {
             : heading === '404' ? t('notFound.title') : t('common.pageTitle', { page: heading });
     }, [pathname, t, i18n.resolvedLanguage]);
 
-    useEffect(() => {
+    useLayoutEffect(() => {
         const main = mainRef.current;
 
         if (lastPath.current === pathname) return;
         lastPath.current = pathname;
-        main.focus({ preventScroll: true });
-        if (navigationType !== 'POP') window.scrollTo(0, 0);
-    }, [pathname, navigationType]);
+        const anchor = hash ? document.getElementById(hash.slice(1)) : null;
+        (anchor?.hasAttribute('tabindex') ? anchor : main).focus({ preventScroll: true });
+    }, [pathname, hash]);
+
+    useSurfaceMotion(mainRef, pathname);
 
     useEffect(() => {
-        if (!('IntersectionObserver' in window)) return;
+        if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
         const observer = new IntersectionObserver(entries => {
             for (const entry of entries) {
@@ -61,6 +63,7 @@ function Layout() {
             </main>
 
             <Footer />
+            <ScrollRestoration />
         </>
     );
 }
