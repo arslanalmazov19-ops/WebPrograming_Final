@@ -1,4 +1,23 @@
 {
+  "introWidgets": {
+    "workflow": "Idea to product",
+    "idea": {
+      "label": "Idea",
+      "detail": "Define the problem, who needs a solution, and what the first version must do."
+    },
+    "code": {
+      "label": "Code",
+      "detail": "Turn the idea into a working prototype. Test small changes as you build."
+    },
+    "product": {
+      "label": "Product",
+      "detail": "Try the prototype with users and use their feedback to improve it."
+    },
+    "previousProfile": "Previous teacher profile",
+    "nextProfile": "Next teacher profile",
+    "call": "Call {{phone}}",
+    "email": "Email {{email}}"
+  },
   "nav": {
     "study": "Study",
     "practice": "Practice & Careers",

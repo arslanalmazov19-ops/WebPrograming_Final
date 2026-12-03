@@ -1,4 +1,5 @@
 @import './page-intros.css';
+@import './interactive-headers.css';
 
 .program-page {
     --program-tint: #edf2fa;

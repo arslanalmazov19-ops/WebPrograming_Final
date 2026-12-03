@@ -122,11 +122,6 @@
 
     .home-features li::after { transition: opacity 170ms ease; }
 
-    .program-intro .intro-art {
-        transform: translate(var(--surface-x, 0px), var(--surface-y, 0px));
-        transition: transform 210ms ease-out;
-    }
-
     .home-hero::after {
         translate: var(--surface-x, 0px) var(--surface-y, 0px);
         transition: translate 220ms ease-out;

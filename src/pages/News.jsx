@@ -2,13 +2,8 @@ import { useTranslation } from 'react-i18next';
 import { ProgramSection } from '../components/program/ProgramPage';
 import EditorialPage from '../components/content/EditorialPage';
 import CategoryEntries from '../components/content/CategoryEntries';
-import { news, newsCategories } from '../data/news';
-
-const latestNews = [...news].sort((first, second) => second.date.localeCompare(first.date));
-
-function newsRoute(id) {
-    return '/news/' + encodeURIComponent(id);
-}
+import { newsCategories } from '../data/news';
+import { latestNews, newsRoute } from '../components/content/newsEntries';
 
 export default function News() {
     const { t } = useTranslation();
