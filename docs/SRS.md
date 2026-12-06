@@ -1,9 +1,9 @@
 # Software Requirements Specification: Software Engineering at Engineering College
 
 **Project:** WebPrograming_Final  
-**Revision:** v1 working draft, 6 December 2026  
+**Revision:** v2 after independent AI review, 6 December 2026  
 **Basis:** [Live Netlify site](https://webprograming-final.netlify.app/), [project repository](https://github.com/arslanalmazov19-ops/WebPrograming_Final) and the [OCS assignment](https://ocs.college.edu.kg/mod/assign/view.php?id=9375).  
-**Review status:** Team confirmation, independent AI review and peer review pending. “To clarify” denotes an unconfirmed team decision. “Must” describes required behavior, not a claim that it is already deployed.
+**Review status:** Independent AI findings are recorded in [the review log](srs-review.md); remaining team decisions are marked below. “To clarify” denotes an unconfirmed team decision. “Must” describes required behavior, not a claim that it is already deployed.
 
 ## 1. Goal and audience
 
@@ -30,40 +30,56 @@ MoSCoW: **Must** = release requirement; **Should** = important if time permits; 
 ### Must requirements and acceptance criteria
 
 **FR-01 [Must] — Program navigation (US-01).** The home page shall link to the program overview, curriculum, interactive page and contacts. The program overview shall describe the SE program and expected graduate skills.  
-**Acceptance:** Given the home page is open, when I select **About the Program**, then the program overview heading and graduate-skills content are visible.
+**Acceptance:** Given Home is open, when I activate any entry in this test set, then I see its destination and the corresponding page heading: About the Program → `/about` (program overview and graduate skills), Curriculum → `/curriculum`, Interactive → `/interactive`, Contact → `/contacts`. Run once for each entry.
 
 **FR-02 [Must] — Curriculum stages (US-02).** The curriculum page shall display three stages and present the selected stage’s learning topics and milestones.  
-**Acceptance:** Given the curriculum is showing the first stage, when I select Year 2, then the Year 2 topics replace the Year 1 topics and Year 2 is indicated as selected.
+**Acceptance:** Given a different curriculum stage is selected, when I select Year 1, Year 2 or Year 3, then that year is marked selected and the visible topics and milestones match its reference dataset. Run once for each year. Verify rendering against the project dataset now; approval of its official curriculum claims remains to clarify.
 
 **FR-03 [Must] — Language switching (US-04).** The language control shall offer KG, RU and EN, update navigation and translated headings without leaving the current route, and retain the choice on refresh.  
-**Acceptance:** Given the English home page is open, when I choose KG, then the home heading and navigation appear in Kyrgyz. Given KG is selected on the home page, when I refresh, then the heading remains in Kyrgyz.
+**Acceptance:** Given Home, Curriculum, Interactive or Contact is open, when I select KG, RU or EN, then the route is unchanged, the current navigation labels and page heading use the selected language, and the HTML language is respectively `ky`, `ru` or `en`. Given a language was selected, when I refresh the route, then the same language remains selected. Run the matrix for all four routes and all three languages on the release host.
 
 **FR-04 [Must] — Admissions contact (US-03).** The home page shall provide an admissions link to the contact page, which shall display the college’s official contact information. It shall not begin an online admission application.  
-**Acceptance:** Given the home page is open, when I select **Learn About Admissions**, then the contact page displays an official email link and no application submission form.
+**Acceptance:** Given Home is open, when I select **Learn About Admissions**, then `/contacts` opens, displays the college email address as selectable text and a link to that same address, and does not display an application form. Verify the address against the college-approved reference before release; the approver is to clarify. A phone number or address may be published after verification but is not an FR-04 pass criterion.
 
-**FR-05 [Must] — Quiz (US-05).** IT Challenge shall present eight multiple-choice questions, show progress, and report a score with answer explanations after completion.  
-**Acceptance:** Given the first question has no answer selected, when I try to advance, then the quiz stays on question 1. Given answers to the first seven questions are recorded and an option is selected on question 8, when I finish the quiz, then the score out of 8 is shown and I can open the answer review.
+**FR-05 [Must] — Quiz (US-05).** IT Challenge shall present eight multiple-choice questions, show the current question number out of eight, and report a score with answer explanations after completion.  
+**Acceptance:** Given any of the eight questions is shown without an answer selected, when I try to advance or finish, then the action is unavailable and the indicator still reads Question N of 8 for the current item. Given the documented quiz answer key and an attempt with exactly six correct answers, when I finish after selecting an answer to question 8, then the score is 6/8 and the review shows the selected answer, correct answer and a non-empty explanation for each of the eight questions.
 
 **FR-06 [Must] — Terminal examples (US-06).** SE Terminal shall display bundled code and output for Java, Python and JavaScript example commands. It shall not execute visitor-provided code.  
-**Acceptance:** Given the SE Terminal is open, when I select **run python**, then the terminal displays the preset Python example and its output.
+**Acceptance:** Given SE Terminal is open, when I use `run java`, `run python` or `run javascript`, then it displays the matching preset source and expected output from the project's terminal examples. Run once per command and compare both results with the bundled reference. Given the command field contains `unknown-example`, when I run it, then I see an unsupported-command message and no program executes.
 
 **FR-07 [Must] — Direct links (US-09).** Public routes shall load the intended page on direct navigation or refresh, not the hosting provider’s error page.  
-**Acceptance:** Given a fresh browser tab, when I open the published URL ending in `/interactive`, then the Interactive heading and IT Challenge are visible. Given the Curriculum page is open, when I refresh it, then the Curriculum page reloads rather than showing a hosting error.  
+**Acceptance:** Given a fresh tab, when I paste each in-scope route URL on the release host, then the intended page appears instead of the provider’s 404. Given that route is open, when I refresh, then the same page reappears. Test every released static route in §5, including `/curriculum`, `/interactive` and `/contacts`, plus an existing published article URL if articles are released. Given a nonexistent route, when I open it directly, then the site's localised not-found screen appears with a link to Home.  
 **Observed gap:** On 6 December, Netlify showed “Page not found” when `/interactive`, `/curriculum` and `/contacts` were opened directly, while in-site navigation reached those pages. Fix and retest on the intended release host.
 
 ### Remaining requirements
 
 | ID and priority | Requirement |
 | --- | --- |
-| FR-08 [Should] | Show the contact form with name, email and message. After valid input, prepare a draft in the visitor’s email client; do not send or store it on the site. If a required field is empty or the email is invalid, show a field error and do not open a draft. |
+| FR-08 [Should] | Require name, email and message. Valid input shall prepare a draft addressed to the displayed college email and include the visitor’s name, reply address and message; do not send or store it on the site. If a field is empty or the email is invalid, show the field error without opening a draft. Keep the college email visible and selectable as a fallback if no mail app opens. |
 | FR-09 [Should] | Group technologies by subject and present the selected technology’s short description. |
-| FR-10 [Should] | Show available categories for published student projects. Applying a category filter shall display matching records or an empty-state message. |
+| FR-10 [Should] | If no projects are published, show a “No projects published yet” state on initial load. Otherwise show project categories; a filter with no matches shall display a distinct no-results message and allow the visitor to clear the filter. |
 | FR-11 [Should] | List published news and allow a visitor to open an individual published article. If none is published, show an explicit empty state. |
 | FR-12 [Should] | Show teacher profiles and student achievements only when verified records exist. An empty collection shall display a localised message instead of invented profiles or achievements. |
-| FR-13 [Should] | The site shall expose EMI visibility and motion preferences. Hiding EMI shall not hide or disable other controls. |
-| FR-14 [Could] | The career page may include verified role, partner and internship examples; do not publish unverified partner or internship claims. |
+| FR-13 [Should] | If EMI preferences are released, let visitors hide EMI independently of other controls and switch off nonessential EMI idle movement. System reduced motion shall suppress nonessential EMI floating and decorative transitions regardless of the site control. |
+| FR-14 [Could] | The career page may add verified role examples, partners and internships. Without those optional records, show a general overview of career paths and omit the example lists rather than inventing them. |
 | FR-15 [Could] | The quiz may provide a restart control that clears the previous attempt and returns to question 1. |
 | FR-16 [Won't] | This release will not add website accounts, online application submission, quiz leaderboards or a content administration panel. |
+
+### Release planning check
+
+These are provisional QA and document-work estimates, not a team commitment or a production test report.
+
+| Must | Current evidence | Provisional remaining effort |
+| --- | --- | --- |
+| FR-01 | Home navigation visible; full route/content matrix not run. | 0.5 person-day |
+| FR-02 | Three stage controls observed; official data approval and full fixture test pending. | 0.5–1 person-day after reference available |
+| FR-03 | Three home headings observed; route, refresh and string matrix pending. | 1–2 person-days |
+| FR-04 | Admissions CTA and college email link observed; owner approval pending. | 0.5 person-day after address approval |
+| FR-05 | Quiz entry and eight-question indicator observed; score and review tests not run. | 0.5–1 person-day |
+| FR-06 | Three shortcut controls observed; reference outputs and unsupported command not verified. | 0.5–1 person-day |
+| FR-07 | Netlify direct links failed on three routes; fix and matrix pending. | 1–2 person-days after host choice |
+
+At the start of the three-week window, assign the curriculum approver, email verifier and release host owner. Run the full route and language checks on the selected host before allocating time to optional features. The team must confirm capacity and the external dependencies before committing to the estimate.
 
 ## 4. Non-functional requirements
 
@@ -71,8 +87,8 @@ MoSCoW: **Must** = release requirement; **Should** = important if time permits; 
 | --- | --- |
 | Speed | On the released home page, target median Largest Contentful Paint of at most 2.5 seconds across three cold mobile Lighthouse runs using default mobile throttling. Record the result and reconsider only with the team if hosting or asset constraints prevent it. |
 | Mobile | At 360 px and 768 px viewport widths, verify Home, Curriculum, Interactive and Contact have no page-level horizontal scrolling and that primary controls remain usable. A code region may scroll internally. |
-| Languages | Test KG (`ky`), RU and EN on the four primary routes. Check navigation, headings, form feedback and empty states for untranslated keys. The active document language must match the selected locale. |
-| Accessibility | Using only a keyboard, reach the main navigation, language switcher, quiz controls and contact form with visible focus; verify each field has a label. Honour reduced-motion preferences and allow users to hide EMI. Target WCAG 2.2 AA for the documented interactions; do not claim conformance without an audit. |
+| Languages | Test KG (`ky`), RU and EN on the four primary routes. Check navigation and headings for FR-03; for optional features that ship, also check their form feedback and empty states for untranslated keys. The active document language must match the selected locale. |
+| Accessibility | Using only a keyboard, reach the main navigation, language switcher, and quiz controls with visible focus; include labelled contact-form controls if released. Honour system reduced motion. The manual EMI hide control follows FR-13’s Should priority. Target WCAG 2.2 AA for the documented interactions; do not claim conformance without an audit. |
 | Privacy | The site shall not retain contact-form text or send it from a server. Do not publish personal records or identifiable photographs without approval. |
 
 ## 5. Sitemap
@@ -84,10 +100,10 @@ MoSCoW: **Must** = release requirement; **Should** = important if time permits; 
 | `/curriculum` | Three-stage interactive learning roadmap. |
 | `/technologies` | Languages, development frameworks and tools by subject. |
 | `/teachers` | Published instructor profiles or an empty state. |
-| `/career` | Example career roles and verified opportunities when available. |
+| `/career` | General career overview; verified role and opportunity examples are optional (FR-14). |
 | `/projects` | Student projects by category and published achievements. |
 | `/news` and `/news/:id` | News listing and individual published stories. |
-| `/contacts` | Official contact information, location, FAQ and email draft form. |
+| `/contacts` | College email; verified location and FAQ when available; optional email draft form (FR-08). |
 | `/interactive` | IT Challenge and preset SE Terminal examples. |
 | Unknown path | Localised not-found screen with a way back to Home. |
 
