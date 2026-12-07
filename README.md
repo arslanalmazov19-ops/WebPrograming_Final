@@ -1,10 +1,10 @@
 # Software Engineering — Engineering College
 
-![React 19, Vite, and i18next with KG, RU, and EN](docs/technology-badges.svg)
+![React 19, Vite, and i18next with RU and EN](docs/technology-badges.svg)
 
 ## Project Overview
 
-This final web programming project introduces the Software Engineering program at Engineering College. It combines a program guide with a quiz and a browser-based terminal demonstration. The site is a responsive React single-page application with route navigation, local content, and three language options.
+This final web programming project introduces the Software Engineering program at Engineering College. It combines a program guide with a quiz and a browser-based terminal demonstration. The site is a responsive React single-page application with route navigation, local content, and Russian and English language options.
 
 ## Team Members and Responsibilities
 
@@ -67,17 +67,16 @@ EMI is the website’s unofficial digital pet. She wears a white hood with illum
 
 EMI floats, blinks, follows the pointer with her eyes and head, and can wave or type on a miniature laptop. Her face shows expressions and symbols such as a heart, a question mark, a code mark, a check mark, loading dots, and `Zzz`. She moves between the terminal and the quiz on the Interactive page and also appears on Home and Technologies. Quiz interactions stay neutral until the test is complete.
 
-EMI has **42 contextual and ambient lines in each of the three languages**. Messages type into a small bubble above her. She speaks at key moments and occasionally during idle time, with ambient messages paused during the quiz and sleep. **Menu → EMI Settings** lets visitors hide EMI, disable her animations, or turn off automatic messages. These preferences are stored locally, and animations honor the browser’s reduced-motion preference.
+EMI has **42 contextual and ambient lines in both Russian and English** and follows the site's selected language. Messages type into a small bubble above her. She speaks at key moments and occasionally during idle time, with ambient messages paused during the quiz and sleep. **Menu → EMI Settings** lets visitors hide EMI, disable her animations, or turn off automatic messages. These preferences are stored locally, and animations honor the browser’s reduced-motion preference.
 
 ## Multilingual Support
 
 | Language | Switcher | Locale | Translation catalog |
 | --- | --- | --- | --- |
-| Kyrgyz | KG | `ky` | [ky.json](src/locales/ky.json) |
 | Russian | RU | `ru` | [ru.json](src/locales/ru.json) |
 | English | EN | `en` | [en.json](src/locales/en.json) |
 
-i18next and react-i18next translate the interface, quiz, terminal feedback, and EMI dialogue. The site restores a saved selection or uses the first supported browser language, with Russian as the fallback. The selection updates the document language and page title. Content records can supply translations per field, as described in the [Content Guide](docs/content-guide.md).
+i18next and react-i18next translate the interface, quiz, terminal feedback, and EMI dialogue. The site defaults to Russian and restores a saved Russian or English selection. It replaces any unsupported saved language with Russian. The selection updates the document language and page title. Content records can supply translations per field, as described in the [Content Guide](docs/content-guide.md).
 
 ## Technologies Used
 
@@ -105,7 +104,7 @@ src/
     interactive/             IT Challenge and SE Terminal
     emi/                     Artwork, behavior, dialogue, and preferences
   data/                      Program content, content types, quiz, and terminal examples
-  locales/                   Kyrgyz, Russian, and English catalogs
+  locales/                   Russian and English catalogs
   styles/                    Responsive and component styles
 public/                      Static assets and image references
 docs/                        Project guides and screenshots
@@ -153,7 +152,7 @@ These development-time skills guided the work. The pinned sources are recorded i
 
 **Technologies on mobile**
 
-<img src="docs/screenshots/technologies-mobile.jpg" width="375" alt="Kyrgyz Technologies page at a mobile viewport width">
+<img src="docs/screenshots/technologies-mobile.jpg" width="375" alt="Russian Technologies page at a mobile viewport width">
 
 ## Live Demo
 
@@ -170,7 +169,7 @@ Run `npm run lint` and `npm run build` before publishing. This repository curren
 | Browser check | Expected result |
 | --- | --- |
 | Routes and responsive layout | Home, Interactive, and Technologies render at desktop and mobile widths. A direct link to an unknown route shows the localized 404. |
-| Languages and preferences | Switch KG, RU, and EN. Reload and confirm the language and EMI preferences persist. |
+| Languages and preferences | Switch between RU and EN. Check that EMI follows the site language. Reload and confirm the language and EMI preferences persist. |
 | IT Challenge | Complete all eight questions, confirm the score and explanations appear afterward, and restart. |
 | SE Terminal | Run a bundled demo, try an unknown command, recall history, and clear the screen. |
 | EMI | Check placement, terminal and quiz reactions, reduced motion, and the hide and automatic-message controls. |

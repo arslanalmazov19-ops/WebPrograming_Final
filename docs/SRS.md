@@ -16,7 +16,7 @@ The primary visitor is a prospective student. Parents or guardians can use curri
 - **US-01:** As a prospective student, I want to read an overview of the program, so that I can tell whether it matches my interests.
 - **US-02:** As a prospective student, I want to switch between curriculum stages, so that I can see how the topics progress.
 - **US-03:** As a parent, I want to find the college’s official contact details, so that I can ask about admission without submitting personal data to the site.
-- **US-04:** As a Kyrgyz-speaking visitor, I want to switch the interface to Kyrgyz, so that I can read the navigation and main content in my language.
+- **US-04:** As a visitor, I want to switch between Russian and English so I can read navigation and content in my preferred language.
 - **US-05:** As a prospective student, I want to take a short quiz and review my answers, so that I can identify topics to practise.
 - **US-06:** As a beginner, I want to see the output of a preset program, so that I can explore code without installing a compiler.
 - **US-07:** As a current student, I want to see published student work and news, so that I can follow what the program is doing.
@@ -35,8 +35,9 @@ MoSCoW: **Must** = release requirement; **Should** = important if time permits; 
 **FR-02 [Must] — Curriculum stages (US-02).** The curriculum page shall display three stages and present the selected stage’s learning topics and milestones.  
 **Acceptance:** Given a different curriculum stage is selected, when I select Year 1, Year 2 or Year 3, then that year is marked selected and the visible topics and milestones match its reference dataset. Run once for each year. Verify rendering against the project dataset now; approval of its official curriculum claims remains to clarify.
 
-**FR-03 [Must] — Language switching (US-04).** The language control shall offer KG, RU and EN, update navigation and translated headings without leaving the current route, and retain the choice on refresh.  
-**Acceptance:** Given Home, Curriculum, Interactive or Contact is open, when I select KG, RU or EN, then the route is unchanged, the current navigation labels and page heading use the selected language, and the HTML language is respectively `ky`, `ru` or `en`. Given a language was selected, when I refresh the route, then the same language remains selected. Run the matrix for all four routes and all three languages on the release host.
+**FR-03 [Must] — Language switching (US-04).** The language control shall offer RU and EN, update navigation, translated headings and EMI dialogue without leaving the current route, and retain the choice on refresh. The site shall start in Russian when there is no supported saved selection.
+
+**Acceptance:** Given Home, Curriculum, Interactive or Contact is open, when I select RU or EN, then the route is unchanged, the current navigation labels and page heading use the selected language, and the HTML language is respectively `ru` or `en`. Where EMI is present, her dialogue uses the selected language. Refresh preserves either supported choice. An unsupported saved value is replaced with `ru`. Run the matrix for all four routes and both languages on the release host.
 
 **FR-04 [Must] — Admissions contact (US-03).** The home page shall provide an admissions link to the contact page, which shall display the college’s official contact information. It shall not begin an online admission application.  
 **Acceptance:** Given Home is open, when I select **Learn About Admissions**, then `/contacts` opens, displays the college email address as selectable text and a link to that same address, and does not display an application form. Verify the address against the college-approved reference before release; the approver is to clarify. A phone number or address may be published after verification but is not an FR-04 pass criterion.
@@ -73,7 +74,7 @@ These are provisional QA and document-work estimates, not a team commitment or a
 | --- | --- | --- |
 | FR-01 | Home navigation visible; full route/content matrix not run. | 0.5 person-day |
 | FR-02 | Three stage controls observed; official data approval and full fixture test pending. | 0.5–1 person-day after reference available |
-| FR-03 | Three home headings observed; route, refresh and string matrix pending. | 1–2 person-days |
+| FR-03 | Translated home headings observed during initial review; release-host language and refresh checks pending. | 1–2 person-days |
 | FR-04 | Admissions CTA and college email link observed; owner approval pending. | 0.5 person-day after address approval |
 | FR-05 | Quiz entry and eight-question indicator observed; score and review tests not run. | 0.5–1 person-day |
 | FR-06 | Three shortcut controls observed; reference outputs and unsupported command not verified. | 0.5–1 person-day |
@@ -87,7 +88,7 @@ At the start of the three-week window, assign the curriculum approver, email ver
 | --- | --- |
 | Speed | On the released home page, target median Largest Contentful Paint of at most 2.5 seconds across three cold mobile Lighthouse runs using default mobile throttling. Record the result and reconsider only with the team if hosting or asset constraints prevent it. |
 | Mobile | At 360 px and 768 px viewport widths, verify Home, Curriculum, Interactive and Contact have no page-level horizontal scrolling and that primary controls remain usable. A code region may scroll internally. |
-| Languages | Test KG (`ky`), RU and EN on the four primary routes. Check navigation and headings for FR-03; for optional features that ship, also check their form feedback and empty states for untranslated keys. The active document language must match the selected locale. |
+| Languages | Test RU and EN on the four primary routes. Check navigation and headings for FR-03, and check translated form feedback, empty states and EMI dialogue wherever those features are released. The active document language must match the selected locale. |
 | Accessibility | Using only a keyboard, reach the main navigation, language switcher, and quiz controls with visible focus; include labelled contact-form controls if released. Honour system reduced motion. The manual EMI hide control follows FR-13’s Should priority. Target WCAG 2.2 AA for the documented interactions; do not claim conformance without an audit. |
 | Privacy | The site shall not retain contact-form text or send it from a server. Do not publish personal records or identifiable photographs without approval. |
 

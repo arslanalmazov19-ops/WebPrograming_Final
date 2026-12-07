@@ -50,7 +50,7 @@ export default function EmiMascot({ ref, animate = true, destination = 'terminal
     const onSpeech = useCallback(group => speechHandler.current?.(group), []);
     const { mood, reactTo, tap } = useEmiBehavior(onSpeech, automaticSpeech && !quizActive);
     const sleeping = mood.state === 'sleeping';
-    const { speech, speak } = useEmiSpeech({ i18n, automatic: automaticSpeech, sleeping, quizActive });
+    const { speech, speak } = useEmiSpeech({ automatic: automaticSpeech, sleeping, quizActive });
     const reducedMotion = useReducedMotion();
     const motion = animate && !reducedMotion;
     const { dock, ref: dockRef } = useDock(destination, motion);
