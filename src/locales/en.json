@@ -107,19 +107,19 @@
     "benefits": "Program Benefits",
     "skills": "Graduate Skills",
     "skillsNote": "Work toward these skills as you learn software engineering.",
-    "intro": "Software engineering covers the entire software lifecycle, from understanding the problem and designing a solution to development, testing, and maintenance.",
+    "intro": "Students learn to design, develop, test, and maintain scalable systems using modern languages and tools. The major starts in the second year: 2 years of study, 70% practice, full-time in Bishkek, and a state-recognized diploma.",
     "topics": {
       "real": {
-        "title": "Solve Real Problems",
-        "description": "Hands-on assignments and projects show how to apply theory to a concrete problem."
+        "title": "Systems Thinking",
+        "description": "Break a complex problem into parts and assemble a working solution."
       },
       "product": {
-        "title": "See the Whole Product",
-        "description": "The interface, server, and data are connected parts of one system."
+        "title": "Team Development",
+        "description": "Git, code review, methodologies, and project management, just as in industry."
       },
       "quality": {
-        "title": "Build Quality In",
-        "description": "Testing scenarios, gathering feedback, and improving code help the product evolve after its first release."
+        "title": "Real Products",
+        "description": "Graduates are ready to build digital solutions in a fast-moving environment."
       },
       "design": {
         "title": "Design a Solution",
