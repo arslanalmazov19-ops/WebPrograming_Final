@@ -1,4 +1,4 @@
-type ContentLanguage = 'ky' | 'ru' | 'en';
+type ContentLanguage = 'ru' | 'en';
 type Localized<T> = T | {
     [Language in ContentLanguage]: Required<Pick<Record<ContentLanguage, T>, Language>>
         & Partial<Record<Exclude<ContentLanguage, Language>, T>>;

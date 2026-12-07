@@ -1,3 +1,4 @@
+import i18n from 'i18next';
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 
 const priorities = {
@@ -6,7 +7,7 @@ const priorities = {
     tap: 2, quizTap: 2, tickle: 2
 };
 
-export default function useEmiSpeech({ i18n, automatic, sleeping, quizActive }) {
+export default function useEmiSpeech({ automatic, sleeping, quizActive }) {
     const [speech, setSpeech] = useState(null);
     const current = useRef(null);
     const lastByGroup = useRef(new Map());
@@ -42,7 +43,7 @@ export default function useEmiSpeech({ i18n, automatic, sleeping, quizActive }) 
         lastByGroup.current.set(group, key);
         setSpeech(scene);
         timer.current = window.setTimeout(clear, duration);
-    }, [clear, i18n]);
+    }, [clear]);
 
     useEffect(() => {
         speak('welcome');
