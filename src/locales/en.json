@@ -33,7 +33,7 @@
     "news": "News",
     "contacts": "Contact",
     "aboutDescription": "Benefits and skills",
-    "curriculumDescription": "Three-year roadmap",
+    "curriculumDescription": "Years 2–3 by semester",
     "technologiesDescription": "Languages and tools",
     "teachersDescription": "Program team",
     "projectsDescription": "Student work and achievements",
@@ -136,35 +136,37 @@
     }
   },
   "curriculum": {
-    "description": "Three years of professional development, from getting to know the program to launching a project of your own.",
-    "noteTitle": "Program roadmap.",
-    "note": "A project team member supplied this overview. Contact the college for the approved curriculum.",
+    "description": "Software Engineering is studied in years 2 and 3: four semesters, from programming fundamentals to an internship and a diploma project.",
+    "noteTitle": "Software Engineering curriculum.",
+    "note": "Source: the official program page on college.edu.kg. The first year is general for all majors.",
     "tools": "Explore Languages and Tools",
     "yearLabel": "Year of study",
     "year": "Year {{year}}",
     "stages": {
-      "1": {
-        "title": "Foundation",
-        "milestones": {
-          "1": "Condensed general education program for grades 10 and 11",
-          "2": "Work on team projects",
-          "3": "Introduction to the chosen field"
-        }
-      },
       "2": {
-        "title": "Professional Development",
+        "title": "Semesters 1–2: Fundamentals, Web, and Data",
         "milestones": {
-          "1": "Study programming languages",
-          "2": "Work in teams",
-          "3": "Complete a mandatory internship"
+          "1": "Algorithms and Python",
+          "2": "Git and teamwork",
+          "3": "HTML, CSS, JavaScript",
+          "4": "English for IT",
+          "5": "React and front-end development",
+          "6": "Databases and SQL",
+          "7": "OOP and design patterns",
+          "8": "Project: an LMS for a school"
         }
       },
       "3": {
-        "title": "Preparing for the Future",
+        "title": "Semesters 3–4: Back End, Quality, and Industry",
         "milestones": {
-          "1": "Prepare for the diploma project",
-          "2": "Prepare to apply to institutions abroad",
-          "3": "Create and launch your own projects"
+          "1": "APIs and microservices",
+          "2": "Testing and QA",
+          "3": "DevOps, Docker, CI/CD",
+          "4": "Mobile development",
+          "5": "Internship with a partner company",
+          "6": "Diploma project",
+          "7": "Portfolio and job interviews",
+          "8": "Demo Day"
         }
       }
     }
@@ -285,7 +287,7 @@
     },
     "curriculum": {
       "question": "Where Can I Find the Curriculum?",
-      "answer": "The site has a program roadmap. Contact the college to request the approved curriculum."
+      "answer": "The site shows the program's semester-by-semester curriculum from the college's official page. Contact the college for details."
     },
     "location": {
       "question": "How Do I Find the College?",

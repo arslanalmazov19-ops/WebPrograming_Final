@@ -118,7 +118,8 @@
 
 .intro-road {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-auto-columns: minmax(0, 1fr);
+    grid-auto-flow: column;
     align-items: stretch;
     gap: 6px;
     background: repeating-linear-gradient(to top, transparent 0 23px, var(--widget-grid) 23px 24px);
