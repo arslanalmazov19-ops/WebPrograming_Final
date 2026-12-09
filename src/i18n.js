@@ -1,32 +1,30 @@
 import i18n from 'i18next';
 import { initReactI18next } from 'react-i18next';
 import en from './locales/en.json';
-import ky from './locales/ky.json';
 import ru from './locales/ru.json';
 
 export const languages = [
-    { code: 'ky', label: 'KG', name: 'Кыргызча' },
     { code: 'ru', label: 'RU', name: 'Русский' },
     { code: 'en', label: 'EN', name: 'English' }
 ];
 
 const languageKey = 'engineering-college.language.v1';
+const defaultLanguage = 'ru';
 const supportedLngs = languages.map(({ code }) => code);
 
 function getInitialLanguage() {
     try {
         const saved = window.localStorage.getItem(languageKey);
         if (supportedLngs.includes(saved)) return saved;
+        if (saved !== null) window.localStorage.setItem(languageKey, defaultLanguage);
     } catch {
         // Storage may be unavailable in private or restricted browsing contexts.
     }
-    return navigator.languages.map(locale => locale.split('-')[0].toLowerCase())
-        .find(code => supportedLngs.includes(code)) ?? 'ru';
+    return defaultLanguage;
 }
 
 export const i18nReady = i18n.use(initReactI18next).init({
     resources: {
-        ky: { translation: ky, mascot: ky.mascot },
         ru: { translation: ru, mascot: ru.mascot },
         en: { translation: en, mascot: en.mascot }
     },
@@ -34,7 +32,7 @@ export const i18nReady = i18n.use(initReactI18next).init({
     defaultNS: 'translation',
     lng: getInitialLanguage(),
     supportedLngs,
-    fallbackLng: 'ru',
+    fallbackLng: defaultLanguage,
     interpolation: { escapeValue: false }
 });
 

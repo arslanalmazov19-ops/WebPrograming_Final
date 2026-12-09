@@ -1,10 +1,11 @@
 import { useTranslation } from 'react-i18next';
+import { languages } from '../../i18n';
 import { localizeEntry } from '../../data/localizeEntry';
 import Link from '../SiteLink';
 import ContentPlaceholder, { PlaceholderArtwork } from './ContentPlaceholder';
 
-const dateFormatters = Object.fromEntries(['ky', 'ru', 'en'].map(language => [
-    language, new Intl.DateTimeFormat(language, { dateStyle: 'long', timeZone: 'UTC' })
+const dateFormatters = Object.fromEntries(languages.map(({ code }) => [
+    code, new Intl.DateTimeFormat(code, { dateStyle: 'long', timeZone: 'UTC' })
 ]));
 
 export function ContentImage({ image, className }) {

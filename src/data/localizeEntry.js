@@ -2,7 +2,7 @@ const textFields = ['name', 'bio', 'subjects', 'title', 'summary', 'paragraphs',
 
 function localize(value, language) {
     if (value == null || typeof value === 'string' || Array.isArray(value)) return value;
-    return value[language] ?? value.ru ?? value.ky ?? value.en;
+    return language === 'en' ? value.en ?? value.ru : value.ru ?? value.en;
 }
 
 export function localizeEntry(entry, language) {
