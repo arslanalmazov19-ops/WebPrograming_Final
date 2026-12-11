@@ -6,6 +6,44 @@ export const newsCategories = [
 
 /** @type {import('./contentTypes').NewsEntry[]} */
 export const news = [
+    // Sources: the college's Student Day 2026 presentation (slides 1 and 4) and the event photo album (17.11.2026).
+    // The KIT Forum result from slide 4 is left out: it is not a Software Engineering achievement.
+    {
+        id: 'student-day-2026',
+        category: 'events',
+        date: '2026-11-17',
+        title: {
+            ru: 'День студента 2026 в Инженерном колледже',
+            en: 'Student Day 2026 at the Engineering College'
+        },
+        summary: {
+            ru: 'Колледж отметил День студента: новые студенты официально вступили в ряды студентов колледжа, а на празднике подвели итоги года.',
+            en: 'The college celebrated Student Day: new students officially joined the college community, and the year’s results were presented.'
+        },
+        paragraphs: {
+            ru: [
+                '17 ноября 2026 года Инженерный колледж Лайт Академия отметил День студента.',
+                'Главным событием праздника стало официальное вступление новых студентов в ряды студентов колледжа.',
+                'На празднике подвели итоги года. Среди достижений студентов — 12 место из 50 команд на ICPC Kyrgyzstan 2026 и выход в финал NERC, 20 000 сомов призовых у двух команд колледжа на хакатоне ТехноФеста и полный грант на инкубатор nFactorial в Алматы.',
+                'Подробнее о каждом достижении — на странице проектов и достижений.'
+            ],
+            en: [
+                'On November 17, 2026, Light Academy Engineering College celebrated Student Day.',
+                'The main event of the celebration was the official welcome of new students into the college community.',
+                'The year’s results were also presented. Student achievements include 12th place out of 50 teams at ICPC Kyrgyzstan 2026 and a place in the NERC final, 20,000 som in prizes for two college teams at the TechnoFest hackathon, and a full grant to the nFactorial incubator in Almaty.',
+                'More about each achievement is on the projects and achievements page.'
+            ]
+        },
+        image: {
+            src: '/images/news/student-day-2026.webp',
+            alt: {
+                ru: 'Студенты колледжа на сцене Дня студента 2026 под надписью «Поздравляем! С официальным вступлением в ряды студентов Инженерного колледжа Лайт Академия»',
+                en: 'College students on stage at Student Day 2026 under a screen reading “Congratulations on officially joining the students of Light Academy Engineering College”'
+            },
+            width: 1400,
+            height: 966
+        }
+    },
     // Sources: https://college.edu.kg/news/icpc-2026 and the college's Student Day 2026 presentation (slides 5–8).
     {
         id: 'icpc-2026',
