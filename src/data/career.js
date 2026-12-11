@@ -14,28 +14,39 @@ export const careerSkills = [
 
 // Partner companies listed on the official college site: https://college.edu.kg/affiliations
 // They are partners of the whole Engineering College, not only of the SE program.
-const partner = (id, title) => ({
+// Logos are the ones the college publishes on that page (college.edu.kg/partners/*.png), resized to WebP.
+const partner = (id, title, logo, width, height) => ({
     id,
     title,
     summary: {
         ru: 'Компания-партнёр Инженерного колледжа',
         en: 'Partner company of the Engineering College'
+    },
+    image: {
+        src: `/images/partners/${logo}.webp`,
+        alt: {
+            ru: `Логотип ${typeof title === 'string' ? title : title.ru}`,
+            en: `${typeof title === 'string' ? title : title.en} logo`
+        },
+        width,
+        height
     }
 });
 
 /** @type {import('./contentTypes').OpportunityEntry[]} */
 export const partners = [
-    partner('epam', 'EPAM'),
-    partner('krjc', 'KRJC'),
-    partner('htp', 'HTP'),
-    partner('beeline', 'Beeline'),
-    partner('bakai', 'Bakai'),
-    partner('demir-bank', 'Demir Bank'),
-    partner('kyrgyz-chocolate', { ru: 'Кыргыз Шоколад', en: 'Kyrgyz Chocolate' }),
-    partner('aprd', 'APRD'),
-    partner('strategist', 'Strategist'),
-    partner('cayu', 'CAYU'),
-    partner('ktrk', 'KTRK')
+    partner('epam', 'EPAM', 'epam', 480, 176),
+    // The KRJC logo is white, so it sits on a dark background to stay visible.
+    partner('krjc', 'KRJC', 'krjc', 600, 505),
+    partner('htp', 'HTP', 'htp', 480, 480),
+    partner('beeline', 'Beeline', 'beeline', 48, 48),
+    partner('bakai', 'Bakai', 'bakai', 120, 120),
+    partner('demir-bank', 'Demir Bank', 'demir', 120, 120),
+    partner('kyrgyz-chocolate', { ru: 'Кыргыз Шоколад', en: 'Kyrgyz Chocolate' }, 'kychocolate', 230, 219),
+    partner('aprd', 'APRD', 'aprd', 256, 256),
+    partner('strategist', 'Strategist', 'strategist', 480, 117),
+    partner('cayu', 'CAYU', 'cayu', 259, 138),
+    partner('ktrk', 'KTRK', 'ktrk', 369, 136)
 ];
 
 // How internships work, from the official college site: https://college.edu.kg/student-life/internships
