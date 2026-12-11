@@ -1,8 +1,9 @@
-export const careerRoles = [
-    { title: 'career.frontend.title', description: 'career.frontend.description', skills: 'career.frontend.skills' },
-    { title: 'career.backend.title', description: 'career.backend.description', skills: 'career.backend.skills' },
-    { title: 'career.qa.title', description: 'career.qa.description', skills: 'career.qa.skills' }
-];
+// Roles listed in the program brochure "Программная инженерия" (Engineering College).
+export const careerRoles = ['programmer', 'frontend', 'backend', 'mobile', 'fullstack', 'devops', 'qa'].map(role => ({
+    title: `career.${role}.title`,
+    description: `career.${role}.description`,
+    skills: `career.${role}.skills`
+}));
 
 export const careerSkills = [
     'career.read',

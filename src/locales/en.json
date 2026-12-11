@@ -106,7 +106,7 @@
   "about": {
     "benefits": "Program Benefits",
     "skills": "Graduate Skills",
-    "skillsNote": "Work toward these skills as you learn software engineering.",
+    "skillsNote": "From the program brochure: what you will be able to do after graduation.",
     "intro": "Students learn to design, develop, test, and maintain scalable systems using modern languages and tools. The major starts in the second year: 2 years of study, 70% practice, full-time in Bishkek, and a state-recognized diploma.",
     "topics": {
       "real": {
@@ -122,16 +122,16 @@
         "description": "Graduates are ready to build digital solutions in a fast-moving environment."
       },
       "design": {
-        "title": "Design a Solution",
-        "description": "Clarify requirements, break the problem into parts, and choose an implementation approach."
+        "title": "Build Web and Mobile Apps",
+        "description": "Develop software products for users and businesses."
       },
       "code": {
-        "title": "Write and Test Code",
-        "description": "Write readable code, reproduce bugs, and use tests to verify key scenarios."
+        "title": "Work with Databases and the Cloud",
+        "description": "Store and process application data and use cloud technologies and artificial intelligence for tasks."
       },
       "team": {
-        "title": "Collaborate on Code",
-        "description": "Use version control, discuss changes, and explain technical decisions."
+        "title": "Build Projects as a Team",
+        "description": "Create digital products and startups together with a team."
       }
     }
   },
@@ -189,7 +189,7 @@
     "team": "Teaching Team"
   },
   "career": {
-    "description": "You can start in software development by building interfaces, writing server logic, or testing software. Compare the work and skills for each role.",
+    "description": "Careers the program prepares you for, according to the college brochure. Compare the tasks and skills for each role.",
     "roles": "Roles and Career Paths",
     "usefulSkills": "Useful Skills",
     "skills": "Skills to Get Started",
@@ -212,6 +212,26 @@
       "title": "Test Engineer",
       "description": "Checks how an application behaves under different conditions, reproduces bugs, and helps the team verify fixes.",
       "skills": "Test cases, bug reports, automation basics"
+    },
+    "programmer": {
+      "title": "Programmer",
+      "description": "Writes, tests, and maintains program code for a given task.",
+      "skills": "Algorithms, Python, OOP, Git"
+    },
+    "mobile": {
+      "title": "Mobile App Developer",
+      "description": "Builds smartphone apps, including the interface, data handling, and release.",
+      "skills": "Mobile development, APIs, testing"
+    },
+    "fullstack": {
+      "title": "Full-Stack Developer",
+      "description": "Works on both the interface and the server side and connects them to the database.",
+      "skills": "React, APIs, databases and SQL"
+    },
+    "devops": {
+      "title": "DevOps Engineer",
+      "description": "Sets up how applications are built, tested, and released, and monitors how they run.",
+      "skills": "Docker, CI/CD, cloud technologies"
     },
     "read": "Read other people’s code and explain your decisions.",
     "review": "Work with Git and take part in code reviews.",
@@ -282,8 +302,8 @@
     "mapLabel": "Map of Engineering College, 23 Sukhe-Bator Street, Bishkek",
     "address": "23 Sukhe-Bator Street, Bishkek, Kyrgyzstan",
     "admissions": {
-      "question": "Where Can I Confirm Admission Requirements?",
-      "answer": "Email the college or call the number on this page to confirm deadlines, required documents, and admission requirements."
+      "question": "How Do I Apply?",
+      "answer": "Admission takes six steps: apply or write to the college, come to a meeting, take the entrance exams (mathematics, English, and an essay), submit your documents, sign the contract, and start studying. Documents: proof of identity (a copy of a passport or birth certificate), the original education certificate, four 3×4 photos, a medical certificate (form 086), a copy of a military ID or registration certificate (for male applicants), and copies of the parents’ passports."
     },
     "curriculum": {
       "question": "Where Can I Find the Curriculum?",
