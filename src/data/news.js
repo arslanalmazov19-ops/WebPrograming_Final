@@ -6,6 +6,32 @@ export const newsCategories = [
 
 /** @type {import('./contentTypes').NewsEntry[]} */
 export const news = [
+    // Source: the college's Instagram announcement of 2026-12-07 (instagram.com/p/DgpPWwctTAM).
+    {
+        id: 'ai-open-lecture-2026',
+        category: 'announcements',
+        date: '2026-12-08',
+        title: {
+            ru: 'Открытая лекция по искусственному интеллекту',
+            en: 'Open Lecture on Artificial Intelligence'
+        },
+        summary: {
+            ru: 'Колледж пригласил студентов и преподавателей на открытую лекцию Зухры Акылбек кызы о том, как с помощью ИИ и вайбкодинга превращать идеи в работающие продукты.',
+            en: 'The college invited students and teachers to an open lecture by Zukhra Akylbek kyzy on turning ideas into working products with AI and vibe coding.'
+        },
+        paragraphs: {
+            ru: [
+                'Открытая лекция по искусственному интеллекту была назначена на 8 декабря 2026 года, 12:00, аудитория 403 Инженерного колледжа. На неё пригласили всех студентов и преподавателей.',
+                'Лектор: Зухра Акылбек кызы, AI Product Engineer, AI-консультант и ментор по созданию цифровых продуктов на базе ИИ. У неё более трёх лет опыта в продуктовой разработке, она обучила более 200 студентов работе с AI-инструментами и победила более чем в восьми хакатонах.',
+                'Тема лекции: как с помощью ИИ и вайбкодинга быстро превращать идеи в работающие продукты, даже без большого опыта в программировании.'
+            ],
+            en: [
+                'An open lecture on artificial intelligence was scheduled for December 8, 2026, at 12:00 in room 403 of the Engineering College. All students and teachers were invited.',
+                'The speaker is Zukhra Akylbek kyzy, an AI Product Engineer, AI consultant and mentor in building AI-based digital products. She has more than three years of product development experience, has taught more than 200 students to use AI tools, and has won more than eight hackathons.',
+                'The topic: how to quickly turn ideas into working products with AI and vibe coding, even without much programming experience.'
+            ]
+        }
+    },
     // Sources: the college's Student Day 2026 presentation (slides 1 and 4) and the event photo album (17.11.2026).
     // The KIT Forum result from slide 4 is left out: it is not a Software Engineering achievement.
     {
@@ -42,6 +68,42 @@ export const news = [
             },
             width: 1400,
             height: 966
+        }
+    },
+    // Sources: the college's Instagram post of 2026-11-11 (instagram.com/reel/DfmNi02uFrR)
+    // and the Student Day 2026 presentation (slide 12, photo). Results of the hackathon were not published.
+    {
+        id: 'zharatman-hackathon-2026',
+        category: 'events',
+        date: '2026-11-11',
+        title: {
+            ru: 'Студенты колледжа на хакатоне «Жаратман 20.26»',
+            en: 'College Students at the Zharatman 20.26 Hackathon'
+        },
+        summary: {
+            ru: 'Команды колледжа участвовали в хакатоне «Жаратман Hackathon 20.26», где идеи превращаются в IT-решения.',
+            en: 'College teams took part in Zharatman Hackathon 20.26, where ideas turn into IT solutions.'
+        },
+        paragraphs: {
+            ru: [
+                'Студенты Инженерного колледжа приняли участие в хакатоне «Жаратман Hackathon 20.26».',
+                'На хакатоне участники работают в командах, придумывают идеи и превращают их в реальные IT-решения, а затем защищают проекты перед жюри.',
+                'Колледж гордится каждым участником. Хакатон вошёл в итоги года, которые колледж представил на Дне студента 2026.'
+            ],
+            en: [
+                'Engineering College students took part in Zharatman Hackathon 20.26.',
+                'At the hackathon, participants work in teams, come up with ideas, turn them into real IT solutions, and then present their projects to the jury.',
+                'The college is proud of every participant. The hackathon was included in the year’s results that the college presented on Student Day 2026.'
+            ]
+        },
+        image: {
+            src: '/images/news/zharatman-2026.webp',
+            alt: {
+                ru: 'Студенты колледжа работают в команде за ноутбуками на хакатоне «Жаратман 20.26»',
+                en: 'College students working as a team on laptops at the Zharatman 20.26 hackathon'
+            },
+            width: 759,
+            height: 1386
         }
     },
     // Sources: https://college.edu.kg/news/icpc-2026 and the college's Student Day 2026 presentation (slides 5–8).
