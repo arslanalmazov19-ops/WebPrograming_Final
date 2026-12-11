@@ -12,16 +12,6 @@ const enactusTeam = { ru: 'Команда Enactus E|C', en: 'Enactus E|C team' }
 /** @type {import('./contentTypes').ProjectEntry[]} */
 export const projects = [
     {
-        id: 'volunteer-link',
-        category: 'web',
-        author: enactusTeam,
-        title: 'Volunteer Link',
-        summary: {
-            ru: 'Цифровая платформа (веб-сервис и мобильное приложение), которая объединяет волонтёров и организации: поиск проектов по направлениям, профиль волонтёра, оповещения и встроенный чат. Проект на стадии MVP.',
-            en: 'A digital platform (web service and mobile app) that connects volunteers and organizations: project search by area, volunteer profiles, notifications and built-in chat. The project is at the MVP stage.'
-        }
-    },
-    {
         id: 'easygo',
         category: 'mobile',
         author: enactusTeam,
