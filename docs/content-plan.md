@@ -30,6 +30,12 @@
 | 14 | `docs: add final content report` | — | [content-report.md](content-report.md) |
 | 15 | `content: add Zharatman hackathon and AI lecture news` | Новости | [Instagram колледжа](https://www.instagram.com/engineering.college.la/): посты от 11.11.2026 и 07.12.2026; фото — презентация «День студента 2026», слайд 12 |
 | 16 | `docs: update content report` | — | — |
+| 17 | `content: add student projects` | Проекты | Отчёт Enactus E\|C на пре-соревнование Enactus Kyrgyzstan (2025), презентация «День студента 2026» (слайд 11) |
+| 18 | `content: add partner logos` | Карьера | Логотипы со страницы [партнёров колледжа](https://college.edu.kg/affiliations) |
+| 19 | `content: add AI lecture poster` | Новости | Афиша из [Instagram колледжа](https://www.instagram.com/p/DgpPWwctTAM/) |
+| 20 | `docs: update content plan and report` | — | — |
+
+Проекты Enactus (Volunteer Link, EasyGo!, EcoBrew) — проекты команды Enactus E|C, куда входят студенты разных направлений. Имена участников на сайт не выносились, автор указан как «Команда Enactus E|C». Финансы и внутренние планы команды не публиковались. По проектам WYN и AI AGRO известны только названия и выход в финал Alatoo Hub Battle 2026.
 
 Фото для коммитов 10–11 и 13 взяты из официального аккаунта колледжа в соцсетях. Не взяты фото, где не видно, что это наш колледж (футболки другого университета, мероприятие другой школы), и личные селфи. Фото с 2ГИС не используются.
 
