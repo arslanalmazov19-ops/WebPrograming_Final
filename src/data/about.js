@@ -1,7 +1,16 @@
 import { Braces, ClipboardCheck, Code, GitPullRequest, Layers, Workflow } from 'lucide-react';
 
 /** @type {import('./contentTypes').ContentImage | null} */
-export const aboutPhoto = null;
+// Source: the college's official social media account.
+export const aboutPhoto = {
+    src: '/images/about/students-classroom.webp',
+    alt: {
+        ru: 'Студенты колледжа работают за ноутбуками в аудитории',
+        en: 'College students working on laptops in a classroom'
+    },
+    width: 1132,
+    height: 744
+};
 
 export const aboutIntro = 'about.intro';
 
