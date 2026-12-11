@@ -35,6 +35,7 @@
 | 19 | `content: add AI lecture poster` | Новости | Афиша из [Instagram колледжа](https://www.instagram.com/p/DgpPWwctTAM/) |
 | 20 | `docs: update content plan and report` | — | — |
 | 21 | `content: remove closed Volunteer Link project` | Проекты | Команда сообщила, что проект закрыт |
+| 22 | `content: add EasyGO! and EcoBrew details and images` | Проекты | [EasyGO! в Google Play](https://play.google.com/store/apps/details?id=com.easygo.mobile), презентация EcoBrew (слайды 1 и 10) |
 
 Проекты Enactus (EasyGo!, EcoBrew) — проекты команды Enactus E|C, куда входят студенты разных направлений. Имена участников на сайт не выносились, автор указан как «Команда Enactus E|C». Финансы и внутренние планы команды не публиковались. По проектам WYN и AI AGRO известны только названия и выход в финал Alatoo Hub Battle 2026.
 

@@ -7,7 +7,8 @@ export const projectCategories = [
 
 const enactusTeam = { ru: 'Команда Enactus E|C', en: 'Enactus E|C team' };
 
-// Enactus projects: from the Enactus E|C final report for the Enactus Kyrgyzstan pre-competition (2025).
+// Enactus projects: from the Enactus E|C final report for the Enactus Kyrgyzstan pre-competition (2025),
+// the EasyGO! page on Google Play and the EcoBrew pitch deck (cover slide and results slide).
 // Hackathon projects: from the college's Student Day 2026 presentation (slide 11).
 /** @type {import('./contentTypes').ProjectEntry[]} */
 export const projects = [
@@ -15,10 +16,20 @@ export const projects = [
         id: 'easygo',
         category: 'mobile',
         author: enactusTeam,
-        title: 'EasyGo!',
+        title: 'EasyGO!',
         summary: {
-            ru: 'Городской сервис совместных поездок по Бишкеку: соединяет водителей и пассажиров с одинаковым маршрутом, чтобы уменьшить пробки и удешевить поездки. Готов визуальный прототип приложения.',
-            en: 'A city ride-sharing service for Bishkek that matches drivers and passengers on the same route to reduce traffic and make trips cheaper. A visual prototype of the app is ready.'
+            ru: 'Мобильное приложение для совместных поездок по Бишкеку. Водители создают поездку с маршрутом, датой и временем, а пассажиры находят попутчиков по своему маршруту. Приложение опубликовано в Google Play.',
+            en: 'A mobile carpooling app for Bishkek. Drivers create a trip with a route, date and time, and passengers find travel companions going their way. The app is published on Google Play.'
+        },
+        url: 'https://play.google.com/store/apps/details?id=com.easygo.mobile',
+        image: {
+            src: '/images/projects/easygo.webp',
+            alt: {
+                ru: 'Экран приложения EasyGO! с надписью «Твоя поездка рядом. Попутчики и поездки по Бишкеку»',
+                en: 'EasyGO! app screen reading “Your ride is nearby. Travel companions and trips around Bishkek”'
+            },
+            width: 563,
+            height: 1000
         }
     },
     {
@@ -27,8 +38,17 @@ export const projects = [
         author: enactusTeam,
         title: 'EcoBrew',
         summary: {
-            ru: 'Социальный эко-проект: перерабатывает органические отходы кофеен — кофейный жмых и яичную скорлупу — в натуральное удобрение, чтобы меньше отходов попадало на городскую свалку.',
-            en: 'A social eco project that turns organic waste from coffee shops — coffee grounds and eggshells — into natural fertilizer, so less waste ends up at the city landfill.'
+            ru: 'Социальный эко-проект: перерабатывает органические отходы кофеен — кофейный жмых и яичную скорлупу — в натуральное удобрение, чтобы меньше отходов попадало на городскую свалку. Команда уже продала 350 упаковок удобрения.',
+            en: 'A social eco project that turns organic waste from coffee shops — coffee grounds and eggshells — into natural fertilizer, so less waste ends up at the city landfill. The team has already sold 350 packs of fertilizer.'
+        },
+        image: {
+            src: '/images/projects/ecobrew.webp',
+            alt: {
+                ru: 'Логотип EcoBrew и слоган «Превращаем органический мусор в экологическое удобрение»',
+                en: 'EcoBrew logo with the slogan “We turn organic waste into eco-friendly fertilizer”'
+            },
+            width: 1440,
+            height: 810
         }
     },
     {
