@@ -30,6 +30,15 @@ export const news = [
                 'The speaker is Zukhra Akylbek kyzy, an AI Product Engineer, AI consultant and mentor in building AI-based digital products. She has more than three years of product development experience, has taught more than 200 students to use AI tools, and has won more than eight hackathons.',
                 'The topic: how to quickly turn ideas into working products with AI and vibe coding, even without much programming experience.'
             ]
+        },
+        image: {
+            src: '/images/news/ai-open-lecture-2026.webp',
+            alt: {
+                ru: 'Афиша открытой лекции «Как превращать идеи в продукты с помощью ИИ»: спикер Зухра Акылбек кызы, 8 декабря, 12:00, аудитория 403',
+                en: 'Poster for the open lecture “How to Turn Ideas into Products with AI”: speaker Zukhra Akylbek kyzy, December 8, 12:00, room 403'
+            },
+            width: 1000,
+            height: 1250
         }
     },
     // Sources: the college's Student Day 2026 presentation (slides 1 and 4) and the event photo album (17.11.2026).
