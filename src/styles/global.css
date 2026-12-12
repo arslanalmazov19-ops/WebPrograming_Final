@@ -32,6 +32,16 @@ a {
     color: inherit;
 }
 
+:where(button, summary) {
+    color: inherit;
+}
+
+:where(a[href], button, summary, input, select, textarea, label) {
+    -webkit-tap-highlight-color: transparent;
+}
+
+:where([data-touch-pressed]) { opacity: .82; }
+
 a,
 button {
     touch-action: manipulation;

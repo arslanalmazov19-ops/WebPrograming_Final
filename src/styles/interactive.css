@@ -111,7 +111,7 @@
     background: #edf4fc;
 }
 
-.challenge-option:focus-within {
+.challenge-option:has(input:focus-visible) {
     outline: 2px solid var(--accent);
     outline-offset: 2px;
 }

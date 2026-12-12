@@ -31,6 +31,40 @@ function Layout() {
     useSurfaceMotion(mainRef, pathname);
 
     useEffect(() => {
+        const controls = 'a[href], button:enabled, summary, label:has(> input:is([type="radio"], [type="checkbox"]):enabled)';
+        const listeners = new AbortController();
+        const options = { passive: true, signal: listeners.signal };
+        let pressed;
+
+        function clearPress() {
+            if (pressed) delete pressed.element.dataset.touchPressed;
+            pressed = null;
+        }
+
+        function startPress(event) {
+            if (event.pointerType !== 'touch' || !event.isPrimary) return;
+            clearPress();
+            const element = event.target.closest(controls);
+            if (!element) return;
+            pressed = { element, id: event.pointerId };
+            element.dataset.touchPressed = '';
+        }
+
+        function endPress(event) {
+            if (pressed?.id === event.pointerId) clearPress();
+        }
+
+        document.addEventListener('pointerdown', startPress, options);
+        document.addEventListener('pointerup', endPress, options);
+        document.addEventListener('pointercancel', endPress, options);
+        window.addEventListener('blur', clearPress, options);
+        return () => {
+            listeners.abort();
+            clearPress();
+        };
+    }, []);
+
+    useEffect(() => {
         if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
         const observer = new IntersectionObserver(entries => {

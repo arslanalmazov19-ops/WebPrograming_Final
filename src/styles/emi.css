@@ -73,7 +73,9 @@
     pointer-events: auto;
 }
 
-.emi-character:hover + .emi-art { filter: drop-shadow(0 0 2px #4789d0); }
+@media (hover: hover) and (pointer: fine) {
+    .emi-character:hover + .emi-art { filter: drop-shadow(0 0 2px #4789d0); }
+}
 .emi-character:focus-visible { outline-offset: 0; }
 [data-dock="technologies"] .emi-character:focus-visible { outline-color: #a7d4ff; }
 .emi-art { display: block; width: 100%; height: auto; }
