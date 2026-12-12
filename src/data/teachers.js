@@ -8,12 +8,24 @@ export const teachers = [
         id: 'nurlan-shaidullaev',
         name: { ru: 'Нурлан Шайдуллаев', en: 'Nurlan Shaidullaev' },
         bio: {
-            ru: 'Директор колледжа. Ведёт программирование на Java на 2 и 3 курсах и архитектуру компьютерных систем на 3 курсе. Раньше был старшим преподавателем Computer Science в Университете Центральной Азии (кампус в Нарыне) и в Международном университете Ала-Тоо.',
-            en: 'Director of the college. Teaches Java programming in years 2 and 3 and computer systems architecture in year 3. Previously a Senior Lecturer of Computer Science at the University of Central Asia (Naryn campus) and at Ala-Too International University.'
+            ru: 'Директор колледжа. Ведёт программирование на Java на 2 и 3 курсах, архитектуру компьютерных систем и технические средства информатизации на 3 курсе, руководит производственной практикой 3 курса. Раньше был старшим преподавателем Computer Science в Университете Центральной Азии (кампус в Нарыне) и в Международном университете Ала-Тоо.',
+            en: 'Director of the college. Teaches Java programming in years 2 and 3, computer systems architecture and technical means of informatization in year 3, and supervises the year 3 industrial internship. Previously a Senior Lecturer of Computer Science at the University of Central Asia (Naryn campus) and at Ala-Too International University.'
         },
         subjects: {
-            ru: ['Программирование (Java)', 'Архитектура компьютерных систем'],
-            en: ['Programming (Java)', 'Computer Systems Architecture']
+            ru: ['Программирование (Java)', 'Архитектура компьютерных систем', 'Технические средства информатизации', 'Производственная практика'],
+            en: ['Programming (Java)', 'Computer Systems Architecture', 'Technical Means of Informatization', 'Industrial Internship']
+        }
+    },
+    {
+        id: 'diana',
+        name: { ru: 'Диана', en: 'Diana' },
+        bio: {
+            ru: 'Преподаватель. Ведёт профессиональную математику и AI Tools на 2 курсе и структуры данных на 3 курсе. Раньше работала в колледже Ала-Тоо и в Международном университете Ала-Тоо.',
+            en: 'Teacher. Teaches professional mathematics and AI Tools in year 2 and data structures in year 3. Previously worked at Ala-Too College and Ala-Too International University.'
+        },
+        subjects: {
+            ru: ['Профессиональная математика', 'AI Tools', 'Структуры данных'],
+            en: ['Professional Mathematics', 'AI Tools', 'Data Structures']
         }
     },
     {

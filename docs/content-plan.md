@@ -37,6 +37,7 @@
 | 21 | `content: remove closed Volunteer Link project` | Проекты | Команда сообщила, что проект закрыт |
 | 22 | `content: add EasyGO! and EcoBrew details and images` | Проекты | [EasyGO! в Google Play](https://play.google.com/store/apps/details?id=com.easygo.mobile), презентация EcoBrew (слайды 1 и 10) |
 | 23 | `content: add SE teachers` | Преподаватели | Имена и предметы подтвердила студентка SE, совпадают с официальным расписанием групп SE-2 и SE-3. Прошлый опыт Н. Шайдуллаева — со страницы преподавателя на сайте UCA (сейчас снята), остальное — со слов студентки |
+| 24 | `content: add Diana and schedule subjects to teachers` | Преподаватели | Расписание групп SE-2 и SE-3, слова студентки |
 
 Проекты Enactus (EasyGo!, EcoBrew) — проекты команды Enactus E|C, куда входят студенты разных направлений. Имена участников на сайт не выносились, автор указан как «Команда Enactus E|C». Финансы и внутренние планы команды не публиковались. По проектам WYN и AI AGRO известны только названия и выход в финал Alatoo Hub Battle 2026.
 
