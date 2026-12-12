@@ -145,19 +145,6 @@
 .home-editor-lines span { color: #b8cbff; }
 .home-editor-lines code { color: #f9dbad; }
 
-.hero-interactive-link {
-    display: inline-flex;
-    align-items: center;
-    min-height: 44px;
-    margin-top: 4px;
-    padding-inline: 8px;
-    margin-inline: -8px;
-    border-radius: 6px;
-    background: rgb(255 255 255 / 7%);
-    color: #dceaff;
-    font-weight: 650;
-}
-
 .home-hero :focus-visible {
     outline-color: #bed5fa;
 }
@@ -418,7 +405,7 @@
     .home-hero h1 span:nth-child(3) { animation-delay: 170ms; }
 
 
-    :is(.home-button, .hero-interactive-link, .home-section-link) {
+    :is(.home-button, .home-section-link) {
         transition: background-color 160ms ease, border-color 160ms ease;
     }
 
@@ -482,7 +469,6 @@
     .home-hero .home-button:hover { background: #3267cb; }
     .home-hero .home-button-outline:hover { background: #2a4168; }
 
-    .hero-interactive-link:hover,
     .home-section-dark .home-section-link:hover { background: rgb(255 255 255 / 12%); }
 }
 

@@ -50,7 +50,6 @@ export default function HomeHero() {
                     <Link className="home-button" to="/contacts">{t('home.admissions')} <ArrowUpRight size={17} aria-hidden="true" /></Link>
                     <Link className="home-button home-button-outline" to="/curriculum">{t('nav.curriculum')}</Link>
                 </div>
-                <Link className="hero-interactive-link" to="/interactive">{t('home.interactive')}</Link>
             </div>
             <CodeWindow />
             <EmiSlot destination="home" />
