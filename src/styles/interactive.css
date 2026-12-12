@@ -106,8 +106,7 @@
     accent-color: var(--accent);
 }
 
-.challenge-option:has(:checked),
-.challenge-option:hover {
+.challenge-option:has(:checked) {
     border-color: var(--accent);
     background: #edf4fc;
 }
@@ -130,10 +129,6 @@
     cursor: pointer;
 }
 
-.interactive-button:hover {
-    background: var(--primary);
-}
-
 .interactive-button:disabled {
     border-color: var(--secondary);
     background: #edf4fc;
@@ -148,10 +143,11 @@
 .challenge-result summary,
 .terminal-history summary {
     min-height: 44px;
-    padding-block: 12px;
+    padding: 12px 6px;
+    margin-inline: -6px;
+    border-radius: 6px;
+    font-weight: 650;
     cursor: pointer;
-    text-decoration: underline;
-    text-underline-offset: .2em;
 }
 
 .challenge-result ol {
@@ -216,11 +212,6 @@
     font: inherit;
     overflow-wrap: anywhere;
     cursor: pointer;
-}
-
-.terminal-key:hover {
-    border-color: var(--terminal-accent);
-    background: #304463;
 }
 
 .terminal-output,
@@ -339,17 +330,25 @@
     scroll-padding-block: 6px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .interactive-button,
-    .terminal-key {
-        transition: transform 150ms ease;
+@media (hover: hover) and (pointer: fine) {
+    .challenge-option:hover {
+        border-color: var(--accent);
+        background: #edf4fc;
     }
 
-    @media (hover: hover) {
-        .interactive-button:not(:disabled):hover,
-        .terminal-key:hover {
-            transform: translateY(-1px);
-        }
+    .interactive-button:not(:disabled):hover { background: var(--primary); }
+    .challenge-result summary:hover { background: #edf4fc; }
+    .terminal-history summary:hover { background: #232b38; }
+
+    .terminal-key:hover {
+        border-color: var(--terminal-accent);
+        background: #304463;
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    :is(.interactive-button, .terminal-key, .challenge-option, .challenge-result summary, .terminal-history summary) {
+        transition: background-color 150ms ease, border-color 150ms ease;
     }
 }
 

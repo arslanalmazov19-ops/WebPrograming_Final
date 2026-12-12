@@ -150,14 +150,12 @@
     align-items: center;
     min-height: 44px;
     margin-top: 4px;
+    padding-inline: 8px;
+    margin-inline: -8px;
+    border-radius: 6px;
+    background: rgb(255 255 255 / 7%);
     color: #dceaff;
     font-weight: 650;
-    text-decoration: underline;
-    text-underline-offset: .22em;
-}
-
-.hero-interactive-link:hover {
-    color: #fff;
 }
 
 .home-hero :focus-visible {
@@ -190,15 +188,6 @@
     border-color: var(--primary);
     background: var(--white);
     color: var(--primary);
-}
-
-.home-button:hover {
-    background: var(--primary);
-    border-color: var(--primary);
-}
-
-.home-button-outline:hover {
-    background: var(--home-tint);
 }
 
 .home-section {
@@ -237,14 +226,11 @@
     align-items: center;
     gap: 6px;
     min-height: 44px;
+    padding-inline: 6px;
+    margin-inline: -6px;
+    border-radius: 6px;
     color: var(--primary);
     font-weight: 650;
-    text-decoration: underline;
-    text-underline-offset: .2em;
-}
-
-.home-section-link:hover {
-    color: var(--accent);
 }
 
 .home-features,
@@ -329,8 +315,7 @@
     background: rgb(14 22 38 / 46%);
 }
 
-.home-section-dark .home-feature-icon,
-.home-section-dark a:hover {
+.home-section-dark .home-feature-icon {
     color: #b9d3ff;
 }
 
@@ -367,10 +352,6 @@
     color: var(--primary);
 }
 
-.home-admissions .home-button:hover {
-    background: var(--home-tint);
-}
-
 .home-admissions .home-button:focus-visible {
     outline-color: var(--white);
 }
@@ -389,16 +370,13 @@
     .home-hero h1 span:nth-child(3) { animation-delay: 170ms; }
 
 
-    .home-button,
-    .home-section-link svg {
-        transition: transform 180ms ease;
+    :is(.home-button, .hero-interactive-link, .home-section-link) {
+        transition: background-color 160ms ease, border-color 160ms ease;
     }
 
-    @media (hover: hover) {
-        .home-button:hover {
-            transform: translateY(-2px);
-        }
+    .home-section-link svg { transition: transform 180ms ease; }
 
+    @media (hover: hover) and (pointer: fine) {
         .home-section-link:hover svg {
             transform: translate(2px, -2px);
         }
@@ -437,18 +415,27 @@
     }
 }
 
-.home-hero .home-button:hover {
-    background: #3267cb;
-}
-
 .home-hero .home-button-outline {
     border-color: #92aacf;
     background: #1b2e4c;
     color: #fff;
 }
 
-.home-hero .home-button-outline:hover {
-    background: #2a4168;
+@media (hover: hover) and (pointer: fine) {
+    .home-button:hover {
+        background: var(--primary);
+        border-color: var(--primary);
+    }
+
+    .home-button-outline:hover,
+    .home-admissions .home-button:hover,
+    .home-section-link:hover { background: var(--home-tint); }
+
+    .home-hero .home-button:hover { background: #3267cb; }
+    .home-hero .home-button-outline:hover { background: #2a4168; }
+
+    .hero-interactive-link:hover,
+    .home-section-dark .home-section-link:hover { background: rgb(255 255 255 / 12%); }
 }
 
 @media (width <= 740px) {

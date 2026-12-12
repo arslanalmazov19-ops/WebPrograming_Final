@@ -60,13 +60,14 @@
 .nav-primary a {
     display: inline-flex;
     align-items: center;
+    padding-inline: 7px;
+    margin-inline: -7px;
+    border-radius: 6px;
 }
 
-.nav-primary a:hover,
 .nav-primary a[aria-current] {
     color: #bbd4ff;
-    text-decoration: underline;
-    text-underline-offset: .3em;
+    background: #2b3a54;
 }
 
 .language-switcher {
@@ -96,10 +97,6 @@
     touch-action: manipulation;
 }
 
-.language-switcher button:hover {
-    background: #344762;
-}
-
 .language-switcher button[aria-pressed="true"] {
     background: #bbd4ff;
     color: #17243a;
@@ -127,7 +124,6 @@
     cursor: pointer;
 }
 
-.menu-toggle:hover,
 .menu-toggle[aria-expanded="true"] {
     background: #344762;
 }
@@ -191,15 +187,9 @@
     border-radius: 8px;
 }
 
-.nav-group a:hover,
 .nav-group a[aria-current] {
     border-color: #667ea6;
     background: #2b3a54;
-}
-
-.nav-group a[aria-current] .nav-group-copy > span {
-    text-decoration: underline;
-    text-underline-offset: .22em;
 }
 
 .nav-group a:focus-visible {
@@ -254,13 +244,29 @@
     cursor: pointer;
 }
 
-.emi-settings summary:hover { background: #2b3a54; }
 .emi-settings-options { display: flex; flex-wrap: wrap; gap: 0 16px; padding: 0 8px 5px; }
 .emi-settings-options label { display: flex; align-items: center; gap: 7px; min-height: 40px; font-size: .84rem; cursor: pointer; }
 .emi-settings-options input { accent-color: #a8ccff; }
 .emi-settings-options p { flex-basis: 100%; color: #c5d2e6; font-size: .78rem; }
 
+@media (hover: hover) and (pointer: fine) {
+    .nav-primary a:hover,
+    .emi-settings summary:hover { background: #2b3a54; }
+
+    .language-switcher button:not([aria-pressed="true"]):hover,
+    .menu-toggle:hover { background: #344762; }
+
+    .nav-group a:hover {
+        border-color: #667ea6;
+        background: #2b3a54;
+    }
+}
+
 @media (prefers-reduced-motion: no-preference) {
+    :is(.nav-primary a, .nav-group a, .language-switcher button, .menu-toggle, .emi-settings summary) {
+        transition: background-color 160ms ease, border-color 160ms ease;
+    }
+
     .menu-toggle svg {
         transition: transform 180ms ease;
     }

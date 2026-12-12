@@ -46,9 +46,14 @@
     pointer-events: none;
 }
 
-.news-image-trigger:is(:hover, :focus-visible) .news-image-expand,
-.news-image-close:is(:hover, :focus-visible) {
+.news-image-trigger:focus-visible .news-image-expand,
+.news-image-close:focus-visible {
     background: var(--primary);
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .news-image-trigger:hover .news-image-expand,
+    .news-image-close:hover { background: var(--primary); }
 }
 
 :root:has(.news-image-dialog[open]) {

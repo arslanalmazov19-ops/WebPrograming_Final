@@ -53,27 +53,19 @@
     to { transform: none; }
 }
 
-.home-features h3 a {
-    text-decoration: underline;
-    text-decoration-color: #adc6ee;
-    text-underline-offset: .18em;
-}
-
-.home-features h3 a:hover { text-decoration-color: currentColor; }
-
 .home-features h3 a::after {
     position: absolute;
     inset: 0;
     content: "";
 }
 
-.home-features li {
+.home-features li:has(> h3 > a) {
     position: relative;
     isolation: isolate;
     overflow: hidden;
 }
 
-.home-features li::after {
+.home-features li:has(> h3 > a)::after {
     position: absolute;
     inset: 0;
     z-index: -1;
@@ -84,7 +76,7 @@
     pointer-events: none;
 }
 
-.home-features li::before {
+.home-features li:has(> h3 > a)::before {
     position: absolute;
     inset: -4px;
     z-index: -1;
@@ -94,11 +86,11 @@
     pointer-events: none;
 }
 
-.home-section-dark .home-features li::before {
+.home-section-dark .home-features li:has(> h3 > a)::before {
     background: radial-gradient(ellipse, #628bc04d, transparent 72%);
 }
 
-:is(.home-features li:hover, .home-features li:focus-within)::after { opacity: 1; }
+.home-features li:has(> h3 > a:focus-visible)::after { opacity: 1; }
 .contact-faq details[open] { box-shadow: inset 3px 0 #86a8dd; }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -131,12 +123,12 @@
     :is(.home-reveal, .editorial-reveal, .program-section).is-visible
         :is(.home-features, .entry-list, .profile-grid, .program-topics) > :nth-child(4) { animation-delay: 135ms; }
 
-    .home-features li::before {
+    .home-features li:has(> h3 > a)::before {
         transform: translate(var(--surface-x, 0px), var(--surface-y, 0px));
         transition: opacity 170ms ease, transform 110ms ease-out;
     }
 
-    .home-features li::after { transition: opacity 170ms ease; }
+    .home-features li:has(> h3 > a)::after { transition: opacity 170ms ease; }
 
     .home-hero::after {
         translate: var(--surface-x, 0px) var(--surface-y, 0px);
@@ -148,38 +140,34 @@
         animation: accent-sweep 400ms ease-out;
     }
 
-    :is(.home-feature-icon, .program-topic-icon svg, .home-section-link svg, .nav-group-icon svg) {
+    .nav-group-icon svg {
         transition: transform 180ms ease;
     }
 
-    :is(.home-features li:focus-within, .home-features li:hover) .home-feature-icon,
-    .program-topic:hover .program-topic-icon svg,
-    .nav-group a:hover .nav-group-icon svg { transform: translateY(-2px) rotate(-5deg); }
-
-    :is(.home-button, .editorial-button, .program-link, .menu-toggle, .terminal-key, .interactive-button):active {
+    :is(.home-button, .editorial-button, .program-link, .menu-toggle, .terminal-key, .interactive-button:not(:disabled)):active {
         scale: .97;
     }
 
     .home-features li:has(a:active) { scale: .985; }
 
-    @media (hover: hover) and (pointer: fine) {
-        .home-features li:hover::before { opacity: 1; }
-        :is(.profile-card, .entry-list-grid .entry, .home-preview, .photo-feature) {
-            transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
-        }
-        :is(.profile-card, .entry-list-grid .entry, .home-preview, .photo-feature):hover {
-            transform: translateY(-3px);
-            border-color: #829dcc;
-            box-shadow: 0 8px 24px rgb(28 60 113 / 12%);
-        }
-        .home-features li:has(a) {
-            transition: translate 180ms ease, box-shadow 180ms ease;
-        }
-        .home-features li:has(a):hover {
-            translate: 0 -3px;
-            box-shadow: 0 8px 20px rgb(11 24 43 / 22%);
-        }
+    .career-overview.is-visible :is(.career-roles > div, .career-checklist > li) {
+        animation: career-detail-in 300ms ease-out both;
     }
+
+    .career-overview.is-visible :is(.career-roles, .career-checklist) > :nth-child(2) { animation-delay: 40ms; }
+    .career-overview.is-visible :is(.career-roles, .career-checklist) > :nth-child(3) { animation-delay: 80ms; }
+    .career-overview.is-visible :is(.career-roles, .career-checklist) > :nth-child(n+4) { animation-delay: 120ms; }
+
+    @media (hover: hover) and (pointer: fine) {
+        .home-features li:has(> h3 > a):hover::before,
+        .home-features li:has(> h3 > a):hover::after { opacity: 1; }
+        .nav-group a:hover .nav-group-icon svg { transform: translateY(-2px) rotate(-5deg); }
+    }
+}
+
+@keyframes career-detail-in {
+    from { opacity: .72; }
+    to { opacity: 1; }
 }
 
 @media (prefers-reduced-motion: no-preference) {

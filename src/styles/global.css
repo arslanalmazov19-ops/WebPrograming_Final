@@ -105,19 +105,24 @@ h2 {
     line-height: 2;
 }
 
-.page a,
-.footer a {
-    text-decoration: underline;
-    text-underline-offset: .18em;
-}
-
 .page a {
     color: var(--primary);
 }
 
-.page a:hover,
-.footer a:hover {
-    text-decoration-thickness: .14em;
+.footer a {
+    display: inline-block;
+    padding-inline: 6px;
+    margin-inline: -6px;
+    border-radius: 6px;
+    font-weight: 650;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .footer a:hover { background: rgb(255 255 255 / 12%); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .footer a { transition: background-color 160ms ease; }
 }
 
 .footer :focus-visible {

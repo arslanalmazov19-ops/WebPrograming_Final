@@ -1,4 +1,5 @@
 import { useTranslation } from 'react-i18next';
+import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import { languages } from '../../i18n';
 import { localizeEntry } from '../../data/localizeEntry';
 import Link from '../SiteLink';
@@ -80,10 +81,18 @@ export function EntryList({ entries, emptyMessage, categories = [], getRoute, la
                                         <ContentDate date={date} />
                                     </p>
                                 ) : null}
-                                <h3>{getRoute ? <Link to={getRoute(id)}>{title}</Link> : title}</h3>
+                                <h3>{getRoute ? (
+                                    <Link to={getRoute(id)}>
+                                        {title} <ArrowRight size={17} aria-hidden="true" />
+                                    </Link>
+                                ) : title}</h3>
                                 {author ? <p className="entry-author">{t('content.byAuthor', { author })}</p> : null}
                                 <p>{summary}</p>
-                                {url ? <a href={url} className="editorial-link" aria-label={t('content.moreAbout', { title })}>{t('content.more')}</a> : null}
+                                {url ? (
+                                    <a href={url} className="editorial-link" aria-label={t('content.moreAbout', { title })}>
+                                        {t('content.more')} <ArrowUpRight size={16} aria-hidden="true" />
+                                    </a>
+                                ) : null}
                             </div>
                         </article>
                     </li>
