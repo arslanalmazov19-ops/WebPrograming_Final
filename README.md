@@ -19,7 +19,7 @@ The contributor labels below come from the repository history. The labels alone 
 ## Main Features
 
 - Responsive navigation with a language switcher and persistent EMI preferences.
-- Program overview, a three-stage curriculum roadmap, technologies, and career information.
+- Program overview, an interactive curriculum roadmap, technologies, and career information.
 - Data-driven teacher, project, achievement, and news views with empty states for unpublished content.
 - Contact information, a map, an FAQ, and a validated form that opens a draft in the visitor’s email client.
 - An eight-question IT Challenge, SE Terminal with preset code examples, and EMI, the site’s digital companion.
@@ -30,7 +30,7 @@ The contributor labels below come from the repository history. The labels alone 
 | --- | --- | --- |
 | Home | `/` | Explore the program and find links to admissions and interactive features. |
 | About | `/about` | Read about the program’s benefits and graduate skills. |
-| Curriculum | `/curriculum` | Explore an illustrative roadmap of learning stages and milestones. |
+| Curriculum | `/curriculum` | Explore the Software Engineering coursework for years 2 and 3. |
 | Technologies | `/technologies` | Browse languages, libraries, and development tools. |
 | Teachers | `/teachers` | Browse published teacher profiles. |
 | Career | `/career` | Explore roles, skills, partners, and internship information when available. |
@@ -88,6 +88,7 @@ i18next and react-i18next translate the interface, quiz, terminal feedback, and 
 | CSS, SVG, and Lucide React | Responsive layouts, animations, EMI artwork, and interface icons. |
 | i18next and react-i18next | Localization and language switching. |
 | Oxlint | Static lint checks. |
+| Netlify | Public hosting with an SPA rewrite in `public/_redirects`. |
 | Vercel | Optional static hosting with an SPA rewrite in [vercel.json](vercel.json). |
 
 ## Project Structure
@@ -115,13 +116,24 @@ docs/                        Project guides and screenshots
 Use Node.js **22.12 or newer** and npm.
 
 ```bash
-git clone --branch feature/interactive https://github.com/arslanalmazov19-ops/WebPrograming_Final.git
+git clone --branch feature/content https://github.com/arslanalmazov19-ops/WebPrograming_Final.git
 cd WebPrograming_Final
 npm ci
 npm run dev
 ```
 
+On Windows PowerShell, use the npm command shim:
+
+```powershell
+git clone --branch feature/content https://github.com/arslanalmazov19-ops/WebPrograming_Final.git
+Set-Location WebPrograming_Final
+npm.cmd ci
+npm.cmd run dev
+```
+
 Open the URL printed by Vite, typically `http://localhost:5173`.
+
+Development takes place on the shared `feature/content` branch. Fetch from `origin` before starting work and integrate teammates' commits before pushing. Keep technical and content changes in separate commits so each can be reviewed independently.
 
 | Command | Purpose |
 | --- | --- |
@@ -156,7 +168,7 @@ These development-time skills guided the work. The pinned sources are recorded i
 
 ## Live Demo
 
-A public deployment URL has not been verified. To try the current project, run `npm run dev` or build it and run `npm run preview`. The Vercel rewrite is included for deployments that need direct links to client-side routes.
+[Open the public Netlify site](https://webprograming-final.netlify.app/). It supports only Russian and English. To deploy on Netlify, build from the repository root with `npm run build` and publish `dist`, which includes the SPA rewrite. See the [requirements specification](docs/SRS.md) for the expected release behavior.
 
 ## AI Usage
 
