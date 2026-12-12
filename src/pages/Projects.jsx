@@ -16,12 +16,14 @@ export default function Projects() {
                     <CategoryEntries entries={projects} kind="project" categories={projectCategories} allLabel={t('projects.all')} emptyMessage={t('content.emptyProjects')} />
                 </ProgramSection>
             </div>
-            <div className="editorial-reveal project-community">
+            <div className="editorial-reveal">
+                <ProgramSection id="project-achievements" title={t('projects.achievements')}>
+                    <EntryList entries={achievements} kind="achievement" emptyMessage={t('content.emptyAchievements')} layout="feed" />
+                </ProgramSection>
+            </div>
+            <div className="editorial-reveal">
                 <ProgramSection id="project-students" title={t('projects.students')}>
                     <ProfileGrid profiles={students} kind="student" emptyMessage={t('content.emptyStudents')} />
-                </ProgramSection>
-                <ProgramSection id="project-achievements" title={t('projects.achievements')}>
-                    <EntryList entries={achievements} kind="achievement" emptyMessage={t('content.emptyAchievements')} layout="rows" />
                 </ProgramSection>
             </div>
         </EditorialPage>

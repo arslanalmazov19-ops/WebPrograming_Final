@@ -16,6 +16,7 @@ export function ContentImage({ image, className }) {
             alt={image.alt}
             width={image.width}
             height={image.height}
+            style={image.position ? { objectPosition: image.position } : undefined}
             loading="lazy"
             decoding="async"
         />

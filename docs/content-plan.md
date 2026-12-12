@@ -41,6 +41,7 @@
 | 25 | `content: add full name of mobile development teacher` | Преподаватели | Расписание SE-3 (Salihar R.), профиль LinkedIn, который дала студентка |
 | 26 | `content: add KEEPO Enactus project` | Проекты | Описание проекта от команды Enactus E|C |
 | 27 | `content: add Malaysia education fair and math olympiad news` | Новости | [Instagram колледжа: выставка](https://www.instagram.com/reel/DgMyGcqOR9y/), [олимпиада](https://www.instagram.com/reel/Dfqn-gRIey6/). Без фото: кадры из видео не подходят |
+| 28 | `style: show achievements as large photo cards` | Проекты, Главная | Просьба напарника: фото больше, описание снизу, лица видны |
 
 Проекты Enactus (EasyGo!, EcoBrew) — проекты команды Enactus E|C, куда входят студенты разных направлений. Имена участников на сайт не выносились, автор указан как «Команда Enactus E|C». Финансы и внутренние планы команды не публиковались. По проектам WYN и AI AGRO известны только названия и выход в финал Alatoo Hub Battle 2026.
 

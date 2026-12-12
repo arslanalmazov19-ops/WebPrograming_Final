@@ -19,7 +19,8 @@ export const achievements = [
                 en: 'ICPC Kyrgyzstan 2026 award winners with certificates; the scoreboard shows Engineering College Light Academy in 12th place'
             },
             width: 1200,
-            height: 1551
+            height: 1551,
+            position: 'center 45%'
         }
     },
     // Source: the college's Student Day 2026 presentation (slide 10).
@@ -40,7 +41,8 @@ export const achievements = [
                 en: 'Aitmyrza Dastanbekov next to the nFactorial logo'
             },
             width: 1200,
-            height: 1645
+            height: 1645,
+            position: 'center 55%'
         }
     },
     // Source: the college's Student Day 2026 presentation (slides 4 and 11).
@@ -61,7 +63,8 @@ export const achievements = [
                 en: 'College students with their TechnoFest hackathon diplomas'
             },
             width: 839,
-            height: 1697
+            height: 1697,
+            position: 'center 47%'
         }
     },
     // Source: the college's Student Day 2026 presentation (slide 11).
@@ -82,7 +85,8 @@ export const achievements = [
                 en: 'Two college students holding Alatoo Hub Battle 2026 certificates'
             },
             width: 839,
-            height: 1697
+            height: 1697,
+            position: 'center 28%'
         }
     }
 ];

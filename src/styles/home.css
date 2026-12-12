@@ -302,6 +302,11 @@
     margin-bottom: 12px;
 }
 
+/* Achievement photos are portrait shots of people: show them taller so faces are not cut off. */
+.home-preview-achievement img {
+    aspect-ratio: 4 / 5;
+}
+
 .home-preview time {
     display: block;
     margin-bottom: 4px;
