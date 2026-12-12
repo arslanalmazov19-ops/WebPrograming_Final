@@ -250,7 +250,10 @@
     "description": "Объявления, события и публикации о направлении Software Engineering.",
     "all": "Все публикации",
     "allCategories": "Все категории",
-    "back": "К списку новостей"
+    "back": "К списку новостей",
+    "openImage": "Увеличить изображение: {{title}}",
+    "imageViewer": "Просмотр изображения: {{title}}",
+    "closeImage": "Закрыть изображение"
   },
   "content": {
     "photos": {

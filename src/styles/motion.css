@@ -33,6 +33,16 @@
     to { transform: none; }
 }
 
+@keyframes news-route-in {
+    from { transform: translateY(5px); }
+    to { transform: translateY(0); }
+}
+
+@keyframes news-section-in {
+    from { transform: translateY(9px); }
+    to { transform: translateY(0); }
+}
+
 @keyframes accent-sweep {
     from { transform: scaleX(.12); opacity: .4; }
     to { transform: scaleX(1); opacity: 1; }
@@ -93,6 +103,12 @@
 
 @media (prefers-reduced-motion: no-preference) {
     .program-intro h1 { animation: heading-rise 350ms ease-out both; }
+
+    .news-article:not(:focus-within) { animation: news-route-in 270ms ease-out; }
+
+    .news-reveal.is-visible :is(.category-bar, .editorial-empty):not(:focus-within) {
+        animation: news-section-in 420ms cubic-bezier(.2, .7, .2, 1);
+    }
 
     .home-reveal.is-visible .home-section-heading:not(:focus-within),
     .editorial-reveal.is-visible h2:not(:focus-within),

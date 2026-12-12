@@ -2,7 +2,8 @@ import { useTranslation } from 'react-i18next';
 import { localizeEntry } from '../data/localizeEntry';
 import { useParams } from 'react-router-dom';
 import EditorialPage from '../components/content/EditorialPage';
-import { ContentDate, ContentImage } from '../components/content/ContentLists';
+import { ContentDate } from '../components/content/ContentLists';
+import NewsImage from '../components/content/NewsImage';
 import { ProgramLink } from '../components/program/ProgramPage';
 import { news, newsCategories } from '../data/news';
 import NotFound from './NotFound';
@@ -24,7 +25,7 @@ export default function NewsDetail() {
                     {category ? <span>{t(category)}</span> : null}
                     <ContentDate date={article.date} />
                 </div>
-                {article.image ? <ContentImage image={article.image} className="news-cover" /> : (
+                {article.image ? <NewsImage id={id} image={article.image} title={article.title} cover /> : (
                     <PhotoFeature kind="news" label="content.newsImage" />
                 )}
                 {article.paragraphs.map((paragraph, index) => <p key={index}>{paragraph}</p>)}

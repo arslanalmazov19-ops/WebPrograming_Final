@@ -3,7 +3,7 @@ import { useId } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { EntryList } from './ContentLists';
 
-export default function CategoryEntries({ entries, categories, allLabel, emptyMessage, getRoute, layout, kind }) {
+export default function CategoryEntries({ entries, categories, allLabel, emptyMessage, getRoute, layout, kind, renderImage }) {
     const { t } = useTranslation();
     const controlId = useId();
     const [params, setParams] = useSearchParams();
@@ -29,11 +29,13 @@ export default function CategoryEntries({ entries, categories, allLabel, emptyMe
                 <p role="status">{t('content.count', { count: visible.length })}</p>
             </div>
             <EntryList
+                key={kind === 'news' ? selected : undefined}
                 entries={visible}
                 categories={categories}
                 emptyMessage={entries.length && selected ? t('content.emptyCategory') : emptyMessage}
                 getRoute={getRoute}
                 layout={layout}
+                renderImage={renderImage}
                 kind={entries.length && selected && !visible.length ? undefined : kind}
             />
         </>

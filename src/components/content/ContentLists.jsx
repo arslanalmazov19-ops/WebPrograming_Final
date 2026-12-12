@@ -56,7 +56,7 @@ export function ProfileGrid({ profiles, emptyMessage, kind }) {
     );
 }
 
-export function EntryList({ entries, emptyMessage, categories = [], getRoute, layout = 'grid', kind }) {
+export function EntryList({ entries, emptyMessage, categories = [], getRoute, layout = 'grid', kind, renderImage }) {
     const { t, i18n } = useTranslation();
     if (!entries.length) return kind
         ? <ContentPlaceholder kind={kind} message={emptyMessage} />
@@ -71,7 +71,7 @@ export function EntryList({ entries, emptyMessage, categories = [], getRoute, la
                     <li key={id}>
                         <article className={kind === 'partner' ? 'entry entry-partner' : 'entry'}>
                             {image
-                                ? <ContentImage image={image} className="entry-image" />
+                                ? renderImage?.({ id, image, title }) ?? <ContentImage image={image} className="entry-image" />
                                 : kind ? <PlaceholderArtwork className="entry-image" kind={kind} /> : null}
                             <div className="entry-text">
                                 {label || date ? (

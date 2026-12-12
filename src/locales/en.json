@@ -250,7 +250,10 @@
     "description": "Announcements, events, and articles from the Software Engineering program.",
     "all": "All Posts",
     "allCategories": "All Categories",
-    "back": "Back to News"
+    "back": "Back to News",
+    "openImage": "Enlarge image: {{title}}",
+    "imageViewer": "Image viewer: {{title}}",
+    "closeImage": "Close image"
   },
   "content": {
     "photos": {

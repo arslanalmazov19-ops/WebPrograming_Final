@@ -1,0 +1,134 @@
+.news-image-trigger {
+    position: relative;
+    overflow: hidden;
+    padding: 0;
+    border: 0;
+    cursor: zoom-in;
+    touch-action: manipulation;
+}
+
+.news-image-trigger img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.news-image-contained img {
+    object-fit: contain;
+}
+
+.news-image-trigger.news-cover {
+    max-height: none;
+}
+
+.news-cover img {
+    height: auto;
+    max-height: min(70vh, 600px);
+}
+
+.news-image-expand,
+.news-image-close {
+    display: grid;
+    place-items: center;
+    color: var(--white);
+    background: var(--navigation);
+    border: 1px solid var(--secondary);
+    border-radius: 8px;
+}
+
+.news-image-expand {
+    position: absolute;
+    inset-block-start: 8px;
+    inset-inline-end: 8px;
+    width: 30px;
+    height: 30px;
+    pointer-events: none;
+}
+
+.news-image-trigger:is(:hover, :focus-visible) .news-image-expand,
+.news-image-close:is(:hover, :focus-visible) {
+    background: var(--primary);
+}
+
+:root:has(.news-image-dialog[open]) {
+    overflow: hidden;
+    scrollbar-gutter: stable;
+    background: var(--navigation);
+}
+
+.news-image-dialog {
+    padding: 0;
+    border: 0;
+    margin: auto;
+    max-width: calc(100% - 24px);
+    max-height: calc(100% - 24px);
+    overflow: visible;
+    background: transparent;
+}
+
+.news-image-dialog::backdrop {
+    background: rgb(17 30 54 / 88%);
+}
+
+.news-image-panel {
+    display: grid;
+    justify-items: center;
+    gap: 8px;
+}
+
+.news-image-panel img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: calc(100dvh - 84px);
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+.news-image-close {
+    justify-self: end;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    cursor: pointer;
+}
+
+.news-image-close:focus-visible {
+    outline-color: var(--white);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .news-image-dialog[open] {
+        animation: news-image-enter 180ms ease-out both;
+    }
+
+    .news-image-dialog[open][data-closing] {
+        animation: news-image-exit 150ms ease-in both;
+    }
+
+    .news-image-dialog[open]::backdrop {
+        animation: news-backdrop-enter 180ms ease-out both;
+    }
+
+    .news-image-dialog[open][data-closing]::backdrop {
+        animation: news-backdrop-exit 150ms ease-in both;
+    }
+}
+
+@keyframes news-image-enter {
+    from { opacity: 0; transform: translateY(6px) scale(.985); }
+}
+
+@keyframes news-image-exit {
+    to { opacity: 0; transform: translateY(6px) scale(.985); }
+}
+
+@keyframes news-backdrop-enter {
+    from { opacity: 0; }
+}
+
+@keyframes news-backdrop-exit {
+    to { opacity: 0; }
+}
