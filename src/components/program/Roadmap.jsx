@@ -70,9 +70,9 @@ export default function Roadmap({ stages }) {
                     tabIndex={0}
                 >
                     <h2>{t(title)}</h2>
-                    <ol className="roadmap-milestones">
-                        {milestones.map(milestone => (
-                            <li key={milestone}>{t(milestone)}</li>
+                    <ol className="roadmap-milestones" role="list">
+                        {milestones.map((milestone, index) => (
+                            <li key={milestone} style={{ '--roadmap-order': index }}>{t(milestone)}</li>
                         ))}
                     </ol>
                 </div>
