@@ -7,7 +7,7 @@
 - `src/pages/` — страницы, `src/components/` — компоненты, `src/styles/` — общие и локальные стили.
 - `src/data/` — данные и материалы, `src/locales/` — строки RU/EN, `public/` — статические ресурсы и `_redirects`.
 - [SRS](docs/SRS.md) задаёт FR, приоритеты и критерии приёмки. [PLAN](docs/PLAN.md) фиксирует состояние задач и доказательства. [BRAND](docs/BRAND.md) и [витрина](style-guide.html) описывают реализованную дизайн-систему.
-- Скиллы в `.agents/skills/` — `frontend-design`, `vercel-react-best-practices`, `web-design-guidelines`. Назначение и версии указаны в [docs/skills.md](docs/skills.md) и [skills-lock.json](skills-lock.json).
+- Сторонние скиллы в `.agents/skills/` — `frontend-design`, `vercel-react-best-practices`, `web-design-guidelines`. Проектный [se-website-audit](.agents/skills/se-website-audit/SKILL.md) предназначен для аудита по SRS и регрессий. Назначение описано в [docs/skills.md](docs/skills.md), версии сторонних скиллов зафиксированы в [skills-lock.json](skills-lock.json).
 
 ## Команды
 
