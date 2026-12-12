@@ -41,6 +41,30 @@ export const news = [
             height: 1250
         }
     },
+    // Source: the college's Instagram post of 2026-11-26 (instagram.com/reel/DgMyGcqOR9y).
+    {
+        id: 'malaysia-education-fair-2026',
+        category: 'events',
+        date: '2026-11-25',
+        title: {
+            ru: 'Выставка «Образование в Малайзии» в колледже',
+            en: '“Education in Malaysia” Fair at the College'
+        },
+        summary: {
+            ru: 'Студенты встретились с SECOM и представителями восьми университетов Малайзии из рейтинга QS World University Rankings 2027.',
+            en: 'Students met SECOM and representatives of eight Malaysian universities from the QS World University Rankings 2027.'
+        },
+        paragraphs: {
+            ru: [
+                '25 ноября 2026 года в Инженерном колледже прошла выставка «Образование в Малайзии». На встрече выступили SECOM и представители университетов Малайзии из рейтинга QS World University Rankings 2027.',
+                'Университеты-участники: Monash University Malaysia, University of Nottingham Malaysia, Universiti Teknologi PETRONAS, Taylor’s University, Swinburne University of Technology Sarawak, Sunway University, INTI International University и Le Cordon Bleu Malaysia.'
+            ],
+            en: [
+                'On November 25, 2026, the Engineering College hosted the “Education in Malaysia” fair. SECOM and representatives of Malaysian universities from the QS World University Rankings 2027 met with students.',
+                'Participating universities: Monash University Malaysia, University of Nottingham Malaysia, Universiti Teknologi PETRONAS, Taylor’s University, Swinburne University of Technology Sarawak, Sunway University, INTI International University and Le Cordon Bleu Malaysia.'
+            ]
+        }
+    },
     // Sources: the college's Student Day 2026 presentation (slides 1 and 4) and the event photo album (17.11.2026).
     // The KIT Forum result from slide 4 is left out: it is not a Software Engineering achievement.
     {
@@ -77,6 +101,30 @@ export const news = [
             },
             width: 1400,
             height: 966
+        }
+    },
+    // Source: the college's Instagram post of 2026-11-12 (instagram.com/reel/Dfqn-gRIey6).
+    {
+        id: 'math-olympiad-2026',
+        category: 'announcements',
+        date: '2026-11-12',
+        title: {
+            ru: 'Республиканская олимпиада по математике',
+            en: 'National Mathematics Olympiad'
+        },
+        summary: {
+            ru: 'Колледж открыл регистрацию на Республиканскую олимпиаду по математике: первый тур проходит онлайн, финал — в Инженерном колледже.',
+            en: 'The college opened registration for the National Mathematics Olympiad: the first round is online, and the final takes place at the Engineering College.'
+        },
+        paragraphs: {
+            ru: [
+                'Инженерный колледж пригласил участников со всего Кыргызстана на Республиканскую олимпиаду по математике.',
+                'Олимпиада проходит в два тура: первый — онлайн, из дома, а финал — в Инженерном колледже. Регистрация была открыта до 25 ноября 2026 года. Призы — ноутбук, смартфон или наушники.'
+            ],
+            en: [
+                'The Engineering College invited participants from all over Kyrgyzstan to the National Mathematics Olympiad.',
+                'The olympiad has two rounds: the first is online, from home, and the final is held at the Engineering College. Registration was open until November 25, 2026. Prizes are a laptop, a smartphone or headphones.'
+            ]
         }
     },
     // Sources: the college's Instagram post of 2026-11-11 (instagram.com/reel/DfmNi02uFrR)
