@@ -114,6 +114,35 @@
     content: '';
 }
 
+@media (width > 1024px) {
+    .program-intro-technologies > .intro-copy {
+        position: relative;
+        align-self: stretch;
+    }
+
+    .intro-copy > [data-dock="technologies"] {
+        position: absolute;
+        inset-block: auto calc(6px - clamp(20px, 4.3vw, 56px));
+        inset-inline: auto 0;
+        display: block;
+        width: var(--emi-size);
+        margin-inline-start: 0;
+    }
+
+    .intro-copy > [data-dock="technologies"] .emi-tip {
+        position: absolute;
+        inset-block: auto 26px;
+        inset-inline: auto calc(100% + 9px);
+        margin-block-end: 0;
+    }
+
+    .intro-copy > [data-dock="technologies"] .emi-tip::after {
+        inset-block: calc(50% - 3px) auto;
+        inset-inline: auto -4px;
+        transform: rotate(-45deg);
+    }
+}
+
 .emi-head-look {
     transform: rotate(var(--emi-head-turn, 0deg));
     transform-origin: 86px 96px;
