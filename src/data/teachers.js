@@ -53,8 +53,8 @@ export const teachers = [
         }
     },
     {
-        id: 'salihar-r',
-        name: { ru: 'Салихар Р.', en: 'Salihar R.' },
+        id: 'ramil-salihar',
+        name: { ru: 'Рамиль Салихар', en: 'Ramil Salihar' },
         bio: {
             ru: 'Преподаватель. Ведёт мобильную разработку и Software Development 2 на 3 курсе.',
             en: 'Teacher. Teaches mobile app development and Software Development 2 in year 3.'
