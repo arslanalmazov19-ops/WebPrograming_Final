@@ -1,4 +1,4 @@
-import { useId, useState } from 'react';
+import { useId, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useSearchParams } from 'react-router-dom';
 import {
@@ -156,32 +156,95 @@ function CareerTree() {
 function TeacherGallery() {
     const { t, i18n } = useTranslation();
     const [index, setIndex] = useState(0);
+    const profileRef = useRef(null);
+    const animation = useRef(null);
+    const gesture = useRef(null);
     const profile = teachers.length ? localizeEntry(teachers[index], i18n.resolvedLanguage) : null;
+
+    function changeProfile(direction) {
+        setIndex(current => (current + direction + teachers.length) % teachers.length);
+        animation.current?.cancel();
+        if (window.matchMedia('(width <= 740px) and (any-pointer: coarse) and (prefers-reduced-motion: no-preference)').matches) {
+            animation.current = profileRef.current.animate(
+                [{ transform: 'translateX(' + (direction * 28) + 'px)', opacity: .4 }, { transform: 'none', opacity: 1 }],
+                { duration: 220, easing: 'ease-out' }
+            );
+        }
+    }
+
+    function startSwipe(event) {
+        if (teachers.length < 2 || event.pointerType !== 'touch' || !event.isPrimary ||
+            !window.matchMedia('(width <= 740px) and (any-pointer: coarse)').matches) return;
+
+        gesture.current = { id: event.pointerId, x: event.clientX, y: event.clientY, axis: null };
+    }
+
+    function moveSwipe(event) {
+        const swipe = gesture.current;
+        if (swipe?.id !== event.pointerId) return;
+
+        const dx = event.clientX - swipe.x;
+        const dy = event.clientY - swipe.y;
+        if (!swipe.axis && Math.max(Math.abs(dx), Math.abs(dy)) >= 10) {
+            swipe.axis = Math.abs(dx) > Math.abs(dy) * 1.3 ? 'horizontal' : 'vertical';
+        }
+
+        if (swipe.axis === 'horizontal') {
+            event.currentTarget.dataset.dragging = '';
+            event.currentTarget.style.setProperty('--gallery-drag', Math.max(-48, Math.min(48, dx * .45)) + 'px');
+        }
+    }
+
+    function endSwipe(event) {
+        const swipe = gesture.current;
+        if (swipe?.id !== event.pointerId) return;
+
+        gesture.current = null;
+        delete event.currentTarget.dataset.dragging;
+        event.currentTarget.style.removeProperty('--gallery-drag');
+
+        const dx = event.clientX - swipe.x;
+        if (event.type === 'pointerup' && swipe.axis === 'horizontal' && Math.abs(dx) >= 48) {
+            changeProfile(dx < 0 ? 1 : -1);
+        }
+    }
+
+    function handleArrowKey(event) {
+        if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+        if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+            event.preventDefault();
+            changeProfile(event.key === 'ArrowLeft' ? -1 : 1);
+        }
+    }
 
     return (
         <div className="intro-gallery">
-            <div className="intro-gallery-profile" aria-live="polite">
-                <div className="intro-portrait">
-                    {profile?.image ? <ContentImage image={profile.image} /> : <PlaceholderArtwork kind="teacher" />}
-                </div>
-                <div className="intro-gallery-copy">
-                    {profile ? (
-                        <>
-                            <strong>{profile.name}</strong>
-                            {profile.subjects?.length ? <p>{profile.subjects.join(', ')}</p> : null}
-                        </>
-                    ) : <p>{t('content.emptyTeachers')}</p>}
+            <div className="intro-gallery-slide" aria-live="polite" aria-atomic="true"
+                onPointerDown={startSwipe} onPointerMove={moveSwipe} onPointerUp={endSwipe}
+                onPointerCancel={endSwipe} onLostPointerCapture={endSwipe}>
+                <div className="intro-gallery-profile" ref={profileRef}>
+                    <div className="intro-portrait">
+                        {profile?.image ? <ContentImage image={profile.image} /> : <PlaceholderArtwork kind="teacher" />}
+                    </div>
+                    <div className="intro-gallery-copy">
+                        {profile ? (
+                            <>
+                                <strong>{profile.name}</strong>
+                                {profile.subjects?.length ? <p>{profile.subjects.join(', ')}</p> : null}
+                            </>
+                        ) : <p>{t('content.emptyTeachers')}</p>}
+                    </div>
                 </div>
             </div>
             {teachers.length > 1 ? (
-                <div className="intro-gallery-controls">
+                <div className="intro-gallery-controls" onKeyDown={handleArrowKey}>
                     <button type="button" aria-label={t('introWidgets.previousProfile')}
-                        onClick={() => setIndex(current => (current - 1 + teachers.length) % teachers.length)}>
+                        onClick={() => changeProfile(-1)}>
                         <ChevronLeft aria-hidden="true" size={18} />
                     </button>
                     <span>{index + 1} / {teachers.length}</span>
                     <button type="button" aria-label={t('introWidgets.nextProfile')}
-                        onClick={() => setIndex(current => (current + 1) % teachers.length)}>
+                        onClick={() => changeProfile(1)}>
                         <ChevronRight aria-hidden="true" size={18} />
                     </button>
                 </div>
