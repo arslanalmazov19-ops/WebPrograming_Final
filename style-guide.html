@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Цвета, типографика и интерактивные компоненты сайта Software Engineering в Engineering College.">
+    <title>Витрина стилей | Software Engineering</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+    <!-- Give the guide its own stylesheet entries so the site keeps its existing cascade. -->
+    <link rel="stylesheet" href="./src/styles/global.css?style-guide">
+    <link rel="stylesheet" href="./src/styles/motion.css?style-guide">
+    <link rel="stylesheet" href="./src/styles/header.css?style-guide">
+    <link rel="stylesheet" href="./src/styles/home.css?style-guide">
+    <link rel="stylesheet" href="./src/styles/editorial.css?style-guide">
+    <link rel="stylesheet" href="./src/styles/placeholders.css?style-guide">
+    <link rel="stylesheet" href="./src/styles/interactive.css?style-guide">
+    <style>
+        .header.guide-header { position: relative; }
+        .guide-header .header-container { flex-wrap: wrap; gap: 0 16px; }
+        .guide-nav { display: flex; flex-wrap: wrap; gap: 0 12px; }
+        .guide-nav a {
+            display: inline-flex;
+            align-items: center;
+            min-height: 44px;
+            padding-inline: 6px;
+            border-radius: 6px;
+            font-size: .9rem;
+            font-weight: 650;
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .guide-nav a:hover { background: #2b3a54; }
+        }
+
+        .guide-header .logo { padding-inline: 6px; }
+        .guide-section > .home-section-heading { margin-bottom: 20px; }
+        .guide-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr));
+            align-items: start;
+            gap: clamp(12px, 2.5vw, 28px);
+        }
+
+        .guide-grid > * { min-width: 0; }
+        .home-preview.guide-panel { height: auto; }
+        .guide-stack { display: grid; gap: 12px; }
+        .guide-stack p, .guide-note { line-height: 1.55; }
+        .guide-note { max-width: 65ch; margin-block: 12px; }
+        .guide-code { font-family: Consolas, 'Courier New', monospace; }
+        .guide-logo-sample {
+            justify-items: start;
+            background: var(--navigation);
+            color: var(--white);
+        }
+
+        .home-preview.guide-logo-sample h3 { color: inherit; }
+        .guide-logo-sample .logo { cursor: default; }
+        .guide-favicon { display: flex; align-items: center; gap: 12px; }
+        .guide-panel .guide-favicon img { flex: none; width: 40px; height: 40px; margin: 0; object-fit: contain; }
+        .guide-palette {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.25rem), 1fr));
+            gap: 12px;
+            list-style: none;
+        }
+
+        .guide-palette li {
+            min-width: 0;
+            overflow: hidden;
+            border: 1px solid var(--home-line);
+            border-radius: 14px;
+            overflow-wrap: anywhere;
+        }
+
+        .guide-swatch { display: block; height: 64px; background: var(--swatch); border-bottom: 1px solid var(--home-line); }
+        .guide-swatch-caption { display: grid; gap: 4px; padding: 10px 12px; }
+        .guide-swatch-caption strong { color: var(--primary); }
+        .guide-swatch-caption small { line-height: 1.4; }
+        .guide-type { display: grid; gap: 12px; }
+        .guide-type > div { padding-block-end: 12px; border-block-end: 1px solid var(--home-line); }
+        .guide-type dt { margin-bottom: 4px; color: var(--primary); font-size: .9rem; font-weight: 650; }
+        .guide-type dd { line-height: 1.55; overflow-wrap: anywhere; }
+        .guide-type-code { color: #dce8ff; background: #121b2b; border-radius: 8px; padding: 8px 12px; }
+        .guide-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+        .guide-actions .interactive-button, .guide-field-panel .feedback-form { margin-top: 0; }
+        .guide-icons svg { flex: none; }
+        .guide-choices { display: flex; flex-wrap: wrap; gap: 8px; border: 0; margin-block-start: 12px; }
+        .guide-choices legend { margin-bottom: 6px; font-weight: 650; }
+        .guide-field-panel .feedback-form { width: 100%; }
+        .guide-icons { display: flex; flex-wrap: wrap; gap: 12px 24px; list-style: none; }
+        .guide-icons li { display: flex; align-items: center; gap: 8px; }
+        .guide-icons svg { color: var(--accent); }
+        .guide-measures { display: grid; gap: 8px; list-style: none; }
+        .guide-measures li { display: flex; align-items: center; gap: 8px; min-height: 32px; }
+        .guide-space { width: var(--measure); height: 12px; background: var(--accent); flex: none; }
+        .guide-radius {
+            display: inline-block;
+            width: 44px;
+            height: 30px;
+            border: 1px solid var(--control-border);
+            border-radius: var(--measure);
+            background: var(--home-tint);
+            flex: none;
+        }
+
+        .home-previews.guide-motion-list { margin-block-start: 12px; }
+        .guide-motion-list .home-preview { background: var(--home-tint); }
+        .guide-motion-status:empty { display: none; }
+        .guide-faq .faq-answer { padding: 0 4px 12px; line-height: 1.55; }
+    </style>
+</head>
+<body>
+    <a class="skip-link" href="#guide-main">К содержанию витрины</a>
+    <header class="header guide-header">
+        <div class="header-container">
+            <a class="logo" href="./" lang="en" translate="no">
+                <span class="logo-mark">E|C</span>
+                <span>Engineering College</span>
+            </a>
+            <nav class="guide-nav" aria-label="Разделы витрины">
+                <a href="#palette">Цвета</a>
+                <a href="#components">Компоненты</a>
+                <a href="#motion">Движение</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="guide-main" class="home home-shell" tabindex="-1">
+        <div class="home-hero">
+            <div class="home-hero-copy">
+                <p class="hero-identifier" lang="en" translate="no">Software Engineering</p>
+                <h1>Витрина стилей</h1>
+                <p class="home-hero-description">Цвета, типографика и компоненты сайта направления.</p>
+            </div>
+            <div class="home-editor">
+                <div class="home-editor-bar">
+                    <span class="home-editor-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                    <span class="guide-code" translate="no">global.css</span>
+                </div>
+                <ol class="home-editor-lines" aria-label="Пример CSS из дизайн-системы" translate="no">
+                    <li><span>:root</span> {</li>
+                    <li class="home-editor-indent">--primary: <code>#1C3C71</code>;</li>
+                    <li class="home-editor-indent">--accent: <code>#2563EB</code>;</li>
+                    <li>}</li>
+                </ol>
+            </div>
+        </div>
+
+        <section class="home-section guide-section" aria-labelledby="identity">
+            <div class="home-section-heading"><h2 id="identity">Логотип</h2></div>
+            <div class="guide-grid">
+                <div class="home-preview guide-panel guide-stack guide-logo-sample">
+                    <h3>Знак в шапке</h3>
+                    <div class="logo" lang="en" translate="no">
+                        <span class="logo-mark">E|C</span>
+                        <span>Engineering College</span>
+                    </div>
+                    <p>25 px для знака, 20 px при ширине экрана до 420 px.</p>
+                </div>
+                <div class="home-preview guide-panel guide-stack">
+                    <h3>Значок вкладки</h3>
+                    <div class="guide-favicon">
+                        <img src="./favicon.svg" width="40" height="40" alt="Графический значок вкладки сайта">
+                        <code class="guide-code">favicon.svg</code>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="home-section guide-section" aria-labelledby="palette">
+            <div class="home-section-heading"><h2 id="palette">Цветовая палитра</h2></div>
+            <ul class="guide-palette" role="list">
+                <li><span class="guide-swatch" style="--swatch:var(--primary)" aria-hidden="true"></span><div class="guide-swatch-caption"><strong><code class="guide-code">#1C3C71</code></strong><small>Заголовки и ссылки</small></div></li>
+                <li><span class="guide-swatch" style="--swatch:var(--accent)" aria-hidden="true"></span><div class="guide-swatch-caption"><strong><code class="guide-code">#2563EB</code></strong><small>Кнопки и фокус</small></div></li>
+                <li><span class="guide-swatch" style="--swatch:var(--navigation)" aria-hidden="true"></span><div class="guide-swatch-caption"><strong><code class="guide-code">#1A1A1E</code></strong><small>Навигация</small></div></li>
+                <li><span class="guide-swatch" style="--swatch:var(--secondary)" aria-hidden="true"></span><div class="guide-swatch-caption"><strong><code class="guide-code">#A0BAD7</code></strong><small>Разделители</small></div></li>
+                <li><span class="guide-swatch" style="--swatch:var(--control-border)" aria-hidden="true"></span><div class="guide-swatch-caption"><strong><code class="guide-code">#657F9F</code></strong><small>Границы контролов</small></div></li>
+                <li><span class="guide-swatch" style="--swatch:var(--white)" aria-hidden="true"></span><div class="guide-swatch-caption"><strong><code class="guide-code">#FFFFFF</code></strong><small>Фон и светлый текст</small></div></li>
+                <li><span class="guide-swatch" style="--swatch:var(--text)" aria-hidden="true"></span><div class="guide-swatch-caption"><strong><code class="guide-code">#334155</code></strong><small>Основной текст</small></div></li>
+            </ul>
+        </section>
+
+        <section class="home-section guide-section" aria-labelledby="type">
+            <div class="home-section-heading"><h2 id="type">Типографика</h2></div>
+            <div class="guide-grid">
+                <div class="guide-stack">
+                    <h2>Заголовок раздела</h2>
+                    <h3>Заголовок карточки</h3>
+                    <p>Текст объясняет назначение раздела простыми словами. Длинный заголовок переносится по ширине карточки.</p>
+                    <p class="guide-type-code guide-code" translate="no"><code>console.log('Software Engineering');</code></p>
+                </div>
+                <dl class="guide-type">
+                    <div><dt>Интерфейс</dt><dd>Segoe UI, с системным запасным шрифтом.</dd></div>
+                    <div><dt>Заголовок главной</dt><dd>1,85–4 rem, насыщенность 780. Пример — «Витрина стилей».</dd></div>
+                    <div><dt>Заголовки раздела и карточки</dt><dd>H2 — 1,4–2,2 rem. H3 — 1,1–1,4 rem.</dd></div>
+                    <div><dt>Код и команды</dt><dd>Consolas, Courier New, моноширинный запасной шрифт.</dd></div>
+                </dl>
+            </div>
+        </section>
+
+        <section class="home-section guide-section editorial-page" aria-labelledby="components">
+            <div class="home-section-heading"><h2 id="components">Компоненты</h2></div>
+            <div class="guide-grid">
+                <div class="home-preview guide-panel guide-stack">
+                    <h3>Кнопки, ссылки и фокус</h3>
+                    <p>Наведи указатель или нажми кнопку. Используй <kbd>Tab</kbd>, чтобы увидеть обводку фокуса.</p>
+                    <div class="guide-actions">
+                        <a class="home-button" href="#motion">К анимациям</a>
+                        <a class="home-button home-button-outline" href="#fields">К полям ввода</a>
+                        <button class="interactive-button" type="button" disabled>Недоступно</button>
+                    </div>
+                    <a class="editorial-link" href="#cards">
+                        Смотреть карточки
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg>
+                    </a>
+                    <fieldset class="guide-choices">
+                        <legend>Выбор варианта</legend>
+                        <label class="challenge-option"><input type="radio" name="sample-choice" value="first" checked> Вариант A</label>
+                        <label class="challenge-option"><input type="radio" name="sample-choice" value="second"> Вариант B</label>
+                    </fieldset>
+                </div>
+                <div class="guide-field-panel guide-stack">
+                    <h3 id="fields">Поля ввода</h3>
+                    <div class="feedback-form" role="group" aria-labelledby="fields">
+                        <div class="feedback-field">
+                            <label for="guide-name">Имя</label>
+                            <input id="guide-name" type="text" name="name" autocomplete="name">
+                        </div>
+                        <div class="feedback-field">
+                            <label for="guide-email">Электронная почта</label>
+                            <input id="guide-email" type="email" name="email" autocomplete="email" spellcheck="false" value="example.org" required aria-invalid="true" aria-describedby="guide-email-error">
+                            <p id="guide-email-error" class="feedback-error">Укажи корректный адрес электронной почты.</p>
+                        </div>
+                        <div class="feedback-field">
+                            <label for="guide-message">Сообщение</label>
+                            <textarea id="guide-message" name="message" rows="2"></textarea>
+                        </div>
+                    </div>
+                </div>
+                <div class="guide-stack">
+                    <h3 id="cards">Карточка с фотографией</h3>
+                    <figure class="photo-feature">
+                        <img class="photo-feature-media" src="./images/home/college-building.webp" width="581" height="744" loading="lazy" alt="Здание Инженерного колледжа Light Academy с вывеской College у входа">
+                        <figcaption>
+                            <span>Здание колледжа</span>
+                            <small>Фотография с главной страницы</small>
+                        </figcaption>
+                    </figure>
+                </div>
+                <div class="guide-stack">
+                    <h3>Информационная карточка</h3>
+                    <article class="home-preview guide-panel">
+                        <h3>Учебный план</h3>
+                        <p>Темы и результаты обучения по курсам направления Software Engineering.</p>
+                    </article>
+                    <h3>Иконки Lucide</h3>
+                    <ul class="guide-icons" role="list">
+                        <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14M3 18V5a1 1 0 0 1 1-1h4a4 4 0 0 1 4 4 4 4 0 0 1 4-4h4a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-4a4 4 0 0 0-4 2 4 4 0 0 0-4-2H4a1 1 0 0 1-1-1"></path></svg> Учебный план</li>
+                        <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg> Контакты</li>
+                        <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg> Переход</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="home-section guide-section" aria-labelledby="spacing">
+            <div class="home-section-heading"><h2 id="spacing">Отступы и скругления</h2></div>
+            <div class="guide-grid">
+                <div class="home-preview guide-panel guide-stack">
+                    <h3>Отступы</h3>
+                    <ul class="guide-measures" role="list">
+                        <li><span class="guide-space" style="--measure:8px" aria-hidden="true"></span> 8 px между элементами действия</li>
+                        <li><span class="guide-space" style="--measure:16px" aria-hidden="true"></span> 16 px внутри карточки</li>
+                        <li><span class="guide-space" style="--measure:28px" aria-hidden="true"></span> 28 px между карточками на широкой сетке</li>
+                    </ul>
+                    <p>Контент ограничен 1200 px, боковые поля меняются от 16 до 48 px.</p>
+                </div>
+                <div class="home-preview guide-panel guide-stack">
+                    <h3>Скругления</h3>
+                    <ul class="guide-measures" role="list">
+                        <li><span class="guide-radius" style="--measure:6px" aria-hidden="true"></span> 6 px для ссылки</li>
+                        <li><span class="guide-radius" style="--measure:8px" aria-hidden="true"></span> 8 px для кнопки и поля</li>
+                        <li><span class="guide-radius" style="--measure:14px" aria-hidden="true"></span> 14 px для карточки</li>
+                        <li><span class="guide-radius" style="--measure:16px" aria-hidden="true"></span> 16 px для панели формы</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="home-section guide-section home-reveal is-visible" aria-labelledby="motion">
+            <div class="home-section-heading"><h2 id="motion">Анимации</h2></div>
+            <div class="guide-actions">
+                <button class="editorial-button" type="button" id="replay-motion">Повторить появление</button>
+            </div>
+            <p class="guide-note">Карточки появляются за 380 мс. Системная настройка уменьшенного движения отключает сдвиг.</p>
+            <p class="guide-motion-status" id="guide-motion-status" role="status"></p>
+            <ul id="guide-motion-cards" class="home-previews guide-motion-list" role="list">
+                <li><article class="home-preview"><h3>Учебный план</h3></article></li>
+                <li><article class="home-preview"><h3>Проекты студентов</h3></article></li>
+                <li><article class="home-preview"><h3>Новости направления</h3></article></li>
+            </ul>
+            <div class="contact-faq guide-faq">
+                <details>
+                    <summary>Пример раскрытия ответа</summary>
+                    <div class="faq-answer"><p>Текст раскрывается после нажатия на заголовок. Клавиши Enter и Space тоже работают.</p></div>
+                </details>
+            </div>
+        </section>
+    </main>
+
+    <script type="module">
+        const email = document.querySelector('#guide-email');
+        const emailError = document.querySelector('#guide-email-error');
+        email.addEventListener('input', () => {
+            const invalid = !email.validity.valid;
+            email.setAttribute('aria-invalid', String(invalid));
+            emailError.hidden = !invalid;
+            if (invalid) email.setAttribute('aria-describedby', emailError.id);
+            else email.removeAttribute('aria-describedby');
+        });
+
+        const replay = document.querySelector('#replay-motion');
+        const cards = document.querySelectorAll('#guide-motion-cards > li');
+        const motionStatus = document.querySelector('#guide-motion-status');
+        const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+        let frame;
+        replay.addEventListener('click', () => {
+            window.cancelAnimationFrame(frame);
+            cards.forEach(card => card.classList.remove('is-visible'));
+            motionStatus.textContent = reducedMotion.matches ? 'Карточки показаны сразу.' : '';
+            if (reducedMotion.matches) return;
+            frame = window.requestAnimationFrame(() => {
+                frame = window.requestAnimationFrame(() => {
+                    cards.forEach(card => card.classList.add('is-visible'));
+                });
+            });
+        });
+
+        let touchControl;
+        function clearTouch() {
+            touchControl?.removeAttribute('data-touch-pressed');
+            touchControl = null;
+        }
+
+        document.addEventListener('pointerdown', event => {
+            if (event.pointerType !== 'touch' || !event.isPrimary) return;
+            clearTouch();
+            touchControl = event.target.closest('a[href], button:enabled, summary, .challenge-option');
+            touchControl?.setAttribute('data-touch-pressed', '');
+        }, { passive: true });
+        document.addEventListener('pointerup', clearTouch, { passive: true });
+        document.addEventListener('pointercancel', clearTouch, { passive: true });
+        window.addEventListener('blur', clearTouch);
+    </script>
+</body>
+</html>
