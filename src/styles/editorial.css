@@ -407,14 +407,34 @@
     }
 }
 
-@media (width > 870px) {
-    .project-community {
-        display: grid;
-        grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
-        gap: clamp(18px, 4vw, 50px);
-    }
+/* Feed: a large photo with the caption below it, like an Instagram post. */
+.entry-list-feed {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
 
-    .project-community .profile-grid {
+.entry-list-feed .entry {
+    height: 100%;
+    overflow: hidden;
+    border: 1px solid var(--secondary);
+    border-radius: 16px;
+}
+
+.entry-list-feed .entry-image {
+    aspect-ratio: 4 / 5;
+}
+
+.entry-list-feed .entry-text {
+    padding: clamp(14px, 2vw, 20px);
+}
+
+@media (width <= 1100px) {
+    .entry-list-feed {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (width <= 560px) {
+    .entry-list-feed {
+        grid-template-columns: 1fr;
     }
 }

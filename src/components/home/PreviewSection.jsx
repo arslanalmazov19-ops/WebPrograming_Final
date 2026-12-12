@@ -14,7 +14,7 @@ export default function PreviewSection({ id, title, entries, emptyMessage, link,
                         const { id: entryId, title, summary, date, image, author } = localizeEntry(entry, i18n.resolvedLanguage);
                         return (
                             <li key={entryId}>
-                                <article className="home-preview">
+                                <article className={'home-preview home-preview-' + kind}>
                                     {image ? <ContentImage image={image} /> : <PlaceholderArtwork kind={kind} />}
                                     <ContentDate date={date} />
                                     <h3>{title}</h3>
