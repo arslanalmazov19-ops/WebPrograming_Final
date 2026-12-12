@@ -14,11 +14,25 @@
     inset-inline-end: 3px;
 }
 
-.program-page-technologies { position: relative; }
-.program-page-technologies > [data-dock="technologies"] {
-    inset-block: clamp(90px, 12vw, 153px) auto;
-    inset-inline-end: 9px;
+.intro-copy > [data-dock="technologies"] {
+    position: relative;
+    inset: auto;
+    display: grid;
+    grid-template-rows: minmax(3.5rem, auto) auto;
+    justify-items: end;
+    width: min(100%, 140px);
+    margin-inline-start: auto;
 }
+
+.intro-copy > [data-dock="technologies"] .emi-tip {
+    position: relative;
+    inset: auto;
+    grid-row: 1;
+    align-self: end;
+    margin-block-end: 9px;
+}
+
+.intro-copy > [data-dock="technologies"] .emi-artwork { grid-row: 2; }
 
 .emi-interactive-grid { position: relative; }
 .emi-interactive-grid #it-challenge { grid-area: 1 / 1; }
@@ -32,33 +46,25 @@
 }
 
 @media (width <= 700px) {
-    .program-page-technologies > [data-dock="technologies"] { inset-block: auto 8px; }
     .emi-interactive-grid > .emi-mascot { inset-block-start: -3px; --emi-tip-max: clamp(70px, calc(100vw - 250px), 108px); }
     .emi-interactive-grid:has(> [data-dock="challenge"]) .challenge-progress > span { transform: translateX(-64px); }
-    .interactive-jump:has(+ .emi-interactive-grid > .emi-mascot) { margin-block: 4px 30px; }
 }
 
 @media (width <= 430px) {
     .home-hero > [data-dock="home"] { --emi-tip-max: 96px; }
 }
 
-@media (width <= 375px) {
-    .program-page-technologies > [data-dock="technologies"] { inset-inline-end: -9px; }
-}
-
 @media (width <= 350px) {
     .home-hero > [data-dock="home"] { inset-inline-end: 0; --emi-tip-max: 100px; }
     .home-hero .emi-tip { font-size: .625rem; }
-    .program-page-technologies:has(> .emi-mascot) > .program-link {
-        max-inline-size: calc(100% - 66px);
-        padding-block: 4px;
-        line-height: 1.2;
-    }
 }
 
+.emi-artwork { position: relative; width: var(--emi-size); }
+
 .emi-character {
-    display: block;
-    width: 100%;
+    position: absolute;
+    inset: 0;
+    z-index: 1;
     padding: 0;
     border: 0;
     border-radius: 14px;
@@ -67,8 +73,9 @@
     pointer-events: auto;
 }
 
-.emi-character:hover .emi-art { filter: drop-shadow(0 0 2px #4789d0); }
+.emi-character:hover + .emi-art { filter: drop-shadow(0 0 2px #4789d0); }
 .emi-character:focus-visible { outline-offset: 0; }
+[data-dock="technologies"] .emi-character:focus-visible { outline-color: #a7d4ff; }
 .emi-art { display: block; width: 100%; height: auto; }
 
 .emi-tip {
@@ -164,7 +171,7 @@
         & .emi-loading-dot:nth-child(2) { animation-delay: .15s; }
         & .emi-loading-dot:nth-child(3) { animation-delay: .3s; }
         & :is(.emi-head-look, .emi-eye-look) { transition: transform 150ms ease-out; }
-        & .emi-character:active .emi-art { transform: scale(.95); }
+        & .emi-character:active + .emi-art { transform: scale(.95); }
         &[data-state="sleeping"] .emi-float { animation-duration: 7s; }
         &[data-state="sleeping"] .emi-eye-blink { animation: none; }
     }

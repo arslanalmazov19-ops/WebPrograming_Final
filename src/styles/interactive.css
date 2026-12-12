@@ -1,29 +1,9 @@
-.interactive-jump {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px 24px;
-    margin-block: 14px 20px;
-}
-
-.interactive-jump a {
-    display: inline-flex;
-    align-items: center;
-    min-height: 44px;
-    color: var(--primary);
-    font-weight: 700;
-    text-decoration: underline;
-    text-underline-offset: .22em;
-}
-
-.interactive-jump a:hover {
-    color: var(--accent);
-}
-
 .interactive-grid {
     display: grid;
     grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr);
     align-items: start;
     gap: clamp(16px, 3vw, 32px);
+    margin-block-start: 36px;
 }
 
 .challenge-panel,
@@ -114,7 +94,7 @@
     gap: 10px;
     min-height: 44px;
     padding: 8px 12px;
-    border: 1px solid var(--secondary);
+    border: 1px solid var(--control-border);
     border-radius: 9px;
     cursor: pointer;
 }
@@ -182,7 +162,7 @@
 }
 
 .terminal-panel {
-    --terminal-edge: #54657e;
+    --terminal-edge: #71839f;
     --terminal-accent: #a8ccff;
     padding: 0 clamp(12px, 2.3vw, 24px) 14px;
     background: var(--navigation);

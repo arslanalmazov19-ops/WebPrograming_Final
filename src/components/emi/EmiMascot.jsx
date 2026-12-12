@@ -71,9 +71,10 @@ export default function EmiMascot({ ref, animate = true, destination = 'terminal
 
     return (
         <div className="emi-mascot" ref={dockRef} data-dock={dock} data-state={mood.state} data-motion={motion}>
-            <button className="emi-character" ref={artworkRef} type="button" aria-label={t('tap')} onClick={greet}>
+            <div className="emi-artwork" ref={artworkRef}>
+                <button className="emi-character" type="button" aria-label={t('tap')} onClick={greet} />
                 <EmiArtwork state={mood.state} />
-            </button>
+            </div>
             <span className="interactive-sr" role="status" aria-atomic="true">{message}</span>
             {speech ? <EmiSpeechBubble key={speech.id} message={message} speech={speech} motion={motion} /> : null}
         </div>
