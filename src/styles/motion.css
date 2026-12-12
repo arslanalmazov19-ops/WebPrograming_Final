@@ -108,7 +108,8 @@
         animation: heading-rise 330ms ease-out both;
     }
 
-    .home-reveal.is-visible :is(.home-features, .home-photo-features, .home-previews) > :not(:focus-within) {
+    .home-reveal.is-visible :is(.home-features, .home-photo-features) > :not(:focus-within),
+    .home-previews > .is-visible:not(:focus-within) {
         animation: feature-settle 380ms cubic-bezier(.18, .75, .24, 1) both;
     }
 

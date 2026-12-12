@@ -75,7 +75,7 @@ function Layout() {
             }
         }, { rootMargin: '0px 0px -30px' });
         mainRef.current.querySelectorAll(
-            '.home-reveal, .editorial-reveal, .roadmap, .program-section:not(.editorial-reveal .program-section)'
+            '.home-reveal, .home-previews > li, .editorial-reveal, .roadmap, .program-section:not(.editorial-reveal .program-section)'
         ).forEach(section => observer.observe(section));
         return () => observer.disconnect();
     }, [pathname]);
