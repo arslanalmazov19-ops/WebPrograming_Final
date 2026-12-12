@@ -30,14 +30,20 @@ export default function Career() {
                     <ProgramLink to="/technologies">{t('career.tools')}</ProgramLink>
                 </ProgramSection>
             </div>
-            <div className="editorial-reveal">
-                <ProgramSection id="career-partners" title={t('career.partners')}>
-                    <EntryList entries={partners} kind="partner" emptyMessage={t('career.partnersEmpty')} />
-                </ProgramSection>
-                <ProgramSection id="career-internships" title={t('career.internships')}>
-                    <EntryList entries={internships} emptyMessage={t('career.internshipsEmpty')} layout="rows" />
-                </ProgramSection>
-            </div>
+            {partners.length > 0 || internships.length > 0 ? (
+                <div className="editorial-reveal">
+                    {partners.length > 0 ? (
+                        <ProgramSection id="career-partners" title={t('career.partners')}>
+                            <EntryList entries={partners} kind="partner" />
+                        </ProgramSection>
+                    ) : null}
+                    {internships.length > 0 ? (
+                        <ProgramSection id="career-internships" title={t('career.internships')}>
+                            <EntryList entries={internships} layout="rows" />
+                        </ProgramSection>
+                    ) : null}
+                </div>
+            ) : null}
         </EditorialPage>
     );
 }
