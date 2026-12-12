@@ -17,8 +17,8 @@ export const teachers = [
         }
     },
     {
-        id: 'diana',
-        name: { ru: 'Диана', en: 'Diana' },
+        id: 'diana-zhumataeva',
+        name: { ru: 'Диана Жуматаева', en: 'Diana Zhumataeva' },
         bio: {
             ru: 'Преподаватель. Ведёт профессиональную математику и AI Tools на 2 курсе и структуры данных на 3 курсе. Раньше работала в колледже Ала-Тоо и в Международном университете Ала-Тоо.',
             en: 'Teacher. Teaches professional mathematics and AI Tools in year 2 and data structures in year 3. Previously worked at Ala-Too College and Ala-Too International University.'
@@ -53,6 +53,42 @@ export const teachers = [
         }
     },
     {
+        id: 'salihar-r',
+        name: { ru: 'Салихар Р.', en: 'Salihar R.' },
+        bio: {
+            ru: 'Преподаватель. Ведёт мобильную разработку и Software Development 2 на 3 курсе.',
+            en: 'Teacher. Teaches mobile app development and Software Development 2 in year 3.'
+        },
+        subjects: {
+            ru: ['Мобильная разработка', 'Software Development 2'],
+            en: ['Mobile App Development', 'Software Development 2']
+        }
+    },
+    {
+        id: 'dastan-mazhitov',
+        name: { ru: 'Дастан Мажитов', en: 'Dastan Mazhitov' },
+        bio: {
+            ru: 'Преподаватель. Ведёт информационную безопасность на 3 курсе.',
+            en: 'Teacher. Teaches information security in year 3.'
+        },
+        subjects: {
+            ru: ['Информационная безопасность'],
+            en: ['Information Security']
+        }
+    },
+    {
+        id: 'aizada-sharshenova',
+        name: { ru: 'Айзада Шаршенова', en: 'Aizada Sharshenova' },
+        bio: {
+            ru: 'Преподаватель. Ведёт компьютерную графику и мультимедиа на 3 курсе.',
+            en: 'Teacher. Teaches computer graphics and multimedia in year 3.'
+        },
+        subjects: {
+            ru: ['Компьютерная графика и мультимедиа'],
+            en: ['Computer Graphics and Multimedia']
+        }
+    },
+    {
         id: 'zumrat-uysal',
         name: { ru: 'Зумрат Уйсал', en: 'Zumrat Uysal' },
         bio: {
@@ -74,6 +110,66 @@ export const teachers = [
         subjects: {
             ru: ['Английский язык'],
             en: ['English Language']
+        }
+    },
+    {
+        id: 'zhaikar-tentiev',
+        name: { ru: 'Жайкар Тентиев', en: 'Zhaikar Tentiev' },
+        bio: {
+            ru: 'Преподаватель английского языка на 2 курсе.',
+            en: 'English language teacher in year 2.'
+        },
+        subjects: {
+            ru: ['Английский язык'],
+            en: ['English Language']
+        }
+    },
+    {
+        id: 'kalima-uyldasheva',
+        name: { ru: 'Калима Уйлдашева', en: 'Kalima Uyldasheva' },
+        bio: {
+            ru: 'Преподаватель русского языка на 2 курсе.',
+            en: 'Russian language teacher in year 2.'
+        },
+        subjects: {
+            ru: ['Русский язык'],
+            en: ['Russian Language']
+        }
+    },
+    {
+        id: 'ainura-musaeva',
+        name: { ru: 'Айнура Мусаева', en: 'Ainura Musaeva' },
+        bio: {
+            ru: 'Преподаватель кыргызского языка на 2 курсе.',
+            en: 'Kyrgyz language teacher in year 2.'
+        },
+        subjects: {
+            ru: ['Кыргызский язык'],
+            en: ['Kyrgyz Language']
+        }
+    },
+    {
+        id: 'akylai-kydykova',
+        name: { ru: 'Акылай Кыдыкова', en: 'Akylai Kydykova' },
+        bio: {
+            ru: 'Ведёт College Counseling на 2 курсе.',
+            en: 'Leads College Counseling in year 2.'
+        },
+        subjects: {
+            ru: ['College Counseling'],
+            en: ['College Counseling']
+        }
+    },
+    {
+        id: 'abdyldaev-b',
+        name: { ru: 'Абдылдаев Б.', en: 'Abdyldaev B.' },
+        bio: {
+            ru: 'Преподаватель физической культуры на 2 курсе.',
+            en: 'Physical education teacher in year 2.'
+        },
+        subjects: {
+            ru: ['Физическая культура'],
+            en: ['Physical Education']
         }
     }
 ];
