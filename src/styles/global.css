@@ -25,6 +25,7 @@ body {
     font-family: "Segoe UI", system-ui, sans-serif;
     background: var(--white);
     color: var(--text);
+    cursor: default;
 }
 
 a {
@@ -34,6 +35,15 @@ a {
 
 :where(button, summary) {
     color: inherit;
+}
+
+:where(a[href], button:enabled, summary, select:enabled, label[for],
+    input:is([type="checkbox"], [type="radio"]):enabled) {
+    cursor: pointer;
+}
+
+:where(input:not([type]), input:is([type="text"], [type="email"]), textarea) {
+    cursor: text;
 }
 
 :where(a[href], button, summary, input, select, textarea, label) {

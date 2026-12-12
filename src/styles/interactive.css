@@ -223,6 +223,7 @@
 }
 
 .terminal-output {
+    cursor: text;
     min-height: 200px;
     max-height: 360px;
     overflow: auto;
