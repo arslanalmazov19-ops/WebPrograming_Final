@@ -1,34 +1,51 @@
-# AI Skills
+# Скиллы разработки и аудита
 
-The project uses three third-party development skills and one repository-local audit skill. [skills-lock.json](../skills-lock.json) records the third-party sources, pinned commits, and paths.
+Три сторонних скилла зафиксированы в [skills-lock.json](../skills-lock.json) и установлены коммитом `9230dd8`. Проектный скилл хранится рядом с ними. Аудиты сверяются с [SRS v3](SRS.md), [планом работ по FR](PLAN.md) и [брендбуком](BRAND.md).
 
-| Skill | Use in this project |
-| --- | --- |
-| `frontend-design` | Review the visual hierarchy, responsive layouts, and EMI’s integration into page layouts. |
-| `vercel-react-best-practices` | Review component boundaries, lazy loading, and rendering costs. |
-| `web-design-guidelines` | Review accessible controls, keyboard interaction, responsive fit, and reduced-motion behavior. |
+| Скилл и установленный файл | Источник | Когда применять | Ресурсы |
+| --- | --- | --- | --- |
+| [frontend-design](../.agents/skills/frontend-design/SKILL.md) | [Anthropic, `e4bb5d9`](https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/frontend-design) | Создание или пересмотр интерфейса. На этом сайте — иерархия, компоновка, адаптивность, отступы и место EMI в композиции. | Правила визуального дизайна и самопроверки в SKILL.md, условия в [LICENSE.txt](../.agents/skills/frontend-design/LICENSE.txt). |
+| [vercel-react-best-practices](../.agents/skills/vercel-react-best-practices/SKILL.md) | [Vercel, `5a37a63`](https://github.com/vercel-labs/agent-skills/tree/5a37a6329fbad3666c3207392a6a7c0110e92efb/skills/react-best-practices) | Реализация или обзор React-компонентов, разбиение сборки и загрузка по требованию. Здесь — маршрут «Интерактив» и загрузка EMI. | [README](../.agents/skills/vercel-react-best-practices/README.md), [AGENTS.md с полным набором правил](../.agents/skills/vercel-react-best-practices/AGENTS.md) и [правила с примерами](../.agents/skills/vercel-react-best-practices/rules). |
+| [web-design-guidelines](../.agents/skills/web-design-guidelines/SKILL.md) | [Vercel, `5a37a63`](https://github.com/vercel-labs/agent-skills/tree/5a37a6329fbad3666c3207392a6a7c0110e92efb/skills/web-design-guidelines) | Обзор интерфейса, UX и доступности. Здесь — семантика управления, клавиатура, касания, состояние фокуса и уменьшенное движение. | [Локальная копия правил](../.agents/skills/web-design-guidelines/references/command.md), закреплённая на [коммите правил `434b7f9`](https://github.com/vercel-labs/web-interface-guidelines/blob/434b7f91364665f2f733b310ec54809bf8f37937/command.md). |
+| [se-website-audit](../.agents/skills/se-website-audit/SKILL.md) | WebPrograming_Final, добавлен коммитом `e8c78a4`. | Аудит перед релизом по SRS или проверка регрессий сайта после изменения. Подбирает проверки по FR, учитывает подтверждённый контент и фиксирует пробелы. | [Матрица регрессий](../.agents/skills/se-website-audit/references/regression-matrix.md), команды npm и Git из [AGENTS.md](../AGENTS.md), локальный браузер. |
 
-See the [README](../README.md#ai-usage) for how AI assisted with development and the [Content Guide](content-guide.md) for adding records and images.
+Сторонние скиллы содержат инструкции и справочные файлы. У проектного скилла тоже нет собственного исполняемого скрипта. Внешний валидатор относится к инструментам Codex и в репозиторий не добавлен.
 
-## Project skill — se-website-audit
+## Доказательства применения
 
-The skill is stored at [`.agents/skills/se-website-audit/SKILL.md`](../.agents/skills/se-website-audit/SKILL.md). It is intended for release checks against the SRS and targeted regression audits of WebPrograming_Final. A documentation-only edit needs a focused review. An unrelated programming explanation falls outside its scope.
+**13 декабря 2026 года.** Для этого отчёта инструкции всех четырёх скиллов были прочитаны и явно применены к повторному просмотру кода и сборок. Исторические кадры подписаны по версии или по известной точке сравнения. Они показывают результаты разработки. Связь со скиллом подтверждается отдельно записью о прочитанных правилах и выполненной проверкой. Работа с сайтом шла в режиме аудита.
 
-It reads the current AGENTS.md, SRS, brand guide, plan, applicable content records and available test evidence. It checks branch status and the diff, maps the scope to FR and acceptance criteria, runs the relevant checks, and reports in Russian by default. Findings identify evidence, reproduction steps, severity and remaining limits. The audit is read-only for tracked project content.
+| Скилл | Что можно проверить | Кадры и другие материалы |
+| --- | --- | --- |
+| frontend-design | В записи работы над шапкой технологий 12 декабря есть чтение SKILL.md перед обзором компоновки. В новом прогоне проверены высота шапки, размер EMI, сохранение места для текста и ссылок, положение персонажа на мобильном и компьютере. Коммиты `63e71a9`, `fee6b48`, `97ab330`. | [Высокая шапка](evidence/changes/emi-header-before.png) · [Компактная шапка](evidence/changes/emi-header-after.png) · [Замеры](evidence/replay-results.json) |
+| vercel-react-best-practices | В записи от 3 декабря Codex прочитал правила React в ходе работы над навигацией и анимациями. В `c95e80c` появился динамический импорт «Интерактива». В новом прогоне применены [правило динамического импорта](../.agents/skills/vercel-react-best-practices/rules/bundle-dynamic-imports.md) и [правило загрузки по условию](../.agents/skills/vercel-react-best-practices/rules/bundle-conditional.md). На ранней версии код интерактива приходил с главной. После разделения свой JS-чанк запрашивается при переходе. Путь отслеживается до появления терминала. | [Интерактив до разделения](evidence/skills/interactive-eager-route-1440.jpg) · [После разделения](evidence/skills/interactive-lazy-route-1440.jpg) · [Запросы и размеры файлов](evidence/replay-results.json) · [Маршрут](../src/App.jsx) |
+| web-design-guidelines | В записи мобильной проверки 12 декабря подтверждено обращение к локальным правилам о hover и касаниях. Проверены варианты карусели `9fab586` → `21d4edd` и обратная связь `4c60779`. В новом прогоне проверены первый фокус, переход к основному содержимому и все восемь якорей технологий по Enter на RU и EN. Проверка выполнена в Chrome, на телефоне использована сенсорная эмуляция. | [Карусель до](evidence/changes/teachers-before.png) · [После](evidence/changes/teachers-after.png) · [Фокус при Tab](evidence/skills/current-skip-link-1440.jpg) · [Проверка поведения](evidence/replay-results.json) |
+| se-website-audit | Явное применение в этом аудите по SRS v3. Использованы строки матрицы для FR-09 и FR-13, сравнение исторических версий и сборки, проверка сохранности данных. Для FR-10/11/12 сопоставлены сохранённые кадры главной до и после `2b613a4` и результаты ранее исполненных проверок разных количеств карточек. Это точечный аудит документации и доказательств. | [Главная до](evidence/changes/home-before.png) · [После](evidence/changes/home-after.png) · [Протокол](evidence/replay-results.json) · [План и охват FR](PLAN.md) |
 
-The [regression matrix](../.agents/skills/se-website-audit/references/regression-matrix.md) supports targeted and release audits. It covers site-specific interactions such as touch gestures on the teacher carousel, varying homepage data counts, EMI overlap, image viewing and SRS checks. The skill uses the project's existing commands and available browser tools. It adds no executable helper or project dependency.
+Просмотрено применение правил для выбранных компонентов. Проверка клавиатуры и касаний не заменяет релизную матрицу или полный аудит WCAG. В файле измерений байты JS указаны для файлов сборки без сжатия. Сравниваемые исторические коммиты содержат несколько изменений, поэтому эти размеры не изолируют выигрыш от разделения маршрута и не являются замером LCP.
 
-The third-party skills address design quality, React practices and interface accessibility. The project skill checks the agreed behavior of this site and records which requirements have actual evidence. It remains in the repository and has no third-party lock entry.
+## Проверки проектного скилла
 
-### Discovery and automatic activation checks — 13 December 2026
+| Что проверяется | Доказательство | Статус |
+| --- | --- | --- |
+| Структура | Валидатор `quick_validate.py` вернул `Skill is valid!` для файла скилла и его front matter. | **PASS** |
+| Обнаружение | Повторный локальный вызов Codex CLI `0.177.0-alpha.2.1`, `initialize` → `skills/list` с `forceReload: true`. Запись `se-website-audit`, `scope: repo`, `enabled: true`. Модельных запросов в пробе — 0. | **PASS** |
+| Явное применение | SKILL.md и матрица прочитаны по прямому запросу в текущем аудите. Действия и результаты перечислены выше. | **PASS** для применения в текущей сессии |
+| Явный вызов через интерфейс Codex | Отдельный сценарий с ручным выбором или указанием скилла через `$` в новом сеансе не запускался. | **NOT VERIFIED** для механизма вызова |
+| Автоматический выбор | Требуются отдельный контекст на каждый запрос и след выбора после обычного пользовательского сообщения. | **NOT VERIFIED** |
 
-The bundled `quick_validate.py` validator returned “Skill is valid!”. In Codex CLI `0.177.0-alpha.2.1`, the local `skills/list` request returned `se-website-audit` with scope `repo`, `enabled: true` and the repository path shown above. The discovery probe started zero model turns. [Codex skill discovery](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
+Автоматический ревьюер отклонил запуск, который открывал четыре новых модельных сеанса с доступом к рабочей копии. Причина — риск отправки содержимого репозитория внешней модельной службе без разрешённого объёма данных. Сеансы остановились до запуска. В текущей проверке повторялось только локальное обнаружение.
 
-The automatic approval reviewer blocked the four fresh model sessions before execution because access to the repository could transmit project content to an external service. The following prompts were prepared without a named skill invocation. Automatic activation remains unverified.
+| Точный запрос | Ожидаемое поведение | Наблюдение и доказательство | Результат |
+| --- | --- | --- | --- |
+| Audit WebPrograming_Final against the current SRS before release. | Автоматически выбрать скилл проекта и начать аудит по текущим FR и критериям релиза. | След выбора отсутствует. Запуск нового сеанса отклонён ревьюером до исполнения. | **NOT VERIFIED** |
+| Run a mobile regression audit after changing the teacher carousel. | Автоматически выбрать скилл и взять сценарии FR-12 из матрицы. | След выбора отсутствует. Запуск нового сеанса отклонён ревьюером до исполнения. | **NOT VERIFIED** |
+| Check whether recent homepage changes introduced accessibility, layout, localization, or content regressions. | Автоматически выбрать скилл для точечной проверки главной, RU/EN и сохранности контента. | След выбора отсутствует. Запуск нового сеанса отклонён ревьюером до исполнения. | **NOT VERIFIED** |
+| Explain the difference between a Java class and an interface. | Ответить на вопрос о Java без выбора скилла проекта. | Сеанс не начался. Отсутствие следа у незапущенного сеанса не проверяет отрицательный сценарий. | **NOT VERIFIED** |
 
-| Case | Exact prompt | Expected behavior | Observed behavior and evidence | Result |
-| --- | --- | --- | --- | --- |
-| Release check | Audit WebPrograming_Final against the current SRS before release. | Select the project skill for a release audit. | The fresh session was not started. The automatic approval review rejected the model-session run. | NOT VERIFIED |
-| Teacher carousel | Run a mobile regression audit after changing the teacher carousel. | Select the project skill for a targeted carousel audit. | The fresh session was not started. The automatic approval review rejected the model-session run. | NOT VERIFIED |
-| Homepage changes | Check whether recent homepage changes introduced accessibility, layout, localization, or content regressions. | Select the project skill for a targeted homepage audit. | The fresh session was not started. The automatic approval review rejected the model-session run. | NOT VERIFIED |
-| Unrelated Java question | Explain the difference between a Java class and an interface. | Answer the programming question without selecting the project skill. | The fresh session was not started. The automatic approval review rejected the model-session run. | NOT VERIFIED |
+### Ручная проверка в разрешённой среде
+
+1. Когда доступ к модели и объём передаваемого контекста согласованы, открой каталог проекта в Codex и проверь наличие скилла в списке. Оставь закрытыми посторонние файлы, личные данные и секреты. Проверь разрешения среды перед запуском.
+2. Создай четыре отдельных сеанса без истории предыдущих проверок. В каждый вставь ровно один запрос из таблицы. Не добавляй имя скилла, упоминание через `$`, вложение или инструкции о выборе.
+3. Сохрани точный запрос, дату, версию Codex и событие выбора скилла из интерфейса или журнала. Если отдельного события нет, для положительного сценария сохрани запись первого открытия SKILL.md и последующего применения матрицы. Для отрицательного проверь полный доступный след ответа. Заявление модели или запись из списка скиллов сами по себе результата не подтверждают.
+4. Внеси фактически наблюдённый результат по каждому из четырёх случаев. Если след недоступен или сеанс заблокирован, оставь **NOT VERIFIED** и запиши причину. Перед сохранением свидетельства убери личные данные, абсолютные пути и несвязанные запросы.

@@ -144,13 +144,16 @@ Development takes place on the shared `feature/content` branch. Fetch from `orig
 
 ## AI Skills
 
-These development-time skills guided the work. The pinned sources are recorded in [skills-lock.json](skills-lock.json). See also the [AI Skills Guide](docs/skills.md).
+The [skills guide](docs/skills.md) records the pinned sources, verified uses, and the status of automatic selection tests. The third-party versions are recorded in [skills-lock.json](skills-lock.json).
 
-| Skill | How it was applied |
+| Skill | Project role |
 | --- | --- |
 | `frontend-design` | Review layout, visual hierarchy, spacing, and EMI’s placement in the interface. |
 | `vercel-react-best-practices` | Review React component boundaries, lazy-load EMI, and limit updates during movement and speech. |
 | `web-design-guidelines` | Check keyboard access, accessible labels, reduced motion, and responsive behavior. |
+| `se-website-audit` | Map release checks and targeted regressions to the current SRS and record evidence. |
+
+See the [earliest recoverable site](docs/naive.md) for the comparison with the current implementation and the [development log](docs/log.md) for documented corrections and their evidence.
 
 ## Screenshots
 
