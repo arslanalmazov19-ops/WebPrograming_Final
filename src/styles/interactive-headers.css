@@ -13,7 +13,7 @@
     --widget-muted: #3e5574;
     --widget-ground: #edf3fb;
     --widget-panel: #fff;
-    --widget-line: #819bbb;
+    --widget-line: var(--control-border);
     --widget-grid: #cddbec;
     --widget-selected: #174777;
     --widget-on-selected: #fff;
@@ -469,4 +469,9 @@
     }
 
     .program-intro:has(> .intro-widget) > .intro-copy { padding-block: 0; }
+}
+
+@media (width <= 375px) {
+    .intro-network { gap: 14px; }
+    .intro-network a { padding-inline: 4px; }
 }

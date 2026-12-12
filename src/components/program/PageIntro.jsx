@@ -1,7 +1,7 @@
 import { pagePhotos } from '../../data/pagePhotos';
 import InteractiveHeader from './InteractiveHeader';
 
-export default function PageIntro({ title, description, variant = 'article' }) {
+export default function PageIntro({ title, description, variant = 'article', children }) {
     const photo = pagePhotos[variant];
     return (
         <header className={'program-intro program-intro-' + variant + (photo ? ' program-intro-photo' : '')}>
@@ -9,6 +9,7 @@ export default function PageIntro({ title, description, variant = 'article' }) {
             <div className="intro-copy">
                 <h1>{title}</h1>
                 <p>{description}</p>
+                {children}
             </div>
             <InteractiveHeader variant={variant} />
         </header>
