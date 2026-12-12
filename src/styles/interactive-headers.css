@@ -27,6 +27,14 @@
     overflow-wrap: anywhere;
 }
 
+@media (width > 1024px) {
+    .program-intro-technologies > .intro-widget {
+        --widget-shift: calc(clamp(20px, 4.3vw, 60px) - 12px);
+        inset-inline-end: var(--widget-shift);
+        margin-inline-end: max(0px, calc(100px - clamp(20px, 4.3vw, 56px) - var(--widget-shift)));
+    }
+}
+
 :is(.program-intro-interactive, .program-intro-technologies, .program-intro-career, .program-intro-photo) .intro-widget {
     --widget-ink: #edf4ff;
     --widget-muted: #bdd1ec;
