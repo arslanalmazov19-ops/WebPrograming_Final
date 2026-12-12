@@ -52,6 +52,16 @@ export const projects = [
         }
     },
     {
+        id: 'keepo',
+        category: 'mobile',
+        author: enactusTeam,
+        title: 'KEEPO',
+        summary: {
+            ru: 'Социально-технологический проект для безопасности детей и девушек: GPS-мониторинг и мобильное приложение. KEEPO Kids — компактный GPS-трекер для детей, в том числе с РАС: родители видят, где ребёнок, в реальном времени. KEEPO SOS — быстрый сигнал SOS с отправкой геолокации близким. Слоган: «Stay Safe. Stay Connected.»',
+            en: 'A social tech project for the safety of children and young women, built on GPS monitoring and a mobile app. KEEPO Kids is a compact GPS tracker for children, including children with autism: parents see where the child is in real time. KEEPO SOS sends a quick SOS signal with the location to close ones. Slogan: “Stay Safe. Stay Connected.”'
+        }
+    },
+    {
         id: 'wyn',
         category: 'other',
         author: { ru: 'Команда колледжа', en: 'College team' },
