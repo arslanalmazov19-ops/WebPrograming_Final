@@ -16,3 +16,13 @@
 | 9 | The three-week plan lacks implementation evidence, completion estimates and dependency owners. | Added an evidence and estimate table for all Musts, with explicit approvals and host selection to assign. Did not claim feasibility or confirmed delivery dates. | Estimates help the team decide what fits, but browser observations do not prove production acceptance. |
 
 Still to clarify with the team: approval of curriculum and published content, confirmation of the official email, launch host, and ownership of the release checks.
+
+## Project owner decisions — 13 December 2026
+
+Source: the project owner's written instructions for the SRS alignment task. The decisions below apply from this date. The v1-to-v2 review above and the original [interview record](srs-interview.md) preserve the evidence available at the time.
+
+| Requirement | Confirmed decision | Evidence and follow-up |
+| --- | --- | --- |
+| FR-02 | Year 1 is general education. The website should show Software Engineering Years 2 and 3. | Matches the existing [curriculum data](../src/data/curriculum.js) and the [content team's decision](content-plan.md#согласовано-с-разработчиком-сайта). SRS v3 covers both stages and retains comparison with the reference topics and milestones. |
+| FR-04 | The owner verified the contact details currently shown on `/contacts` and confirmed they are correct. | The confirmation covers the existing email, phone and address displayed from [contact data](../src/data/contacts.js) and the RU/EN catalogs. It is owner-provided evidence. An independently verified college-approved reference for the email was not supplied with this decision. That check remains unverified. |
+| FR-09 | The existing eight anchor links from the Technologies header to the matching descriptions are approved. | The criterion now checks the same-page jump and heading focus. [Technology page](../src/pages/Technologies.jsx) · [Header links](../src/components/program/InteractiveHeader.jsx) |
