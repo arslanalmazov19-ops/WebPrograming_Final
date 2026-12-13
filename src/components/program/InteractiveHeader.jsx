@@ -1,4 +1,4 @@
-import { useId, useRef, useState } from 'react';
+import { useEffect, useId, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useSearchParams } from 'react-router-dom';
 import {
@@ -28,6 +28,8 @@ const networkGroups = technologyGroups.map(group => ({
 }));
 const projectFilters = [{ id: '', label: 'projects.all' }, ...projectCategories];
 const featuredNews = latestNews.slice(0, 3);
+const galleryTouchQuery = '(width <= 740px) and (any-pointer: coarse)';
+const galleryMotionQuery = galleryTouchQuery + ' and (prefers-reduced-motion: no-preference)';
 
 function HeaderJump({ to, children, ...props }) {
     function jump(event) {
@@ -156,15 +158,49 @@ function CareerTree() {
 function TeacherGallery() {
     const { t, i18n } = useTranslation();
     const [index, setIndex] = useState(0);
+    const slideRef = useRef(null);
     const profileRef = useRef(null);
     const animation = useRef(null);
     const gesture = useRef(null);
     const profile = teachers.length ? localizeEntry(teachers[index], i18n.resolvedLanguage) : null;
 
+    useEffect(() => {
+        const slide = slideRef.current;
+
+        function claimHorizontalSwipe(event) {
+            // Keep the handled swipe separate from the browser's next tap.
+            if (gesture.current?.axis === 'horizontal' && event.touches.length === 1 && event.cancelable) {
+                event.preventDefault();
+            }
+        }
+
+        slide.addEventListener('touchmove', claimHorizontalSwipe, { passive: false });
+        return () => slide.removeEventListener('touchmove', claimHorizontalSwipe);
+    }, []);
+
+    useEffect(() => {
+        const media = window.matchMedia(galleryMotionQuery);
+
+        function cancelSlide() {
+            animation.current?.cancel();
+            animation.current = null;
+        }
+
+        function handleMotionChange(event) {
+            if (!event.matches) cancelSlide();
+        }
+
+        media.addEventListener('change', handleMotionChange);
+        return () => {
+            media.removeEventListener('change', handleMotionChange);
+            cancelSlide();
+        };
+    }, []);
+
     function changeProfile(direction) {
         setIndex(current => (current + direction + teachers.length) % teachers.length);
         animation.current?.cancel();
-        if (window.matchMedia('(width <= 740px) and (any-pointer: coarse) and (prefers-reduced-motion: no-preference)').matches) {
+        if (window.matchMedia(galleryMotionQuery).matches) {
             animation.current = profileRef.current.animate(
                 [{ transform: 'translateX(' + (direction * 28) + 'px)', opacity: .4 }, { transform: 'none', opacity: 1 }],
                 { duration: 220, easing: 'ease-out' }
@@ -174,7 +210,7 @@ function TeacherGallery() {
 
     function startSwipe(event) {
         if (teachers.length < 2 || event.pointerType !== 'touch' || !event.isPrimary ||
-            !window.matchMedia('(width <= 740px) and (any-pointer: coarse)').matches) return;
+            !window.matchMedia(galleryTouchQuery).matches) return;
 
         gesture.current = { id: event.pointerId, x: event.clientX, y: event.clientY, axis: null };
     }
@@ -219,7 +255,7 @@ function TeacherGallery() {
 
     return (
         <div className="intro-gallery">
-            <div className="intro-gallery-slide" aria-live="polite" aria-atomic="true"
+            <div className="intro-gallery-slide" ref={slideRef} aria-live="polite" aria-atomic="true"
                 onPointerDown={startSwipe} onPointerMove={moveSwipe} onPointerUp={endSwipe}
                 onPointerCancel={endSwipe} onLostPointerCapture={endSwipe}>
                 <div className="intro-gallery-profile" ref={profileRef}>
