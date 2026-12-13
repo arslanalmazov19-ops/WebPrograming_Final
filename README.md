@@ -1,5 +1,7 @@
 # Software Engineering — Engineering College
 
+[Published website](https://webprograming-final.netlify.app/) · [Design-system showcase](https://webprograming-final.netlify.app/style-guide.html) · [Acceptance report](docs/acceptance.md)
+
 ![React 19, Vite, and i18next with RU and EN](docs/technology-badges.svg)
 
 ## Project Overview
@@ -8,19 +10,20 @@ This final web programming project introduces the Software Engineering program a
 
 ## Release verification
 
-The [Netlify release](https://webprograming-final.netlify.app/) at `9e97be5` passed all seven Must scenarios in [SRS v3](docs/SRS.md) on 13 December 2026. Three cold mobile Lighthouse runs had a median LCP of 2.284 seconds. Overall acceptance is **PARTIAL** pending confirmation of publication permissions for identifiable photographs and partner logos. The [acceptance report](docs/acceptance.md) records all 16 requirements, accessibility limits, intermittent network failures and the robots.txt finding.
+All seven Must scenarios in [SRS v3](docs/SRS.md) passed on Netlify on 13 December 2026. The [acceptance report](docs/acceptance.md) covers all 16 requirements. After publishing [robots.txt](https://webprograming-final.netlify.app/robots.txt) in `a403279`, three cold mobile Lighthouse runs produced a [median LCP of 2.254 seconds and SEO scores of 100](docs/evidence/release/robots-lighthouse.json).
 
-[Development plan](docs/PLAN.md) · [Brand guide](docs/BRAND.md) · [Live style guide](https://webprograming-final.netlify.app/style-guide.html) · [Evidence](docs/evidence/README.md) · [Repository workflow](AGENTS.md)
+The owner reported a successful manual check on a physical Android phone and discussed the remaining content questions with Amina. Overall acceptance remains **PARTIAL** because the available evidence does not establish publication permissions for identifiable photographs and partner logos.
+
+[Development plan](docs/PLAN.md) · [Brand guide](docs/BRAND.md) · [Evidence](docs/evidence/README.md) · [Repository workflow](AGENTS.md) · [Skills](docs/skills.md) · [Development log](docs/log.md) · [Earliest recoverable version](docs/naive.md)
 
 ## Team Members and Responsibilities
 
-The contributor labels below come from the repository history. The labels alone do not establish separate identities.
-
-| Contributor or role | Responsibilities evidenced in the project |
+| Team member | Contributions |
 | --- | --- |
-| `arslan` | Application structure and routes, program and content pages, contact map, IT Challenge, SE Terminal, localization, and EMI integration. |
-| `F52` | Repository initialization, site redesign, and improvements to the interactive experience. |
-| `amina` | Program content, photographs, factual verification and content translations. See the [content report](docs/content-report.md) and [content guide](docs/content-guide.md). |
+| Arslan (`arslan`) | Architecture, routing, responsive UI/UX, animations, EMI, IT Challenge, SE Terminal, localization infrastructure, accessibility fixes and release checks. |
+| Amina (`amina`) | Research, fact-checking, photographs and RU/EN content for the curriculum, teachers, projects, achievements, news, career and contacts. See the [content report](docs/content-report.md) and [content guide](docs/content-guide.md). |
+
+Git history also credits `F52` with repository initialization, a redesign, interactive improvements and pull request merges. The identity behind that label has not been independently established.
 
 ## Main Features
 
@@ -122,7 +125,7 @@ docs/                        Project guides and screenshots
 Use Node.js **22.12 or newer** and npm.
 
 ```bash
-git clone --branch feature/content https://github.com/arslanalmazov19-ops/WebPrograming_Final.git
+git clone https://github.com/arslanalmazov19-ops/WebPrograming_Final.git
 cd WebPrograming_Final
 npm ci
 npm run dev
@@ -131,7 +134,7 @@ npm run dev
 On Windows PowerShell, use the npm command shim:
 
 ```powershell
-git clone --branch feature/content https://github.com/arslanalmazov19-ops/WebPrograming_Final.git
+git clone https://github.com/arslanalmazov19-ops/WebPrograming_Final.git
 Set-Location WebPrograming_Final
 npm.cmd ci
 npm.cmd run dev
@@ -139,7 +142,7 @@ npm.cmd run dev
 
 Open the URL printed by Vite, typically `http://localhost:5173`.
 
-Development takes place on the shared `feature/content` branch. Fetch from `origin` before starting work and integrate teammates' commits before pushing. Keep technical and content changes in separate commits so each can be reviewed independently.
+The default branch is `main`. For shared development, run `git switch feature/content`. Fetch from `origin` before starting work and integrate teammates' commits before pushing. Keep technical and content changes in separate commits so each can be reviewed independently.
 
 | Command | Purpose |
 | --- | --- |

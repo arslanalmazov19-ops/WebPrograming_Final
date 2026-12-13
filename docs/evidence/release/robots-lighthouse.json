@@ -1,0 +1,121 @@
+{
+  "site": "https://webprograming-final.netlify.app/",
+  "publication": {
+    "branch": "feature/content",
+    "commit": "a4032794a1fc4c8986d239521a6bfe71fcf2fd30",
+    "state": "ready",
+    "deploy": "6b1e3904cca112799e7e11d7",
+    "at": "2026-12-13T06:19:57.613Z",
+    "robots": {
+      "status": 200,
+      "type": "text/plain; charset=UTF-8",
+      "body": "User-agent: *\nAllow: /\n"
+    }
+  },
+  "runs": [
+    {
+      "fetchTime": "2026-12-13T06:20:16.940Z",
+      "version": "13.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "main": "https://webprograming-final.netlify.app/assets/main-YCeWhhXk.js",
+      "formFactor": "mobile",
+      "screen": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      },
+      "disableStorageReset": false,
+      "method": "simulate",
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "scores": {
+        "performance": 97,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lcpMs": 2251.7745,
+      "robotsScore": 1,
+      "warnings": [],
+      "sha256Original": "e1527e4b131851e4c5fa4e322a07e64ef89dd2b41be5c8dbeac306ada7d30c15"
+    },
+    {
+      "fetchTime": "2026-12-13T06:20:34.008Z",
+      "version": "13.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "main": "https://webprograming-final.netlify.app/assets/main-YCeWhhXk.js",
+      "formFactor": "mobile",
+      "screen": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      },
+      "disableStorageReset": false,
+      "method": "simulate",
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "scores": {
+        "performance": 95,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lcpMs": 2299.4885,
+      "robotsScore": 1,
+      "warnings": [],
+      "sha256Original": "8af5b896d51d34b2a2932910182266902303bc19d242e86759e757f877310d21"
+    },
+    {
+      "fetchTime": "2026-12-13T06:20:50.977Z",
+      "version": "13.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "main": "https://webprograming-final.netlify.app/assets/main-YCeWhhXk.js",
+      "formFactor": "mobile",
+      "screen": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      },
+      "disableStorageReset": false,
+      "method": "simulate",
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "scores": {
+        "performance": 96,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lcpMs": 2254.203,
+      "robotsScore": 1,
+      "warnings": [],
+      "sha256Original": "c54302e0d3643dd0509eff03cadf3b21805d03047326aaa4a43ac404621baa89"
+    }
+  ],
+  "medianLcpMs": 2254.203,
+  "targetMs": 2500
+}
