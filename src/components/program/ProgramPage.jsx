@@ -11,10 +11,10 @@ export default function ProgramPage({ title, description, variant, introAccessor
     );
 }
 
-export function ProgramSection({ id, title, children }) {
+export function ProgramSection({ id, title, focusableHeading, children }) {
     return (
         <section className="program-section" aria-labelledby={id}>
-            <h2 id={id}>{title}</h2>
+            <h2 id={id} tabIndex={focusableHeading ? -1 : undefined}>{title}</h2>
             {children}
         </section>
     );
