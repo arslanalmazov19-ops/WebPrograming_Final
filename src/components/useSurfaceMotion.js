@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 
-const surfaces = '.home-hero, .program-intro-technologies, .home-features li';
+const surfaces = '.home-hero, .program-intro-technologies, .home-features li:has(> h3 > a)';
 
 export default function useSurfaceMotion(ref, pathname) {
     useEffect(() => {

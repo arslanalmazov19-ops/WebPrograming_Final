@@ -1,8 +1,9 @@
 export const contacts = {
     email: 'info@college.edu.kg',
-    phone: { label: '+996 501 990 550', value: '+996501990550' },
+    // Phone and address from college.edu.kg and the college brochures.
+    phone: { label: '+996 226 14 22 22', value: '+996226142222' },
     address: 'contacts.address',
-    sourceUrl: 'https://lace.edupage.org/contact/',
+    sourceUrl: 'https://college.edu.kg/about',
     mapUrl: 'https://www.google.com/maps/search/?api=1&query=Engineering+College+LA%2C+Suhe+Bator+23%2C+Bishkek',
     mapEmbedUrl: 'https://www.openstreetmap.org/export/embed.html?bbox=74.6259%2C42.8267%2C74.6352%2C42.8317&layer=mapnik&marker=42.829217845813%2C74.630527761943'
 };

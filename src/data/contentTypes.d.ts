@@ -9,6 +9,8 @@ export interface ContentImage {
     alt: Localized<string>;
     width: number;
     height: number;
+    /** CSS object-position for cropped photos, e.g. "center 30%", so faces stay in view. */
+    position?: string;
 }
 
 export interface PreviewEntry {

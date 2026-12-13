@@ -33,7 +33,7 @@
     "news": "News",
     "contacts": "Contact",
     "aboutDescription": "Benefits and skills",
-    "curriculumDescription": "Three-year roadmap",
+    "curriculumDescription": "Years 2–3 by semester",
     "technologiesDescription": "Languages and tools",
     "teachersDescription": "Program team",
     "projectsDescription": "Student work and achievements",
@@ -59,6 +59,7 @@
     "viewTechnologies": "Explore Technologies",
     "viewProjects": "Browse Projects",
     "achievements": "Student Achievements",
+    "viewAchievements": "All Achievements",
     "news": "Program News",
     "allNews": "All News",
     "headlineCode": "Code.",
@@ -106,65 +107,67 @@
   "about": {
     "benefits": "Program Benefits",
     "skills": "Graduate Skills",
-    "skillsNote": "Work toward these skills as you learn software engineering.",
-    "intro": "Software engineering covers the entire software lifecycle, from understanding the problem and designing a solution to development, testing, and maintenance.",
+    "skillsNote": "From the program brochure: what you will be able to do after graduation.",
+    "intro": "Students learn to design, develop, test, and maintain scalable systems using modern languages and tools. The major starts in the second year: 2 years of study, 70% practice, full-time in Bishkek, and a state-recognized diploma.",
     "topics": {
       "real": {
-        "title": "Solve Real Problems",
-        "description": "Hands-on assignments and projects show how to apply theory to a concrete problem."
+        "title": "Systems Thinking",
+        "description": "Break a complex problem into parts and assemble a working solution."
       },
       "product": {
-        "title": "See the Whole Product",
-        "description": "The interface, server, and data are connected parts of one system."
+        "title": "Team Development",
+        "description": "Git, code review, methodologies, and project management, just as in industry."
       },
       "quality": {
-        "title": "Build Quality In",
-        "description": "Testing scenarios, gathering feedback, and improving code help the product evolve after its first release."
+        "title": "Real Products",
+        "description": "Graduates are ready to build digital solutions in a fast-moving environment."
       },
       "design": {
-        "title": "Design a Solution",
-        "description": "Clarify requirements, break the problem into parts, and choose an implementation approach."
+        "title": "Build Web and Mobile Apps",
+        "description": "Develop software products for users and businesses."
       },
       "code": {
-        "title": "Write and Test Code",
-        "description": "Write readable code, reproduce bugs, and use tests to verify key scenarios."
+        "title": "Work with Databases and the Cloud",
+        "description": "Store and process application data and use cloud technologies and artificial intelligence for tasks."
       },
       "team": {
-        "title": "Collaborate on Code",
-        "description": "Use version control, discuss changes, and explain technical decisions."
+        "title": "Build Projects as a Team",
+        "description": "Create digital products and startups together with a team."
       }
     }
   },
   "curriculum": {
-    "description": "Three years of professional development, from getting to know the program to launching a project of your own.",
-    "noteTitle": "Program roadmap.",
-    "note": "A project team member supplied this overview. Contact the college for the approved curriculum.",
+    "description": "Software Engineering is studied in years 2 and 3: four semesters, from programming fundamentals to an internship and a diploma project.",
+    "noteTitle": "Software Engineering curriculum.",
+    "note": "Source: the official program page on college.edu.kg. The first year is general for all majors.",
     "tools": "Explore Languages and Tools",
     "yearLabel": "Year of study",
     "year": "Year {{year}}",
     "stages": {
-      "1": {
-        "title": "Foundation",
-        "milestones": {
-          "1": "Condensed general education program for grades 10 and 11",
-          "2": "Work on team projects",
-          "3": "Introduction to the chosen field"
-        }
-      },
       "2": {
-        "title": "Professional Development",
+        "title": "Semesters 1–2: Fundamentals, Web, and Data",
         "milestones": {
-          "1": "Study programming languages",
-          "2": "Work in teams",
-          "3": "Complete a mandatory internship"
+          "1": "Algorithms and Python",
+          "2": "Git and teamwork",
+          "3": "HTML, CSS, JavaScript",
+          "4": "English for IT",
+          "5": "React and front-end development",
+          "6": "Databases and SQL",
+          "7": "OOP and design patterns",
+          "8": "Project: an LMS for a school"
         }
       },
       "3": {
-        "title": "Preparing for the Future",
+        "title": "Semesters 3–4: Back End, Quality, and Industry",
         "milestones": {
-          "1": "Prepare for the diploma project",
-          "2": "Prepare to apply to institutions abroad",
-          "3": "Create and launch your own projects"
+          "1": "APIs and microservices",
+          "2": "Testing and QA",
+          "3": "DevOps, Docker, CI/CD",
+          "4": "Mobile development",
+          "5": "Internship with a partner company",
+          "6": "Diploma project",
+          "7": "Portfolio and job interviews",
+          "8": "Demo Day"
         }
       }
     }
@@ -187,7 +190,7 @@
     "team": "Teaching Team"
   },
   "career": {
-    "description": "You can start in software development by building interfaces, writing server logic, or testing software. Compare the work and skills for each role.",
+    "description": "Careers the program prepares you for, according to the college brochure. Compare the tasks and skills for each role.",
     "roles": "Roles and Career Paths",
     "usefulSkills": "Useful Skills",
     "skills": "Skills to Get Started",
@@ -211,6 +214,26 @@
       "description": "Checks how an application behaves under different conditions, reproduces bugs, and helps the team verify fixes.",
       "skills": "Test cases, bug reports, automation basics"
     },
+    "programmer": {
+      "title": "Programmer",
+      "description": "Writes, tests, and maintains program code for a given task.",
+      "skills": "Algorithms, Python, OOP, Git"
+    },
+    "mobile": {
+      "title": "Mobile App Developer",
+      "description": "Builds smartphone apps, including the interface, data handling, and release.",
+      "skills": "Mobile development, APIs, testing"
+    },
+    "fullstack": {
+      "title": "Full-Stack Developer",
+      "description": "Works on both the interface and the server side and connects them to the database.",
+      "skills": "React, APIs, databases and SQL"
+    },
+    "devops": {
+      "title": "DevOps Engineer",
+      "description": "Sets up how applications are built, tested, and released, and monitors how they run.",
+      "skills": "Docker, CI/CD, cloud technologies"
+    },
     "read": "Read other people’s code and explain your decisions.",
     "review": "Work with Git and take part in code reviews.",
     "test": "Use tests to check results and document your work.",
@@ -228,7 +251,10 @@
     "description": "Announcements, events, and articles from the Software Engineering program.",
     "all": "All Posts",
     "allCategories": "All Categories",
-    "back": "Back to News"
+    "back": "Back to News",
+    "openImage": "Enlarge image: {{title}}",
+    "imageViewer": "Image viewer: {{title}}",
+    "closeImage": "Close image"
   },
   "content": {
     "photos": {
@@ -280,12 +306,12 @@
     "mapLabel": "Map of Engineering College, 23 Sukhe-Bator Street, Bishkek",
     "address": "23 Sukhe-Bator Street, Bishkek, Kyrgyzstan",
     "admissions": {
-      "question": "Where Can I Confirm Admission Requirements?",
-      "answer": "Email the college or call the number on this page to confirm deadlines, required documents, and admission requirements."
+      "question": "How Do I Apply?",
+      "answer": "Admission takes six steps: apply or write to the college, come to a meeting, take the entrance exams (mathematics, English, and an essay), submit your documents, sign the contract, and start studying. Documents: proof of identity (a copy of a passport or birth certificate), the original education certificate, four 3×4 photos, a medical certificate (form 086), a copy of a military ID or registration certificate (for male applicants), and copies of the parents’ passports."
     },
     "curriculum": {
       "question": "Where Can I Find the Curriculum?",
-      "answer": "The site has a program roadmap. Contact the college to request the approved curriculum."
+      "answer": "The site shows the program's semester-by-semester curriculum from the college's official page. Contact the college for details."
     },
     "location": {
       "question": "How Do I Find the College?",

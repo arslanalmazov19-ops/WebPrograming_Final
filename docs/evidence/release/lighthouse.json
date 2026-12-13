@@ -1,0 +1,112 @@
+{
+  "release": "9e97be5b927477327348055d60e666a9a668956c",
+  "runs": [
+    {
+      "fetchTime": "2026-12-13T05:55:59.020Z",
+      "url": "https://webprograming-final.netlify.app/",
+      "version": "13.0.1",
+      "chrome": "159.0.8154.58",
+      "main": "https://webprograming-final.netlify.app/assets/main-YCeWhhXk.js",
+      "formFactor": "mobile",
+      "screen": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      },
+      "disableStorageReset": false,
+      "method": "simulate",
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "scores": {
+        "performance": 96,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 92
+      },
+      "lcpMs": 2415.7535,
+      "robots": "25 errors found",
+      "warnings": [],
+      "sha256Original": "8cd04f87c4e01688cec6e74bf980df0c7d611e61b945e3323a937f1eab654fbe"
+    },
+    {
+      "fetchTime": "2026-12-13T05:56:15.029Z",
+      "url": "https://webprograming-final.netlify.app/",
+      "version": "13.0.1",
+      "chrome": "159.0.8154.58",
+      "main": "https://webprograming-final.netlify.app/assets/main-YCeWhhXk.js",
+      "formFactor": "mobile",
+      "screen": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      },
+      "disableStorageReset": false,
+      "method": "simulate",
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "scores": {
+        "performance": 97,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 92
+      },
+      "lcpMs": 2263.267,
+      "robots": "25 errors found",
+      "warnings": [],
+      "sha256Original": "7557fefd60d07d7030abea1beccdcaedbff18ead44b21adf858f424e99da14e2"
+    },
+    {
+      "fetchTime": "2026-12-13T05:56:30.461Z",
+      "url": "https://webprograming-final.netlify.app/",
+      "version": "13.0.1",
+      "chrome": "159.0.8154.58",
+      "main": "https://webprograming-final.netlify.app/assets/main-YCeWhhXk.js",
+      "formFactor": "mobile",
+      "screen": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      },
+      "disableStorageReset": false,
+      "method": "simulate",
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "scores": {
+        "performance": 97,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 92
+      },
+      "lcpMs": 2284.4565000000002,
+      "robots": "25 errors found",
+      "warnings": [],
+      "sha256Original": "be0b47d40a047d75b71de1b4833594bee6f3c8c6f520ccc6df912d45674ddfc3"
+    }
+  ],
+  "medianLcpMs": 2284.4565000000002,
+  "targetMs": 2500
+}

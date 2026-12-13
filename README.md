@@ -1,25 +1,34 @@
 # Software Engineering — Engineering College
 
+[Published website](https://webprograming-final.netlify.app/) · [Design-system showcase](https://webprograming-final.netlify.app/style-guide.html) · [Acceptance report](docs/acceptance.md)
+
 ![React 19, Vite, and i18next with RU and EN](docs/technology-badges.svg)
 
 ## Project Overview
 
 This final web programming project introduces the Software Engineering program at Engineering College. It combines a program guide with a quiz and a browser-based terminal demonstration. The site is a responsive React single-page application with route navigation, local content, and Russian and English language options.
 
+## Release verification
+
+All seven Must scenarios in [SRS v3](docs/SRS.md) passed on Netlify on 13 December 2026. The [acceptance report](docs/acceptance.md) covers all 16 requirements. After publishing [robots.txt](https://webprograming-final.netlify.app/robots.txt) in `a403279`, three cold mobile Lighthouse runs produced a [median LCP of 2.254 seconds and SEO scores of 100](docs/evidence/release/robots-lighthouse.json).
+
+The owner reported a successful manual check on a physical Android phone and discussed the remaining content questions with Amina. Overall acceptance remains **PARTIAL** because the available evidence does not establish publication permissions for identifiable photographs and partner logos.
+
+[Development plan](docs/PLAN.md) · [Brand guide](docs/BRAND.md) · [Evidence](docs/evidence/README.md) · [Repository workflow](AGENTS.md) · [Skills](docs/skills.md) · [Development log](docs/log.md) · [Earliest recoverable version](docs/naive.md)
+
 ## Team Members and Responsibilities
 
-The contributor labels below come from the repository history. The labels alone do not establish separate identities.
-
-| Contributor or role | Responsibilities evidenced in the project |
+| Team member | Contributions |
 | --- | --- |
-| `arslan` | Application structure and routes, program and content pages, contact map, IT Challenge, SE Terminal, localization, and EMI integration. |
-| `F52` | Repository initialization, site redesign, and improvements to the interactive experience. |
-| Content partner workflow | Prepare verified records, approved photographs, and localized content through the [Content Guide](docs/content-guide.md). |
+| Arslan (`arslan`) | Architecture, routing, responsive UI/UX, animations, EMI, IT Challenge, SE Terminal, localization infrastructure, accessibility fixes and release checks. |
+| Amina (`amina`) | Research, fact-checking, photographs and RU/EN content for the curriculum, teachers, projects, achievements, news, career and contacts. See the [content report](docs/content-report.md) and [content guide](docs/content-guide.md). |
+
+Git history also credits `F52` with repository initialization, a redesign, interactive improvements and pull request merges. The identity behind that label has not been independently established.
 
 ## Main Features
 
 - Responsive navigation with a language switcher and persistent EMI preferences.
-- Program overview, a three-stage curriculum roadmap, technologies, and career information.
+- Program overview, an interactive curriculum roadmap, technologies, and career information.
 - Data-driven teacher, project, achievement, and news views with empty states for unpublished content.
 - Contact information, a map, an FAQ, and a validated form that opens a draft in the visitor’s email client.
 - An eight-question IT Challenge, SE Terminal with preset code examples, and EMI, the site’s digital companion.
@@ -30,7 +39,7 @@ The contributor labels below come from the repository history. The labels alone 
 | --- | --- | --- |
 | Home | `/` | Explore the program and find links to admissions and interactive features. |
 | About | `/about` | Read about the program’s benefits and graduate skills. |
-| Curriculum | `/curriculum` | Explore an illustrative roadmap of learning stages and milestones. |
+| Curriculum | `/curriculum` | Explore the Software Engineering coursework for years 2 and 3. |
 | Technologies | `/technologies` | Browse languages, libraries, and development tools. |
 | Teachers | `/teachers` | Browse published teacher profiles. |
 | Career | `/career` | Explore roles, skills, partners, and internship information when available. |
@@ -88,6 +97,7 @@ i18next and react-i18next translate the interface, quiz, terminal feedback, and 
 | CSS, SVG, and Lucide React | Responsive layouts, animations, EMI artwork, and interface icons. |
 | i18next and react-i18next | Localization and language switching. |
 | Oxlint | Static lint checks. |
+| Netlify | Public hosting with an SPA rewrite in `public/_redirects`. |
 | Vercel | Optional static hosting with an SPA rewrite in [vercel.json](vercel.json). |
 
 ## Project Structure
@@ -115,13 +125,24 @@ docs/                        Project guides and screenshots
 Use Node.js **22.12 or newer** and npm.
 
 ```bash
-git clone --branch feature/interactive https://github.com/arslanalmazov19-ops/WebPrograming_Final.git
+git clone https://github.com/arslanalmazov19-ops/WebPrograming_Final.git
 cd WebPrograming_Final
 npm ci
 npm run dev
 ```
 
+On Windows PowerShell, use the npm command shim:
+
+```powershell
+git clone https://github.com/arslanalmazov19-ops/WebPrograming_Final.git
+Set-Location WebPrograming_Final
+npm.cmd ci
+npm.cmd run dev
+```
+
 Open the URL printed by Vite, typically `http://localhost:5173`.
+
+The default branch is `main`. For shared development, run `git switch feature/content`. Fetch from `origin` before starting work and integrate teammates' commits before pushing. Keep technical and content changes in separate commits so each can be reviewed independently.
 
 | Command | Purpose |
 | --- | --- |
@@ -132,15 +153,20 @@ Open the URL printed by Vite, typically `http://localhost:5173`.
 
 ## AI Skills
 
-These development-time skills guided the work. The pinned sources are recorded in [skills-lock.json](skills-lock.json). See also the [AI Skills Guide](docs/skills.md).
+The [skills guide](docs/skills.md) records the pinned sources, verified uses, and the status of automatic selection tests. The third-party versions are recorded in [skills-lock.json](skills-lock.json).
 
-| Skill | How it was applied |
+| Skill | Project role |
 | --- | --- |
 | `frontend-design` | Review layout, visual hierarchy, spacing, and EMI’s placement in the interface. |
 | `vercel-react-best-practices` | Review React component boundaries, lazy-load EMI, and limit updates during movement and speech. |
 | `web-design-guidelines` | Check keyboard access, accessible labels, reduced motion, and responsive behavior. |
+| `se-website-audit` | Map release checks and targeted regressions to the current SRS and record evidence. |
+
+See the [earliest recoverable site](docs/naive.md) for the comparison with the current implementation and the [development log](docs/log.md) for documented corrections and their evidence.
 
 ## Screenshots
+
+See the [release screenshots](docs/acceptance.md#снимки-опубликованного-сайта) for the verified build. The examples below are earlier development captures.
 
 **Home on desktop**
 
@@ -156,7 +182,7 @@ These development-time skills guided the work. The pinned sources are recorded i
 
 ## Live Demo
 
-A public deployment URL has not been verified. To try the current project, run `npm run dev` or build it and run `npm run preview`. The Vercel rewrite is included for deployments that need direct links to client-side routes.
+[Open the public Netlify site](https://webprograming-final.netlify.app/). It supports only Russian and English. To deploy on Netlify, build from the repository root with `npm run build` and publish `dist`, which includes the SPA rewrite. See the [requirements specification](docs/SRS.md) for the expected release behavior.
 
 ## AI Usage
 

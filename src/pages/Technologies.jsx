@@ -10,6 +10,7 @@ export default function Technologies() {
         <ProgramPage variant="technologies"
             title={t('nav.technologies')}
             description={t('technologies.description')}
+            introAccessory={<EmiSlot destination="technologies" />}
         >
             {technologyGroups.map(({ id, title, items }) => (
                 <ProgramSection key={id} id={id} title={t(title)}>
@@ -17,7 +18,6 @@ export default function Technologies() {
                 </ProgramSection>
             ))}
             <ProgramLink to="/curriculum">{t('common.roadmap')}</ProgramLink>
-            <EmiSlot destination="technologies" />
         </ProgramPage>
     );
 }

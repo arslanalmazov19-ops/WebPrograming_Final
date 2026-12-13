@@ -1,0 +1,291 @@
+{
+  "date": "2026-12-13",
+  "browser": "159.0.8154.58",
+  "earliest": {
+    "home": {
+      "title": "webprograming-final",
+      "lang": "en",
+      "metaDescription": false,
+      "icon": "/favicon.svg",
+      "h1": "Software Engineering",
+      "heroLinks": [
+        "/contacts",
+        "/curriculum"
+      ],
+      "sections": 1,
+      "headerButtons": 1,
+      "skipLink": false,
+      "htmlScrollWidth": 1440
+    },
+    "firstTab": "logo",
+    "routes": {
+      "about": {
+        "heading": "О направлении",
+        "copy": "Страница находится в разработке."
+      },
+      "curriculum": {
+        "heading": "Учебный план",
+        "copy": "Страница находится в разработке."
+      },
+      "technologies": {
+        "heading": "Технологии",
+        "copy": "Страница находится в разработке."
+      },
+      "teachers": {
+        "heading": "Преподаватели",
+        "copy": "Страница находится в разработке."
+      },
+      "career": {
+        "heading": "Карьера",
+        "copy": "Страница находится в разработке."
+      },
+      "projects": {
+        "heading": "Проекты студентов",
+        "copy": "Страница находится в разработке."
+      },
+      "news": {
+        "heading": "Новости",
+        "copy": "Страница находится в разработке."
+      },
+      "news/example": {
+        "heading": "Новость",
+        "copy": "Страница находится в разработке."
+      },
+      "contacts": {
+        "heading": "Контакты",
+        "copy": "Страница находится в разработке."
+      },
+      "interactive": {
+        "heading": "404",
+        "copy": "Страница не найдена."
+      }
+    },
+    "strictStaticDirect": 404,
+    "hasRewriteFile": false,
+    "mobile": {
+      "menuExpanded": "true",
+      "width": 390,
+      "scrollWidth": 390
+    }
+  },
+  "layout": [
+    {
+      "commit": "5b92288",
+      "width": 320,
+      "locale": "ru",
+      "headerHeight": 423.8,
+      "mascotWidth": 64,
+      "position": "absolute",
+      "testedLinks": 9,
+      "blockedLinks": []
+    },
+    {
+      "commit": "63e71a9",
+      "width": 320,
+      "locale": "ru",
+      "headerHeight": 549.5,
+      "mascotWidth": 64,
+      "position": "relative",
+      "testedLinks": 9,
+      "blockedLinks": []
+    },
+    {
+      "commit": "e8c78a4",
+      "width": 320,
+      "locale": "ru",
+      "headerHeight": 549.5,
+      "mascotWidth": 64,
+      "position": "relative",
+      "testedLinks": 9,
+      "blockedLinks": []
+    },
+    {
+      "commit": "5b92288",
+      "width": 390,
+      "locale": "ru",
+      "headerHeight": 399.2,
+      "mascotWidth": 64,
+      "position": "absolute",
+      "testedLinks": 9,
+      "blockedLinks": []
+    },
+    {
+      "commit": "63e71a9",
+      "width": 390,
+      "locale": "ru",
+      "headerHeight": 524.9,
+      "mascotWidth": 64,
+      "position": "relative",
+      "testedLinks": 9,
+      "blockedLinks": []
+    },
+    {
+      "commit": "e8c78a4",
+      "width": 390,
+      "locale": "ru",
+      "headerHeight": 524.9,
+      "mascotWidth": 64,
+      "position": "relative",
+      "testedLinks": 9,
+      "blockedLinks": []
+    },
+    {
+      "commit": "5b92288",
+      "width": 1440,
+      "locale": "ru",
+      "headerHeight": 313,
+      "mascotWidth": 86,
+      "position": "absolute",
+      "testedLinks": 9,
+      "blockedLinks": [
+        "#tech-node",
+        "#tech-git",
+        "#tech-vitest"
+      ]
+    },
+    {
+      "commit": "63e71a9",
+      "width": 1440,
+      "locale": "ru",
+      "headerHeight": 441,
+      "mascotWidth": 86,
+      "position": "relative",
+      "testedLinks": 9,
+      "blockedLinks": []
+    },
+    {
+      "commit": "e8c78a4",
+      "width": 1440,
+      "locale": "ru",
+      "headerHeight": 313,
+      "mascotWidth": 86,
+      "position": "absolute",
+      "testedLinks": 9,
+      "blockedLinks": []
+    },
+    {
+      "commit": "5b92288",
+      "width": 1440,
+      "locale": "en",
+      "headerHeight": 313,
+      "mascotWidth": 86,
+      "position": "absolute",
+      "testedLinks": 9,
+      "blockedLinks": [
+        "#tech-node",
+        "#tech-git",
+        "#tech-vitest"
+      ]
+    },
+    {
+      "commit": "63e71a9",
+      "width": 1440,
+      "locale": "en",
+      "headerHeight": 441,
+      "mascotWidth": 86,
+      "position": "relative",
+      "testedLinks": 9,
+      "blockedLinks": []
+    },
+    {
+      "commit": "e8c78a4",
+      "width": 1440,
+      "locale": "en",
+      "headerHeight": 313,
+      "mascotWidth": 86,
+      "position": "absolute",
+      "testedLinks": 9,
+      "blockedLinks": []
+    }
+  ],
+  "react": {
+    "eager": {
+      "commit": "a0ac856",
+      "home": [
+        {
+          "name": "index-BiUpOVGT.js",
+          "bytes": 458808
+        },
+        {
+          "name": "EmiMascot-j8tUPVpB.js",
+          "bytes": 19687
+        }
+      ],
+      "interactiveAdded": [],
+      "terminal": true
+    },
+    "lazy": {
+      "commit": "c95e80c",
+      "home": [
+        {
+          "name": "index-B0e0TSG5.js",
+          "bytes": 435670
+        },
+        {
+          "name": "rolldown-runtime-WkwZ5CU-.js",
+          "bytes": 599
+        },
+        {
+          "name": "jsx-runtime-C5ElR9H3.js",
+          "bytes": 64368
+        },
+        {
+          "name": "EmiMascot-BcZlhIcm.js",
+          "bytes": 19737
+        }
+      ],
+      "interactiveAdded": [
+        {
+          "name": "Interactive-I-Xpt2Td.js",
+          "bytes": 13280
+        }
+      ],
+      "terminal": true
+    },
+    "current": {
+      "commit": "e8c78a4",
+      "home": [
+        {
+          "name": "main-yP5E8CaX.js",
+          "bytes": 457105
+        },
+        {
+          "name": "rolldown-runtime-WkwZ5CU-.js",
+          "bytes": 599
+        },
+        {
+          "name": "modulepreload-polyfill-P2Xu9kJm.js",
+          "bytes": 670
+        },
+        {
+          "name": "jsx-runtime-C5ElR9H3.js",
+          "bytes": 64368
+        },
+        {
+          "name": "EmiMascot-Di-e_X7i.js",
+          "bytes": 19769
+        }
+      ],
+      "interactiveAdded": [
+        {
+          "name": "Interactive-DDM6EVUV.js",
+          "bytes": 13007
+        }
+      ],
+      "terminal": true
+    }
+  },
+  "keyboard": {
+    "homeFirstFocus": {
+      "name": "skip-link",
+      "outline": "solid"
+    },
+    "ru": {
+      "technologyAnchors": 8
+    },
+    "en": {
+      "technologyAnchors": 8
+    }
+  },
+  "pageErrors": []
+}

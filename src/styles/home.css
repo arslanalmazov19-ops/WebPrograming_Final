@@ -145,21 +145,6 @@
 .home-editor-lines span { color: #b8cbff; }
 .home-editor-lines code { color: #f9dbad; }
 
-.hero-interactive-link {
-    display: inline-flex;
-    align-items: center;
-    min-height: 44px;
-    margin-top: 4px;
-    color: #dceaff;
-    font-weight: 650;
-    text-decoration: underline;
-    text-underline-offset: .22em;
-}
-
-.hero-interactive-link:hover {
-    color: #fff;
-}
-
 .home-hero :focus-visible {
     outline-color: #bed5fa;
 }
@@ -190,15 +175,6 @@
     border-color: var(--primary);
     background: var(--white);
     color: var(--primary);
-}
-
-.home-button:hover {
-    background: var(--primary);
-    border-color: var(--primary);
-}
-
-.home-button-outline:hover {
-    background: var(--home-tint);
 }
 
 .home-section {
@@ -237,23 +213,49 @@
     align-items: center;
     gap: 6px;
     min-height: 44px;
+    padding-inline: 6px;
+    margin-inline: -6px;
+    border-radius: 6px;
     color: var(--primary);
     font-weight: 650;
-    text-decoration: underline;
-    text-underline-offset: .2em;
 }
 
-.home-section-link:hover {
-    color: var(--accent);
-}
-
-.home-features,
-.home-previews {
+.home-features {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: clamp(12px, 2.5vw, 28px);
     margin-top: 20px;
     list-style: none;
+}
+
+.home-previews {
+    --preview-gap: clamp(12px, 2.5vw, 28px);
+    --preview-column: calc((100% - 2 * var(--preview-gap)) / 3);
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--preview-gap);
+    margin-top: 20px;
+    list-style: none;
+}
+
+.home-previews > li {
+    flex: 1 1 min(100%, max(17rem, var(--preview-column)));
+    min-width: 0;
+    container: home-preview / inline-size;
+}
+
+.home-previews:has(> :only-child) { max-inline-size: 28rem; }
+.home-previews:has(> :nth-child(2):last-child) { max-inline-size: calc(56rem + var(--preview-gap)); }
+
+@media (width > 1024px) {
+    .home-previews:has(> :nth-child(3n+1):last-child) > :nth-last-child(-n+4) {
+        flex-basis: calc((100% - var(--preview-gap)) / 2);
+    }
+}
+
+.home-preview-empty {
+    padding-block: 14px;
+    line-height: 1.55;
 }
 
 .home-features li {
@@ -291,9 +293,17 @@
     border-radius: 14px;
 }
 
+.home-preview-summary {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+}
+
+.home-preview img { display: block; }
+
 .home-preview img,
 .home-preview .media-placeholder-art {
-    display: block;
     width: 100%;
     height: auto;
     aspect-ratio: 16 / 10;
@@ -302,10 +312,26 @@
     margin-bottom: 12px;
 }
 
+/* Achievement photos are portrait shots of people: show them taller so faces are not cut off. */
+.home-preview-achievement :is(img, .media-placeholder-art) {
+    aspect-ratio: 4 / 5;
+}
+
 .home-preview time {
     display: block;
     margin-bottom: 4px;
     font-size: .9rem;
+}
+
+@container home-preview (width >= 34rem) {
+    .home-preview {
+        display: grid;
+        grid-template-columns: minmax(0, .75fr) minmax(0, 1fr);
+        align-items: start;
+        gap: 16px;
+    }
+
+    .home-preview :is(img, .media-placeholder-art) { margin-bottom: 0; }
 }
 
 .home-section-dark {
@@ -324,8 +350,7 @@
     background: rgb(14 22 38 / 46%);
 }
 
-.home-section-dark .home-feature-icon,
-.home-section-dark a:hover {
+.home-section-dark .home-feature-icon {
     color: #b9d3ff;
 }
 
@@ -362,10 +387,6 @@
     color: var(--primary);
 }
 
-.home-admissions .home-button:hover {
-    background: var(--home-tint);
-}
-
 .home-admissions .home-button:focus-visible {
     outline-color: var(--white);
 }
@@ -384,29 +405,27 @@
     .home-hero h1 span:nth-child(3) { animation-delay: 170ms; }
 
 
-    .home-button,
-    .home-section-link svg {
-        transition: transform 180ms ease;
+    :is(.home-button, .home-section-link) {
+        transition: background-color 160ms ease, border-color 160ms ease;
     }
 
-    @media (hover: hover) {
-        .home-button:hover {
-            transform: translateY(-2px);
-        }
+    .home-section-link svg { transition: transform 180ms ease; }
 
+    @media (hover: hover) and (pointer: fine) {
         .home-section-link:hover svg {
             transform: translate(2px, -2px);
         }
     }
 }
 
-@media (width <= 900px) {
-
-    .home-features-compact {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
+@media (width <= 1024px) {
     .home-previews {
+        --preview-column: calc((100% - var(--preview-gap)) / 2);
+    }
+}
+
+@media (width <= 900px) {
+    .home-features-compact {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
@@ -420,8 +439,7 @@
         align-items: flex-start;
     }
 
-    .home-features:not(.home-features-compact),
-    .home-previews {
+    .home-features:not(.home-features-compact) {
         grid-template-columns: 1fr;
     }
 }
@@ -432,18 +450,26 @@
     }
 }
 
-.home-hero .home-button:hover {
-    background: #3267cb;
-}
-
 .home-hero .home-button-outline {
     border-color: #92aacf;
     background: #1b2e4c;
     color: #fff;
 }
 
-.home-hero .home-button-outline:hover {
-    background: #2a4168;
+@media (hover: hover) and (pointer: fine) {
+    .home-button:hover {
+        background: var(--primary);
+        border-color: var(--primary);
+    }
+
+    .home-button-outline:hover,
+    .home-admissions .home-button:hover,
+    .home-section-link:hover { background: var(--home-tint); }
+
+    .home-hero .home-button:hover { background: #3267cb; }
+    .home-hero .home-button-outline:hover { background: #2a4168; }
+
+    .home-section-dark .home-section-link:hover { background: rgb(255 255 255 / 12%); }
 }
 
 @media (width <= 740px) {
@@ -457,6 +483,7 @@
 }
 .home-showcase {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: clamp(20px, 3vw, 34px);
     margin-top: clamp(25px, 4vw, 50px);
 }
@@ -464,23 +491,4 @@
 .home-showcase > .home-section {
     width: 100%;
     margin: 0;
-}
-
-@media (width > 870px) {
-    .home-showcase {
-        grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
-    }
-
-    .home-showcase > .home-section:first-child {
-        grid-row: span 2;
-    }
-
-    .home-showcase > .home-section:first-child .content-placeholder {
-        grid-template-columns: minmax(0, 1fr);
-        grid-template-rows: minmax(180px, 1fr) auto;
-    }
-
-    .home-showcase .home-previews {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
 }

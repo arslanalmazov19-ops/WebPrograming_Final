@@ -25,16 +25,18 @@
 .editorial-link {
     display: inline-flex;
     align-items: center;
+    gap: 6px;
     min-height: 44px;
+    padding-inline: 6px;
+    margin-inline: -6px;
+    border-radius: 6px;
     color: var(--primary);
     font-weight: 650;
-    text-decoration: underline;
-    text-underline-offset: .2em;
 }
 
-.editorial-link:hover,
-.entry h3 a:hover,
-.contact-details a:hover {
+.editorial-link svg,
+.entry h3 a svg {
+    flex: none;
     color: var(--accent);
 }
 
@@ -202,9 +204,14 @@
 
 .entry h3 a {
     display: inline-block;
-    padding-block: 8px;
-    text-decoration: underline;
-    text-underline-offset: .18em;
+    padding: 8px 6px;
+    margin-inline: -6px;
+    border-radius: 6px;
+}
+
+.entry h3 a svg {
+    display: inline-block;
+    vertical-align: -.13em;
 }
 
 .entry-meta {
@@ -257,8 +264,13 @@
 }
 
 .contact-details address a {
-    text-decoration: underline;
-    text-underline-offset: .2em;
+    width: fit-content;
+    max-width: 100%;
+    padding-inline: 6px;
+    margin-inline: -6px;
+    border-radius: 6px;
+    color: var(--primary);
+    font-weight: 650;
 }
 
 .college-map {
@@ -345,10 +357,6 @@
     cursor: pointer;
 }
 
-.editorial-button:hover {
-    background: var(--primary);
-}
-
 .contact-faq {
     margin-top: 18px;
     border-bottom: 1px solid var(--secondary);
@@ -365,10 +373,21 @@
     color: var(--primary);
     font-weight: 700;
     cursor: pointer;
+    border-radius: 6px;
 }
 
-.contact-faq summary:hover {
-    color: var(--accent);
+@media (hover: hover) and (pointer: fine) {
+    :is(.editorial-link, .entry h3 a, .contact-details address a, .contact-faq summary):hover {
+        background: var(--editorial-tint);
+    }
+
+    .editorial-button:hover { background: var(--primary); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    :is(.editorial-link, .entry h3 a, .contact-details address a, .contact-faq summary, .editorial-button) {
+        transition: background-color 160ms ease;
+    }
 }
 
 .faq-answer {
@@ -407,14 +426,34 @@
     }
 }
 
-@media (width > 870px) {
-    .project-community {
-        display: grid;
-        grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
-        gap: clamp(18px, 4vw, 50px);
-    }
+/* Feed: a large photo with the caption below it, like an Instagram post. */
+.entry-list-feed {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
 
-    .project-community .profile-grid {
+.entry-list-feed .entry {
+    height: 100%;
+    overflow: hidden;
+    border: 1px solid var(--secondary);
+    border-radius: 16px;
+}
+
+.entry-list-feed .entry-image {
+    aspect-ratio: 4 / 5;
+}
+
+.entry-list-feed .entry-text {
+    padding: clamp(14px, 2vw, 20px);
+}
+
+@media (width <= 1100px) {
+    .entry-list-feed {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (width <= 560px) {
+    .entry-list-feed {
+        grid-template-columns: 1fr;
     }
 }

@@ -3,6 +3,7 @@
     --accent: #2563EB;
     --navigation: #1A1A1E;
     --secondary: #A0BAD7;
+    --control-border: #657f9f;
     --white: #ffffff;
     --text: #334155;
     --content-width: 1200px;
@@ -24,12 +25,32 @@ body {
     font-family: "Segoe UI", system-ui, sans-serif;
     background: var(--white);
     color: var(--text);
+    cursor: default;
 }
 
 a {
     text-decoration: none;
     color: inherit;
 }
+
+:where(button, summary) {
+    color: inherit;
+}
+
+:where(a[href], button:enabled, summary, select:enabled, label[for],
+    input:is([type="checkbox"], [type="radio"]):enabled) {
+    cursor: pointer;
+}
+
+:where(input:not([type]), input:is([type="text"], [type="email"]), textarea) {
+    cursor: text;
+}
+
+:where(a[href], button, summary, input, select, textarea, label) {
+    -webkit-tap-highlight-color: transparent;
+}
+
+:where([data-touch-pressed]) { opacity: .82; }
 
 a,
 button {
@@ -104,19 +125,24 @@ h2 {
     line-height: 2;
 }
 
-.page a,
-.footer a {
-    text-decoration: underline;
-    text-underline-offset: .18em;
-}
-
 .page a {
     color: var(--primary);
 }
 
-.page a:hover,
-.footer a:hover {
-    text-decoration-thickness: .14em;
+.footer a {
+    display: inline-block;
+    padding-inline: 6px;
+    margin-inline: -6px;
+    border-radius: 6px;
+    font-weight: 650;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .footer a:hover { background: rgb(255 255 255 / 12%); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .footer a { transition: background-color 160ms ease; }
 }
 
 .footer :focus-visible {

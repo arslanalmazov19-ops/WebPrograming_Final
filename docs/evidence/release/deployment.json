@@ -1,0 +1,436 @@
+{
+  "site": "https://webprograming-final.netlify.app",
+  "deploy": {
+    "id": "6b1e333dcca112799e7cc6ed",
+    "commit": "9e97be5b927477327348055d60e666a9a668956c",
+    "branch": "feature/content",
+    "state": "ready",
+    "published_at": "2026-12-13T05:55:18.724Z"
+  },
+  "assetCheckUTC": "2026-12-13T05:58:36.457Z",
+  "exact": 46,
+  "files": [
+    {
+      "url": "/",
+      "status": 200,
+      "match": "normalized HTML",
+      "local": "c0dd09c4e986bc0a545527c637501b07b7fced68319df38003501a5ad2cc9f10",
+      "remote": "b197572ae4957a2a608642189cdb54c23235d4a508c53c29347fe4fddeee96b7"
+    },
+    {
+      "url": "/assets/EmiMascot-_7CldCC5.css",
+      "status": 200,
+      "match": "exact",
+      "local": "7df5ca9db9a2796edf61b55388976f637522ef08c1970d66876c0e8e53561b2b",
+      "remote": "7df5ca9db9a2796edf61b55388976f637522ef08c1970d66876c0e8e53561b2b"
+    },
+    {
+      "url": "/assets/EmiMascot-Di-e_X7i.js",
+      "status": 200,
+      "match": "exact",
+      "local": "318ea8107cf2810e68965f2e8d39c92c11f62fb826f64efe2d2fd9c203a3a1c7",
+      "remote": "318ea8107cf2810e68965f2e8d39c92c11f62fb826f64efe2d2fd9c203a3a1c7"
+    },
+    {
+      "url": "/assets/Interactive-D9ms6mCx.css",
+      "status": 200,
+      "match": "exact",
+      "local": "d402d93b540ba4174e22a73982714c7cd28e3717f57b17a8a7c240aec094b9e0",
+      "remote": "d402d93b540ba4174e22a73982714c7cd28e3717f57b17a8a7c240aec094b9e0"
+    },
+    {
+      "url": "/assets/Interactive-DZleuMCd.js",
+      "status": 200,
+      "match": "exact",
+      "local": "28664421d762f84fd894d6efbd601e375803fb18cc56a69d833f51b84e1be146",
+      "remote": "28664421d762f84fd894d6efbd601e375803fb18cc56a69d833f51b84e1be146"
+    },
+    {
+      "url": "/assets/jsx-runtime-C5ElR9H3.js",
+      "status": 200,
+      "match": "exact",
+      "local": "36be9e90eb75a0d8e1771bddb82daf48992aa22a6376cf59864e90ef8a7722f3",
+      "remote": "36be9e90eb75a0d8e1771bddb82daf48992aa22a6376cf59864e90ef8a7722f3"
+    },
+    {
+      "url": "/assets/main-BdoEQ2OI.css",
+      "status": 200,
+      "match": "exact",
+      "local": "3eae354b7a465d1c51bf9b0f3a43dd892d49f2f176f0408712242545a9ddae13",
+      "remote": "3eae354b7a465d1c51bf9b0f3a43dd892d49f2f176f0408712242545a9ddae13"
+    },
+    {
+      "url": "/assets/main-YCeWhhXk.js",
+      "status": 200,
+      "match": "exact",
+      "local": "e0d90b5562904cda69df59aa1a7af00c9507dc7e44263f7c631fd60b869a8900",
+      "remote": "e0d90b5562904cda69df59aa1a7af00c9507dc7e44263f7c631fd60b869a8900"
+    },
+    {
+      "url": "/assets/modulepreload-polyfill-P2Xu9kJm.js",
+      "status": 200,
+      "match": "exact",
+      "local": "418c206484b89b68ef5f067277831e583fc9193a62aadf4de269acaaeb12a85f",
+      "remote": "418c206484b89b68ef5f067277831e583fc9193a62aadf4de269acaaeb12a85f"
+    },
+    {
+      "url": "/assets/rolldown-runtime-WkwZ5CU-.js",
+      "status": 200,
+      "match": "exact",
+      "local": "2629f2ad3cb75a57d98de697127f5af7d777ef572bbcdfa6e3ce8f438cd4527e",
+      "remote": "2629f2ad3cb75a57d98de697127f5af7d777ef572bbcdfa6e3ce8f438cd4527e"
+    },
+    {
+      "url": "/assets/styleGuide-B0J5Yb4z.css",
+      "status": 200,
+      "match": "exact",
+      "local": "d73eec950f6bbb4d9e38e077059eee51d3bdb4d6b87f00714e76383974b7efa9",
+      "remote": "d73eec950f6bbb4d9e38e077059eee51d3bdb4d6b87f00714e76383974b7efa9"
+    },
+    {
+      "url": "/assets/styleGuide-XkHpXkWN.js",
+      "status": 200,
+      "match": "exact",
+      "local": "3c0d2772a24ef5bd9e01489a689dc0edd2d7ea2fe1845e270cc3e7c303b76d9f",
+      "remote": "3c0d2772a24ef5bd9e01489a689dc0edd2d7ea2fe1845e270cc3e7c303b76d9f"
+    },
+    {
+      "url": "/favicon.svg?v=ec",
+      "status": 200,
+      "match": "normalized",
+      "local": "78489743ad116c5a3c0db4a2e544a7489e25b0462d4ba3a6f21ead42cb1123a8",
+      "remote": "2e163bf467d402039dc03726d605bf261c9cf39d0acab42ed3786527d27b94f7"
+    },
+    {
+      "url": "/images/about/students-classroom.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "848761bc84dab2c6dde78871de93293fb44c29504d7cb2d2c93a648a0186f10b",
+      "remote": "848761bc84dab2c6dde78871de93293fb44c29504d7cb2d2c93a648a0186f10b"
+    },
+    {
+      "url": "/images/achievements/alatoo-hub-battle-2026.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "8917b551b440f8e9d8d84f4dc0df920eb2491a341c930f9d329e0f4729b5767b",
+      "remote": "8917b551b440f8e9d8d84f4dc0df920eb2491a341c930f9d329e0f4729b5767b"
+    },
+    {
+      "url": "/images/achievements/icpc-2026-awards.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "3593fba65a558f923cf865d8835e5beb1cfc4ecd14e3ea11e533419ed0e9444e",
+      "remote": "3593fba65a558f923cf865d8835e5beb1cfc4ecd14e3ea11e533419ed0e9444e"
+    },
+    {
+      "url": "/images/achievements/nfactorial-2026.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "db6e81e08665f1ef18a383c928c1303d37d44d11433ee9ea76091f156d813119",
+      "remote": "db6e81e08665f1ef18a383c928c1303d37d44d11433ee9ea76091f156d813119"
+    },
+    {
+      "url": "/images/achievements/technofest-2026.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "5adf65991f20571de2e86dd6f636940185dc056220c8bbc52a699d3a420a8f7b",
+      "remote": "5adf65991f20571de2e86dd6f636940185dc056220c8bbc52a699d3a420a8f7b"
+    },
+    {
+      "url": "/images/emi/emi-reference-v2.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "a5b3bc55c7affc76bc11d540ae0a20885c9ff416968a39265e77b4bd020e478a",
+      "remote": "a5b3bc55c7affc76bc11d540ae0a20885c9ff416968a39265e77b4bd020e478a"
+    },
+    {
+      "url": "/images/emi/emi-reference.png",
+      "status": 200,
+      "match": "exact",
+      "local": "dd1f1d1ebbc79d309845682ae6b618391ad3b932c090e3b10b37eea55f07b52e",
+      "remote": "dd1f1d1ebbc79d309845682ae6b618391ad3b932c090e3b10b37eea55f07b52e"
+    },
+    {
+      "url": "/images/home/college-building.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "3ae077c02f9132686f2dfacadda938e40b15f826c58454a5c060947ce2cfacd9",
+      "remote": "3ae077c02f9132686f2dfacadda938e40b15f826c58454a5c060947ce2cfacd9"
+    },
+    {
+      "url": "/images/home/student-life-cinema.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "2dda130711eecace4044f6b86841ab229cbf0462fd77f90680c5259fe126393c",
+      "remote": "2dda130711eecace4044f6b86841ab229cbf0462fd77f90680c5259fe126393c"
+    },
+    {
+      "url": "/images/news/ai-open-lecture-2026.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "e89de90b4ea81c87869227ae866a64775dc2857bb0ee456e4ce2a5d3233a961b",
+      "remote": "e89de90b4ea81c87869227ae866a64775dc2857bb0ee456e4ce2a5d3233a961b"
+    },
+    {
+      "url": "/images/news/icpc-2026-team.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "82738f7a5a3a9be09e00d65440b06f076c0c35f315e792b1b6a6f0157ec8d423",
+      "remote": "82738f7a5a3a9be09e00d65440b06f076c0c35f315e792b1b6a6f0157ec8d423"
+    },
+    {
+      "url": "/images/news/student-day-2026.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "0b04537734bda4b688e60ad5ab81e6dba8ff9fc96aba2dddec253b80ab1d61ff",
+      "remote": "0b04537734bda4b688e60ad5ab81e6dba8ff9fc96aba2dddec253b80ab1d61ff"
+    },
+    {
+      "url": "/images/news/zharatman-2026.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "98d35ae4dc5a97790c1628561f15ccdc19fd24fe84a88511db6f9e4433acedd9",
+      "remote": "98d35ae4dc5a97790c1628561f15ccdc19fd24fe84a88511db6f9e4433acedd9"
+    },
+    {
+      "url": "/images/pages/about-student-day.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "ee3814d5f98182ce8d82d0a9514723c76c8f47b6d3799d41cb0f10dce36d30b7",
+      "remote": "ee3814d5f98182ce8d82d0a9514723c76c8f47b6d3799d41cb0f10dce36d30b7"
+    },
+    {
+      "url": "/images/pages/career-handshake.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "815fbb15b81fa37f47a194501f6ed4a00ac24351c9092d216ab7691e91e62d12",
+      "remote": "815fbb15b81fa37f47a194501f6ed4a00ac24351c9092d216ab7691e91e62d12"
+    },
+    {
+      "url": "/images/pages/contacts-students.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "93ac66a70a65f07fc8a09a4bff90a0cacbd89f95533e189218dff0d70cc453de",
+      "remote": "93ac66a70a65f07fc8a09a4bff90a0cacbd89f95533e189218dff0d70cc453de"
+    },
+    {
+      "url": "/images/pages/curriculum-students.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "ce7b02d05f855e0dcf61a4a6b50e5148a73b76c1e47bdec18eb9d8adeaa4e6b2",
+      "remote": "ce7b02d05f855e0dcf61a4a6b50e5148a73b76c1e47bdec18eb9d8adeaa4e6b2"
+    },
+    {
+      "url": "/images/pages/news-student-day.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "15ec8d3e2cfc9d53a4ecda25e9a8b4429d6bc1af72f07a446981faf31c824a91",
+      "remote": "15ec8d3e2cfc9d53a4ecda25e9a8b4429d6bc1af72f07a446981faf31c824a91"
+    },
+    {
+      "url": "/images/pages/projects-certificates.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "9f2094fa633f3e503358b124f4d631e3073007f3891f8f2fe66bd16190338ab6",
+      "remote": "9f2094fa633f3e503358b124f4d631e3073007f3891f8f2fe66bd16190338ab6"
+    },
+    {
+      "url": "/images/pages/teachers-lecture.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "e6646c48d7d7104332308bfad65a3c8d7b2e67da206e4ecc6d1f075a01c3db34",
+      "remote": "e6646c48d7d7104332308bfad65a3c8d7b2e67da206e4ecc6d1f075a01c3db34"
+    },
+    {
+      "url": "/images/pages/technologies-student.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "709a73b76b3c1fd232a66ef23bd5b488449f008fbce39d980d8d9b54062a40af",
+      "remote": "709a73b76b3c1fd232a66ef23bd5b488449f008fbce39d980d8d9b54062a40af"
+    },
+    {
+      "url": "/images/partners/aprd.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "6355cac61df749d65b512d026af831d3cc659b84d0582d8e2a17704da59d04ca",
+      "remote": "6355cac61df749d65b512d026af831d3cc659b84d0582d8e2a17704da59d04ca"
+    },
+    {
+      "url": "/images/partners/bakai.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "e564c4b60bce6cc892d52cc603e26b5677c5c6fe46b12f0a048f0c13cabc53ce",
+      "remote": "e564c4b60bce6cc892d52cc603e26b5677c5c6fe46b12f0a048f0c13cabc53ce"
+    },
+    {
+      "url": "/images/partners/beeline.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "1a9ffb85c38a77c78b5cb07e155c88138aa1b55f45688083ed3f23441b4d63c0",
+      "remote": "1a9ffb85c38a77c78b5cb07e155c88138aa1b55f45688083ed3f23441b4d63c0"
+    },
+    {
+      "url": "/images/partners/cayu.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "52caa135c15c050122e6084c9d53f8d6584781fd7c9aba0852f3a11bf3826aa9",
+      "remote": "52caa135c15c050122e6084c9d53f8d6584781fd7c9aba0852f3a11bf3826aa9"
+    },
+    {
+      "url": "/images/partners/demir.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "e8ec4937c853bf8cdd05360fd3495463aa50f48175b1ae74051c873cd5775fbf",
+      "remote": "e8ec4937c853bf8cdd05360fd3495463aa50f48175b1ae74051c873cd5775fbf"
+    },
+    {
+      "url": "/images/partners/epam.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "9ade91e211a86e43da950d7987bb2f536307a567a3b13e494c013f93a5bf51d5",
+      "remote": "9ade91e211a86e43da950d7987bb2f536307a567a3b13e494c013f93a5bf51d5"
+    },
+    {
+      "url": "/images/partners/htp.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "e54bbc095d2132fd4f2b26f01f84530ba704939dd4ca45ace50d5b10473fd619",
+      "remote": "e54bbc095d2132fd4f2b26f01f84530ba704939dd4ca45ace50d5b10473fd619"
+    },
+    {
+      "url": "/images/partners/krjc.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "dac9b85a9270966b6cc35a9e44f27c6107b789c4a7ae66e29dbd366dea59404e",
+      "remote": "dac9b85a9270966b6cc35a9e44f27c6107b789c4a7ae66e29dbd366dea59404e"
+    },
+    {
+      "url": "/images/partners/ktrk.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "a2041ea4f7cb91181395a6eb25028f60f378c970a85f2e1f669d0396e9b508aa",
+      "remote": "a2041ea4f7cb91181395a6eb25028f60f378c970a85f2e1f669d0396e9b508aa"
+    },
+    {
+      "url": "/images/partners/kychocolate.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "e109903eb14ac4900bab08cd5abb2d45e381736cc60e7cce432240ac8814dd59",
+      "remote": "e109903eb14ac4900bab08cd5abb2d45e381736cc60e7cce432240ac8814dd59"
+    },
+    {
+      "url": "/images/partners/strategist.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "d2867672a7e801f348190b1a5811c579db9c76987c9c63d74a2505d4b883555a",
+      "remote": "d2867672a7e801f348190b1a5811c579db9c76987c9c63d74a2505d4b883555a"
+    },
+    {
+      "url": "/images/projects/easygo.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "5927c25164293626b97e0710dd3a5151a6214587276693d4dbbf8c43a61b9ea3",
+      "remote": "5927c25164293626b97e0710dd3a5151a6214587276693d4dbbf8c43a61b9ea3"
+    },
+    {
+      "url": "/images/projects/ecobrew.webp",
+      "status": 200,
+      "match": "exact",
+      "local": "1e5cf1e58db22a8950e1257f869ae27ca906d3c65cd2f8c5fb3a7dfd5b6c5f3f",
+      "remote": "1e5cf1e58db22a8950e1257f869ae27ca906d3c65cd2f8c5fb3a7dfd5b6c5f3f"
+    },
+    {
+      "url": "/social-preview.jpg",
+      "status": 200,
+      "match": "exact",
+      "local": "7072158590d8ac1a88602aefaec8755869bff8ddabb7bb7d5e79876cde12cc7c",
+      "remote": "7072158590d8ac1a88602aefaec8755869bff8ddabb7bb7d5e79876cde12cc7c"
+    },
+    {
+      "url": "/style-guide.html",
+      "status": 200,
+      "match": "normalized HTML",
+      "local": "e2ed629dc9d8444baf6cd3064833f5249296940dc81eb53caf05ea76208f0df3",
+      "remote": "53b4d8c6881b09339102e64eddbbe06d2ecc739191ad49666ed4df02c2acce0d"
+    }
+  ],
+  "links": [
+    {
+      "url": "https://lace.edupage.org/contact/",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://college.edu.kg/about",
+      "status": 200,
+      "type": "text/html; charset=UTF-8"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Engineering+College+LA%2C+Suhe+Bator+23%2C+Bishkek",
+      "status": 200,
+      "type": "text/html; charset=UTF-8"
+    },
+    {
+      "url": "https://college.edu.kg/student-life/internships",
+      "status": 200,
+      "type": "text/html; charset=UTF-8"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.easygo.mobile",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://webprograming-final.netlify.app/robots.txt",
+      "status": 200,
+      "type": "text/html; charset=UTF-8"
+    }
+  ],
+  "renderedContactMatches": {
+    "https://college.edu.kg/about": {
+      "status": 200,
+      "email": true,
+      "phone": true,
+      "address": true
+    },
+    "https://lace.edupage.org/contact/": {
+      "email": true,
+      "address": true
+    }
+  },
+  "mapTileHTTP200": 12,
+  "styleGuide": {
+    "tokens": [
+      [
+        "primary",
+        "#1c3c71"
+      ],
+      [
+        "accent",
+        "#2563eb"
+      ],
+      [
+        "navigation",
+        "#1a1a1e"
+      ],
+      [
+        "secondary",
+        "#a0bad7"
+      ],
+      [
+        "control-border",
+        "#657f9f"
+      ],
+      [
+        "white",
+        "#fff"
+      ],
+      [
+        "text",
+        "#334155"
+      ]
+    ],
+    "icon": "./favicon.svg?v=ec",
+    "sections": 6
+  }
+}

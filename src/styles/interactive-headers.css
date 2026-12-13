@@ -13,7 +13,7 @@
     --widget-muted: #3e5574;
     --widget-ground: #edf3fb;
     --widget-panel: #fff;
-    --widget-line: #819bbb;
+    --widget-line: var(--control-border);
     --widget-grid: #cddbec;
     --widget-selected: #174777;
     --widget-on-selected: #fff;
@@ -25,6 +25,14 @@
     font-size: .9rem;
     line-height: 1.35;
     overflow-wrap: anywhere;
+}
+
+@media (width > 1024px) {
+    .program-intro-technologies > .intro-widget {
+        --widget-shift: calc(clamp(20px, 4.3vw, 60px) - 12px);
+        inset-inline-end: var(--widget-shift);
+        margin-inline-end: max(0px, calc(100px - clamp(20px, 4.3vw, 56px) - var(--widget-shift)));
+    }
 }
 
 :is(.program-intro-interactive, .program-intro-technologies, .program-intro-career, .program-intro-photo) .intro-widget {
@@ -118,7 +126,8 @@
 
 .intro-road {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-auto-columns: minmax(0, 1fr);
+    grid-auto-flow: column;
     align-items: stretch;
     gap: 6px;
     background: repeating-linear-gradient(to top, transparent 0 23px, var(--widget-grid) 23px 24px);
@@ -349,6 +358,52 @@
     background: var(--widget-panel);
 }
 
+@media (width <= 740px) and (any-pointer: coarse) {
+    .intro-gallery-slide {
+        overflow: clip;
+        touch-action: pan-y pinch-zoom;
+    }
+
+    .intro-gallery-controls {
+        gap: 4px;
+        width: fit-content;
+        font-variant-numeric: tabular-nums;
+    }
+
+    .intro-gallery-controls button {
+        position: relative;
+        min-height: 44px;
+        padding: 0;
+        border: 0;
+        background: none;
+    }
+
+    .intro-gallery-controls button::before {
+        position: absolute;
+        width: 30px;
+        height: 30px;
+        border: 1px solid var(--widget-line);
+        border-radius: 50%;
+        background: var(--widget-panel);
+        content: '';
+    }
+
+    .intro-gallery-controls svg {
+        z-index: 1;
+        width: 14px;
+        height: 14px;
+    }
+}
+
+@media (width <= 740px) and (any-pointer: coarse) and (prefers-reduced-motion: no-preference) {
+    .intro-gallery-profile {
+        translate: var(--gallery-drag, 0px);
+        transition: translate 160ms ease-out;
+    }
+
+    .intro-gallery-slide[data-dragging] .intro-gallery-profile { transition: none; }
+}
+
 .intro-filters {
     display: flex;
     flex-wrap: wrap;
@@ -421,15 +476,18 @@
 
 .intro-contact-actions a + a { border-block-start: 1px solid var(--widget-line); }
 
-@media (hover: hover) {
+@media (hover: hover) and (pointer: fine) {
     .intro-widget :is(a, summary, button:not([aria-pressed="true"])):hover {
-        text-decoration: underline;
-        text-underline-offset: .18em;
-        box-shadow: inset 0 -2px var(--widget-line);
+        background-color: color-mix(in srgb, var(--widget-panel) 84%, var(--widget-selected));
+        box-shadow: inset 0 0 0 1px var(--widget-line);
     }
 }
 
 @media (prefers-reduced-motion: no-preference) {
+    .intro-widget :is(a, summary, button) {
+        transition: background-color 160ms ease, box-shadow 160ms ease;
+    }
+
     .intro-workflow-panel p,
     .intro-tree details[open] p {
         animation: intro-text-reveal 180ms ease-out both;
@@ -468,4 +526,9 @@
     }
 
     .program-intro:has(> .intro-widget) > .intro-copy { padding-block: 0; }
+}
+
+@media (width <= 375px) {
+    .intro-network { gap: 14px; }
+    .intro-network a { padding-inline: 4px; }
 }

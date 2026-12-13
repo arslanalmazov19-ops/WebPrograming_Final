@@ -1,0 +1,2719 @@
+{
+  "release": "9e97be5b927477327348055d60e666a9a668956c",
+  "site": "https://webprograming-final.netlify.app",
+  "chrome": "159.0.8154.58",
+  "startedLayoutUTC": "2026-12-13T06:02:07.619Z",
+  "checks": {
+    "ru": {
+      "FR-01": {
+        "status": "PASS",
+        "details": [
+          "/about",
+          "/curriculum",
+          "/interactive",
+          "/contacts"
+        ]
+      },
+      "FR-02-implemented-stages": {
+        "status": "PASS",
+        "details": {
+          "checked": [
+            [
+              "ru",
+              "2",
+              8
+            ],
+            [
+              "ru",
+              "3",
+              8
+            ]
+          ],
+          "generalYearExcluded": true
+        }
+      },
+      "FR-04-technical": {
+        "status": "PASS",
+        "details": {
+          "route": "/contacts",
+          "visibleSelectableMailLink": true,
+          "onlyForm": "mail draft",
+          "address": "info@college.edu.kg",
+          "href": "mailto:info@college.edu.kg",
+          "phone": "+996 226 14 22 22"
+        }
+      },
+      "FR-05-and-FR-15": {
+        "status": "PASS",
+        "details": {
+          "blockedWithoutAnswer": 8,
+          "score": "6/8",
+          "confirmedReviewRows": 8,
+          "restart": true
+        }
+      },
+      "FR-06": {
+        "status": "PASS",
+        "details": [
+          "run java",
+          "run python",
+          "run javascript",
+          "unknown-example"
+        ]
+      },
+      "FR-07": {
+        "status": "PASS",
+        "details": {
+          "origin": "https://webprograming-final.netlify.app",
+          "rows": [
+            [
+              "/",
+              "Программируй. Создавай. Меняй будущее."
+            ],
+            [
+              "/about",
+              "О направлении"
+            ],
+            [
+              "/curriculum",
+              "Учебный план"
+            ],
+            [
+              "/technologies",
+              "Технологии"
+            ],
+            [
+              "/teachers",
+              "Преподаватели"
+            ],
+            [
+              "/career",
+              "Карьера"
+            ],
+            [
+              "/projects",
+              "Проекты студентов"
+            ],
+            [
+              "/news",
+              "Новости"
+            ],
+            [
+              "/contacts",
+              "Контакты"
+            ],
+            [
+              "/interactive",
+              "Интерактив"
+            ],
+            [
+              "/news/ai-open-lecture-2026",
+              "Открытая лекция по искусственному интеллекту"
+            ],
+            [
+              "/news/malaysia-education-fair-2026",
+              "Выставка «Образование в Малайзии» в колледже"
+            ],
+            [
+              "/news/student-day-2026",
+              "День студента 2026 в Инженерном колледже"
+            ],
+            [
+              "/news/math-olympiad-2026",
+              "Республиканская олимпиада по математике"
+            ],
+            [
+              "/news/zharatman-hackathon-2026",
+              "Студенты колледжа на хакатоне «Жаратман 20.26»"
+            ],
+            [
+              "/news/icpc-2026",
+              "Студенты E|C вышли в финал ICPC NERC"
+            ],
+            [
+              "/plan-fr-07-missing-route",
+              "404"
+            ]
+          ],
+          "staticRoutes": 10,
+          "articleRoutes": 6,
+          "application404": true,
+          "directAndReload": true
+        }
+      },
+      "FR-09-existing-anchor-behavior": {
+        "status": "PASS",
+        "details": {
+          "links": [
+            [
+              "ru",
+              "tech-javascript"
+            ],
+            [
+              "ru",
+              "tech-typescript"
+            ],
+            [
+              "ru",
+              "tech-python"
+            ],
+            [
+              "ru",
+              "tech-sql"
+            ],
+            [
+              "ru",
+              "tech-react"
+            ],
+            [
+              "ru",
+              "tech-node"
+            ],
+            [
+              "ru",
+              "tech-git"
+            ],
+            [
+              "ru",
+              "tech-vitest"
+            ]
+          ],
+          "input": [
+            "pointer",
+            "Enter"
+          ]
+        }
+      },
+      "FR-08": {
+        "status": "PASS",
+        "details": {
+          "emptyErrors": 3,
+          "invalidEmail": true,
+          "draftPrepared": true,
+          "externalEmailSent": false
+        }
+      },
+      "FR-10": {
+        "status": "PASS",
+        "details": {
+          "categories": [
+            {
+              "category": "all",
+              "count": 5
+            },
+            {
+              "category": "web",
+              "count": 0
+            },
+            {
+              "category": "mobile",
+              "count": 2
+            },
+            {
+              "category": "data",
+              "count": 0
+            },
+            {
+              "category": "other",
+              "count": 3
+            },
+            {
+              "category": "all",
+              "count": 5
+            }
+          ],
+          "unpublishedCollection": "code review"
+        }
+      },
+      "FR-11": {
+        "status": "PASS",
+        "details": {
+          "listed": 6,
+          "openedFromList": true,
+          "keyboardViewer": true,
+          "emptyCollection": "code review"
+        }
+      },
+      "FR-12-and-FR-14": {
+        "status": "PASS",
+        "details": {
+          "teacherProfiles": 14,
+          "achievements": 4,
+          "roles": 7,
+          "partnerEntries": 11,
+          "internships": 4,
+          "source": "content report and current data"
+        }
+      },
+      "pageErrors": []
+    },
+    "en": {
+      "FR-01": {
+        "status": "PASS",
+        "details": [
+          "/about",
+          "/curriculum",
+          "/interactive",
+          "/contacts"
+        ]
+      },
+      "FR-02-implemented-stages": {
+        "status": "PASS",
+        "details": {
+          "checked": [
+            [
+              "ru",
+              "2",
+              8
+            ],
+            [
+              "ru",
+              "3",
+              8
+            ],
+            [
+              "en",
+              "2",
+              8
+            ],
+            [
+              "en",
+              "3",
+              8
+            ]
+          ],
+          "generalYearExcluded": true
+        }
+      },
+      "FR-03": {
+        "status": "PASS",
+        "details": {
+          "switchAndReload": [
+            [
+              "https://webprograming-final.netlify.app",
+              "/",
+              "en"
+            ],
+            [
+              "https://webprograming-final.netlify.app",
+              "/",
+              "ru"
+            ],
+            [
+              "https://webprograming-final.netlify.app",
+              "/curriculum",
+              "en"
+            ],
+            [
+              "https://webprograming-final.netlify.app",
+              "/curriculum",
+              "ru"
+            ],
+            [
+              "https://webprograming-final.netlify.app",
+              "/interactive",
+              "en"
+            ],
+            [
+              "https://webprograming-final.netlify.app",
+              "/interactive",
+              "ru"
+            ],
+            [
+              "https://webprograming-final.netlify.app",
+              "/contacts",
+              "en"
+            ],
+            [
+              "https://webprograming-final.netlify.app",
+              "/contacts",
+              "ru"
+            ]
+          ],
+          "invalidStoredValueFallback": "ru"
+        }
+      },
+      "FR-04-technical": {
+        "status": "PASS",
+        "details": {
+          "route": "/contacts",
+          "visibleSelectableMailLink": true,
+          "onlyForm": "mail draft",
+          "address": "info@college.edu.kg",
+          "href": "mailto:info@college.edu.kg",
+          "phone": "+996 226 14 22 22"
+        }
+      },
+      "FR-05-and-FR-15": {
+        "status": "PASS",
+        "details": {
+          "blockedWithoutAnswer": 8,
+          "score": "6/8",
+          "confirmedReviewRows": 8,
+          "restart": true
+        }
+      },
+      "FR-06": {
+        "status": "PASS",
+        "details": [
+          "run java",
+          "run python",
+          "run javascript",
+          "unknown-example"
+        ]
+      },
+      "FR-07": {
+        "status": "PASS",
+        "details": {
+          "origin": "https://webprograming-final.netlify.app",
+          "rows": [
+            [
+              "/",
+              "Code. Build. Change the Future."
+            ],
+            [
+              "/about",
+              "About the Program"
+            ],
+            [
+              "/curriculum",
+              "Curriculum"
+            ],
+            [
+              "/technologies",
+              "Technologies"
+            ],
+            [
+              "/teachers",
+              "Teachers"
+            ],
+            [
+              "/career",
+              "Careers"
+            ],
+            [
+              "/projects",
+              "Student Projects"
+            ],
+            [
+              "/news",
+              "News"
+            ],
+            [
+              "/contacts",
+              "Contact"
+            ],
+            [
+              "/interactive",
+              "Interactive"
+            ],
+            [
+              "/news/ai-open-lecture-2026",
+              "Open Lecture on Artificial Intelligence"
+            ],
+            [
+              "/news/malaysia-education-fair-2026",
+              "“Education in Malaysia” Fair at the College"
+            ],
+            [
+              "/news/student-day-2026",
+              "Student Day 2026 at the Engineering College"
+            ],
+            [
+              "/news/math-olympiad-2026",
+              "National Mathematics Olympiad"
+            ],
+            [
+              "/news/zharatman-hackathon-2026",
+              "College Students at the Zharatman 20.26 Hackathon"
+            ],
+            [
+              "/news/icpc-2026",
+              "E|C Students Advance to the ICPC NERC Final"
+            ],
+            [
+              "/plan-fr-07-missing-route",
+              "404"
+            ]
+          ],
+          "staticRoutes": 10,
+          "articleRoutes": 6,
+          "application404": true,
+          "directAndReload": true
+        }
+      },
+      "FR-09-existing-anchor-behavior": {
+        "status": "PASS",
+        "details": {
+          "links": [
+            [
+              "ru",
+              "tech-javascript"
+            ],
+            [
+              "ru",
+              "tech-typescript"
+            ],
+            [
+              "ru",
+              "tech-python"
+            ],
+            [
+              "ru",
+              "tech-sql"
+            ],
+            [
+              "ru",
+              "tech-react"
+            ],
+            [
+              "ru",
+              "tech-node"
+            ],
+            [
+              "ru",
+              "tech-git"
+            ],
+            [
+              "ru",
+              "tech-vitest"
+            ],
+            [
+              "en",
+              "tech-javascript"
+            ],
+            [
+              "en",
+              "tech-typescript"
+            ],
+            [
+              "en",
+              "tech-python"
+            ],
+            [
+              "en",
+              "tech-sql"
+            ],
+            [
+              "en",
+              "tech-react"
+            ],
+            [
+              "en",
+              "tech-node"
+            ],
+            [
+              "en",
+              "tech-git"
+            ],
+            [
+              "en",
+              "tech-vitest"
+            ]
+          ],
+          "input": [
+            "pointer",
+            "Enter"
+          ]
+        }
+      },
+      "FR-08": {
+        "status": "PASS",
+        "details": {
+          "emptyErrors": 3,
+          "invalidEmail": true,
+          "draftPrepared": true,
+          "externalEmailSent": false
+        }
+      },
+      "FR-10": {
+        "status": "PASS",
+        "details": {
+          "categories": [
+            {
+              "category": "all",
+              "count": 5
+            },
+            {
+              "category": "web",
+              "count": 0
+            },
+            {
+              "category": "mobile",
+              "count": 2
+            },
+            {
+              "category": "data",
+              "count": 0
+            },
+            {
+              "category": "other",
+              "count": 3
+            },
+            {
+              "category": "all",
+              "count": 5
+            }
+          ],
+          "unpublishedCollection": "code review"
+        }
+      },
+      "FR-11": {
+        "status": "PASS",
+        "details": {
+          "listed": 6,
+          "openedFromList": true,
+          "keyboardViewer": true,
+          "emptyCollection": "code review"
+        }
+      },
+      "FR-12-and-FR-14": {
+        "status": "PASS",
+        "details": {
+          "teacherProfiles": 14,
+          "achievements": 4,
+          "roles": 7,
+          "partnerEntries": 11,
+          "internships": 4,
+          "source": "content report and current data"
+        }
+      },
+      "pageErrors": []
+    }
+  },
+  "gestures": [
+    {
+      "w": 320,
+      "lang": "ru",
+      "firstTaps": 11,
+      "resetToFirst": 3,
+      "consecutivePairs": 8,
+      "rapidSwipes": 3,
+      "shortSwipeIgnored": true,
+      "swipeEndingOnArrowSuppressed": true,
+      "verticalScroll": true,
+      "wrap": true,
+      "counterAndProfile": true,
+      "keyboardAndFocus": true,
+      "arrow": [
+        44,
+        44
+      ],
+      "noOverflow": true
+    },
+    {
+      "w": 320,
+      "lang": "en",
+      "firstTaps": 11,
+      "resetToFirst": 3,
+      "consecutivePairs": 8,
+      "rapidSwipes": 3,
+      "shortSwipeIgnored": true,
+      "swipeEndingOnArrowSuppressed": true,
+      "verticalScroll": true,
+      "wrap": true,
+      "counterAndProfile": true,
+      "keyboardAndFocus": true,
+      "arrow": [
+        44,
+        44
+      ],
+      "noOverflow": true
+    },
+    {
+      "w": 360,
+      "lang": "ru",
+      "firstTaps": 11,
+      "resetToFirst": 3,
+      "consecutivePairs": 8,
+      "rapidSwipes": 3,
+      "shortSwipeIgnored": true,
+      "swipeEndingOnArrowSuppressed": true,
+      "verticalScroll": true,
+      "wrap": true,
+      "counterAndProfile": true,
+      "keyboardAndFocus": true,
+      "arrow": [
+        44,
+        44
+      ],
+      "noOverflow": true
+    },
+    {
+      "w": 360,
+      "lang": "en",
+      "firstTaps": 11,
+      "resetToFirst": 3,
+      "consecutivePairs": 8,
+      "rapidSwipes": 3,
+      "shortSwipeIgnored": true,
+      "swipeEndingOnArrowSuppressed": true,
+      "verticalScroll": true,
+      "wrap": true,
+      "counterAndProfile": true,
+      "keyboardAndFocus": true,
+      "arrow": [
+        44,
+        44
+      ],
+      "noOverflow": true
+    },
+    {
+      "w": 390,
+      "lang": "ru",
+      "firstTaps": 11,
+      "resetToFirst": 3,
+      "consecutivePairs": 8,
+      "rapidSwipes": 3,
+      "shortSwipeIgnored": true,
+      "swipeEndingOnArrowSuppressed": true,
+      "verticalScroll": true,
+      "wrap": true,
+      "counterAndProfile": true,
+      "keyboardAndFocus": true,
+      "arrow": [
+        44,
+        44
+      ],
+      "noOverflow": true
+    },
+    {
+      "w": 390,
+      "lang": "en",
+      "firstTaps": 11,
+      "resetToFirst": 3,
+      "consecutivePairs": 8,
+      "rapidSwipes": 3,
+      "shortSwipeIgnored": true,
+      "swipeEndingOnArrowSuppressed": true,
+      "verticalScroll": true,
+      "wrap": true,
+      "counterAndProfile": true,
+      "keyboardAndFocus": true,
+      "arrow": [
+        44,
+        44
+      ],
+      "noOverflow": true
+    },
+    {
+      "w": 412,
+      "lang": "ru",
+      "firstTaps": 11,
+      "resetToFirst": 3,
+      "consecutivePairs": 8,
+      "rapidSwipes": 3,
+      "shortSwipeIgnored": true,
+      "swipeEndingOnArrowSuppressed": true,
+      "verticalScroll": true,
+      "wrap": true,
+      "counterAndProfile": true,
+      "keyboardAndFocus": true,
+      "arrow": [
+        44,
+        44
+      ],
+      "noOverflow": true
+    },
+    {
+      "w": 412,
+      "lang": "en",
+      "firstTaps": 11,
+      "resetToFirst": 3,
+      "consecutivePairs": 8,
+      "rapidSwipes": 3,
+      "shortSwipeIgnored": true,
+      "swipeEndingOnArrowSuppressed": true,
+      "verticalScroll": true,
+      "wrap": true,
+      "counterAndProfile": true,
+      "keyboardAndFocus": true,
+      "arrow": [
+        44,
+        44
+      ],
+      "noOverflow": true
+    },
+    {
+      "w": 430,
+      "lang": "ru",
+      "firstTaps": 11,
+      "resetToFirst": 3,
+      "consecutivePairs": 8,
+      "rapidSwipes": 3,
+      "shortSwipeIgnored": true,
+      "swipeEndingOnArrowSuppressed": true,
+      "verticalScroll": true,
+      "wrap": true,
+      "counterAndProfile": true,
+      "keyboardAndFocus": true,
+      "arrow": [
+        44,
+        44
+      ],
+      "noOverflow": true
+    },
+    {
+      "w": 430,
+      "lang": "en",
+      "firstTaps": 11,
+      "resetToFirst": 3,
+      "consecutivePairs": 8,
+      "rapidSwipes": 3,
+      "shortSwipeIgnored": true,
+      "swipeEndingOnArrowSuppressed": true,
+      "verticalScroll": true,
+      "wrap": true,
+      "counterAndProfile": true,
+      "keyboardAndFocus": true,
+      "arrow": [
+        44,
+        44
+      ],
+      "noOverflow": true
+    }
+  ],
+  "motion": [
+    {
+      "w": 320,
+      "lang": "ru",
+      "duration": 220,
+      "afterChange": {
+        "run": [],
+        "transform": "none",
+        "translate": "none"
+      },
+      "synchronized": true,
+      "afterFinished": "none"
+    },
+    {
+      "w": 320,
+      "lang": "en",
+      "duration": 220,
+      "afterChange": {
+        "run": [],
+        "transform": "none",
+        "translate": "none"
+      },
+      "synchronized": true,
+      "afterFinished": "none"
+    },
+    {
+      "w": 360,
+      "lang": "ru",
+      "duration": 220,
+      "afterChange": {
+        "run": [],
+        "transform": "none",
+        "translate": "none"
+      },
+      "synchronized": true,
+      "afterFinished": "none"
+    },
+    {
+      "w": 360,
+      "lang": "en",
+      "duration": 220,
+      "afterChange": {
+        "run": [],
+        "transform": "none",
+        "translate": "none"
+      },
+      "synchronized": true,
+      "afterFinished": "none"
+    },
+    {
+      "w": 390,
+      "lang": "ru",
+      "duration": 220,
+      "afterChange": {
+        "run": [],
+        "transform": "none",
+        "translate": "none"
+      },
+      "synchronized": true,
+      "afterFinished": "none"
+    },
+    {
+      "w": 390,
+      "lang": "en",
+      "duration": 220,
+      "afterChange": {
+        "run": [],
+        "transform": "none",
+        "translate": "none"
+      },
+      "synchronized": true,
+      "afterFinished": "none"
+    },
+    {
+      "w": 412,
+      "lang": "ru",
+      "duration": 220,
+      "afterChange": {
+        "run": [],
+        "transform": "none",
+        "translate": "none"
+      },
+      "synchronized": true,
+      "afterFinished": "none"
+    },
+    {
+      "w": 412,
+      "lang": "en",
+      "duration": 220,
+      "afterChange": {
+        "run": [],
+        "transform": "none",
+        "translate": "none"
+      },
+      "synchronized": true,
+      "afterFinished": "none"
+    },
+    {
+      "w": 430,
+      "lang": "ru",
+      "duration": 220,
+      "afterChange": {
+        "run": [],
+        "transform": "none",
+        "translate": "none"
+      },
+      "synchronized": true,
+      "afterFinished": "none"
+    },
+    {
+      "w": 430,
+      "lang": "en",
+      "duration": 220,
+      "afterChange": {
+        "run": [],
+        "transform": "none",
+        "translate": "none"
+      },
+      "synchronized": true,
+      "afterFinished": "none"
+    }
+  ],
+  "achievements": [
+    {
+      "w": 390,
+      "lang": "ru",
+      "motion": "reduce",
+      "input": "Enter",
+      "beforeTab": {
+        "id": "project-achievements",
+        "outline": "solid",
+        "y": 73.796875
+      },
+      "nextFocus": {
+        "tag": "A",
+        "href": "/contacts",
+        "after": true,
+        "blockedByFilter": false,
+        "scope": "footer"
+      }
+    },
+    {
+      "w": 390,
+      "lang": "ru",
+      "motion": "reduce",
+      "input": "tap",
+      "beforeTab": {
+        "id": "project-achievements",
+        "outline": "none",
+        "y": 73.796875
+      }
+    },
+    {
+      "w": 390,
+      "lang": "ru",
+      "motion": "no-preference",
+      "input": "Enter",
+      "beforeTab": {
+        "id": "project-achievements",
+        "outline": "solid",
+        "y": 73.796875
+      },
+      "nextFocus": {
+        "tag": "A",
+        "href": "/contacts",
+        "after": true,
+        "blockedByFilter": false,
+        "scope": "footer"
+      }
+    },
+    {
+      "w": 390,
+      "lang": "ru",
+      "motion": "no-preference",
+      "input": "tap",
+      "beforeTab": {
+        "id": "project-achievements",
+        "outline": "none",
+        "y": 73.796875
+      }
+    },
+    {
+      "w": 390,
+      "lang": "en",
+      "motion": "reduce",
+      "input": "Enter",
+      "beforeTab": {
+        "id": "project-achievements",
+        "outline": "solid",
+        "y": 74.421875
+      },
+      "nextFocus": {
+        "tag": "A",
+        "href": "/contacts",
+        "after": true,
+        "blockedByFilter": false,
+        "scope": "footer"
+      }
+    },
+    {
+      "w": 390,
+      "lang": "en",
+      "motion": "reduce",
+      "input": "tap",
+      "beforeTab": {
+        "id": "project-achievements",
+        "outline": "none",
+        "y": 74.421875
+      }
+    },
+    {
+      "w": 390,
+      "lang": "en",
+      "motion": "no-preference",
+      "input": "Enter",
+      "beforeTab": {
+        "id": "project-achievements",
+        "outline": "solid",
+        "y": 74.421875
+      },
+      "nextFocus": {
+        "tag": "A",
+        "href": "/contacts",
+        "after": true,
+        "blockedByFilter": false,
+        "scope": "footer"
+      }
+    },
+    {
+      "w": 390,
+      "lang": "en",
+      "motion": "no-preference",
+      "input": "tap",
+      "beforeTab": {
+        "id": "project-achievements",
+        "outline": "none",
+        "y": 74.421875
+      }
+    },
+    {
+      "w": 1440,
+      "lang": "ru",
+      "motion": "reduce",
+      "input": "Enter",
+      "beforeTab": {
+        "id": "project-achievements",
+        "outline": "solid",
+        "y": 85.921875
+      },
+      "nextFocus": {
+        "tag": "A",
+        "href": "/contacts",
+        "after": true,
+        "blockedByFilter": false,
+        "scope": "footer"
+      }
+    },
+    {
+      "w": 1440,
+      "lang": "ru",
+      "motion": "reduce",
+      "input": "click",
+      "beforeTab": {
+        "id": "project-achievements",
+        "outline": "none",
+        "y": 85.921875
+      }
+    },
+    {
+      "w": 1440,
+      "lang": "ru",
+      "motion": "no-preference",
+      "input": "Enter",
+      "beforeTab": {
+        "id": "project-achievements",
+        "outline": "solid",
+        "y": 85.921875
+      },
+      "nextFocus": {
+        "tag": "A",
+        "href": "/contacts",
+        "after": true,
+        "blockedByFilter": false,
+        "scope": "footer"
+      }
+    },
+    {
+      "w": 1440,
+      "lang": "ru",
+      "motion": "no-preference",
+      "input": "click",
+      "beforeTab": {
+        "id": "project-achievements",
+        "outline": "none",
+        "y": 85.921875
+      }
+    },
+    {
+      "w": 1440,
+      "lang": "en",
+      "motion": "reduce",
+      "input": "Enter",
+      "beforeTab": {
+        "id": "project-achievements",
+        "outline": "solid",
+        "y": 85.609375
+      },
+      "nextFocus": {
+        "tag": "A",
+        "href": "/contacts",
+        "after": true,
+        "blockedByFilter": false,
+        "scope": "footer"
+      }
+    },
+    {
+      "w": 1440,
+      "lang": "en",
+      "motion": "reduce",
+      "input": "click",
+      "beforeTab": {
+        "id": "project-achievements",
+        "outline": "none",
+        "y": 85.609375
+      }
+    },
+    {
+      "w": 1440,
+      "lang": "en",
+      "motion": "no-preference",
+      "input": "Enter",
+      "beforeTab": {
+        "id": "project-achievements",
+        "outline": "solid",
+        "y": 85.609375
+      },
+      "nextFocus": {
+        "tag": "A",
+        "href": "/contacts",
+        "after": true,
+        "blockedByFilter": false,
+        "scope": "footer"
+      }
+    },
+    {
+      "w": 1440,
+      "lang": "en",
+      "motion": "no-preference",
+      "input": "click",
+      "beforeTab": {
+        "id": "project-achievements",
+        "outline": "none",
+        "y": 85.609375
+      }
+    }
+  ],
+  "home": [
+    {
+      "w": 390,
+      "lang": "ru",
+      "approvedHero": true,
+      "interactiveNavigation": true
+    },
+    {
+      "w": 390,
+      "lang": "en",
+      "approvedHero": true,
+      "interactiveNavigation": true
+    },
+    {
+      "w": 1440,
+      "lang": "ru",
+      "approvedHero": true,
+      "interactiveNavigation": true
+    },
+    {
+      "w": 1440,
+      "lang": "en",
+      "approvedHero": true,
+      "interactiveNavigation": true
+    }
+  ],
+  "desktop": [
+    {
+      "w": 1440,
+      "lang": "ru",
+      "layoutIdentical": true,
+      "mouse": true,
+      "keyboardFocus": true
+    },
+    {
+      "w": 1440,
+      "lang": "en",
+      "layoutIdentical": true,
+      "mouse": true,
+      "keyboardFocus": true
+    }
+  ],
+  "touch": [
+    {
+      "width": 360,
+      "lang": "ru",
+      "home": true,
+      "stages": [
+        3,
+        2
+      ],
+      "menu": true,
+      "quiz": true,
+      "terminal": true,
+      "contactErrors": 3
+    },
+    {
+      "width": 360,
+      "lang": "en",
+      "home": true,
+      "stages": [
+        3,
+        2
+      ],
+      "menu": true,
+      "quiz": true,
+      "terminal": true,
+      "contactErrors": 3
+    },
+    {
+      "width": 768,
+      "lang": "ru",
+      "home": true,
+      "stages": [
+        3,
+        2
+      ],
+      "menu": true,
+      "quiz": true,
+      "terminal": true,
+      "contactErrors": 3
+    },
+    {
+      "width": 768,
+      "lang": "en",
+      "home": true,
+      "stages": [
+        3,
+        2
+      ],
+      "menu": true,
+      "quiz": true,
+      "terminal": true,
+      "contactErrors": 3
+    }
+  ],
+  "keyboardAndEMI": [
+    {
+      "w": 1440,
+      "l": "ru",
+      "name": "keyboard",
+      "details": {
+        "nav": [
+          true,
+          "solid",
+          "rgb(183, 210, 255)",
+          "2px"
+        ],
+        "language": [
+          true,
+          "solid",
+          "rgb(23, 36, 58)",
+          "2px"
+        ],
+        "radio": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "next": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "input": [
+          true,
+          "solid",
+          "rgb(168, 204, 255)",
+          "2px"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "w": 1440,
+      "l": "ru",
+      "name": "form",
+      "details": {
+        "name": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "email": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "message": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "submit": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "address": "info@college.edu.kg\n+996 226 14 22 22\n\nКыргызстан, Бишкек, ул. Сухэ-Батора, 23",
+        "cursors": [
+          "default",
+          "pointer",
+          "pointer",
+          "text",
+          "text",
+          "text",
+          "pointer"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "w": 1440,
+      "l": "ru",
+      "name": "EMI",
+      "details": [
+        [
+          "/",
+          495,
+          "Я тебя вижу!",
+          2
+        ],
+        [
+          "/technologies",
+          313,
+          "Я тебя вижу!",
+          8
+        ],
+        [
+          "/interactive",
+          319,
+          "Приятно познакомиться!",
+          9
+        ]
+      ],
+      "status": "PASS"
+    },
+    {
+      "w": 1440,
+      "l": "ru",
+      "name": "viewer",
+      "details": [
+        "contain",
+        "hidden",
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "w": 1440,
+      "l": "en",
+      "name": "keyboard",
+      "details": {
+        "nav": [
+          true,
+          "solid",
+          "rgb(183, 210, 255)",
+          "2px"
+        ],
+        "language": [
+          true,
+          "solid",
+          "rgb(212, 228, 255)",
+          "2px"
+        ],
+        "radio": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "next": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "input": [
+          true,
+          "solid",
+          "rgb(168, 204, 255)",
+          "2px"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "w": 1440,
+      "l": "en",
+      "name": "form",
+      "details": {
+        "name": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "email": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "message": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "submit": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "address": "info@college.edu.kg\n+996 226 14 22 22\n\n23 Sukhe-Bator Street, Bishkek, Kyrgyzstan",
+        "cursors": [
+          "default",
+          "pointer",
+          "pointer",
+          "text",
+          "text",
+          "text",
+          "pointer"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "w": 1440,
+      "l": "en",
+      "name": "EMI",
+      "details": [
+        [
+          "/",
+          495,
+          "Nice to meet you!",
+          2
+        ],
+        [
+          "/technologies",
+          313,
+          "I see you!",
+          8
+        ],
+        [
+          "/interactive",
+          291,
+          "I see you!",
+          9
+        ]
+      ],
+      "status": "PASS"
+    },
+    {
+      "w": 1440,
+      "l": "en",
+      "name": "viewer",
+      "details": [
+        "contain",
+        "hidden",
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "w": 360,
+      "l": "ru",
+      "name": "keyboard",
+      "details": {
+        "menu": [
+          true,
+          "solid",
+          "rgb(183, 210, 255)",
+          "2px"
+        ],
+        "language": [
+          true,
+          "solid",
+          "rgb(23, 36, 58)",
+          "2px"
+        ],
+        "nav": [
+          true,
+          "solid",
+          "rgb(183, 210, 255)",
+          "2px"
+        ],
+        "radio": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "next": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "input": [
+          true,
+          "solid",
+          "rgb(168, 204, 255)",
+          "2px"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "w": 360,
+      "l": "ru",
+      "name": "form",
+      "details": {
+        "name": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "email": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "message": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "submit": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "address": "info@college.edu.kg\n+996 226 14 22 22\n\nКыргызстан, Бишкек, ул. Сухэ-Батора, 23",
+        "cursors": [
+          "default",
+          "pointer",
+          "pointer",
+          "text",
+          "text",
+          "text",
+          "pointer"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "w": 360,
+      "l": "ru",
+      "name": "EMI",
+      "details": [
+        [
+          "/",
+          638,
+          "Я тебя вижу!",
+          2
+        ],
+        [
+          "/technologies",
+          525,
+          "Я тебя вижу!",
+          8
+        ],
+        [
+          "/interactive",
+          296,
+          "Приятно познакомиться!",
+          9
+        ]
+      ],
+      "status": "PASS"
+    },
+    {
+      "w": 360,
+      "l": "ru",
+      "name": "viewer",
+      "details": [
+        "contain",
+        "hidden",
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "w": 360,
+      "l": "en",
+      "name": "keyboard",
+      "details": {
+        "menu": [
+          true,
+          "solid",
+          "rgb(183, 210, 255)",
+          "2px"
+        ],
+        "language": [
+          true,
+          "solid",
+          "rgb(212, 228, 255)",
+          "2px"
+        ],
+        "nav": [
+          true,
+          "solid",
+          "rgb(183, 210, 255)",
+          "2px"
+        ],
+        "radio": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "next": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "input": [
+          true,
+          "solid",
+          "rgb(168, 204, 255)",
+          "2px"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "w": 360,
+      "l": "en",
+      "name": "form",
+      "details": {
+        "name": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "email": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "message": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "submit": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "address": "info@college.edu.kg\n+996 226 14 22 22\n\n23 Sukhe-Bator Street, Bishkek, Kyrgyzstan",
+        "cursors": [
+          "default",
+          "pointer",
+          "pointer",
+          "text",
+          "text",
+          "text",
+          "pointer"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "w": 360,
+      "l": "en",
+      "name": "EMI",
+      "details": [
+        [
+          "/",
+          612,
+          "I see you!",
+          2
+        ],
+        [
+          "/technologies",
+          500,
+          "Nice to meet you!",
+          8
+        ],
+        [
+          "/interactive",
+          296,
+          "Nice to meet you!",
+          9
+        ]
+      ],
+      "status": "PASS"
+    },
+    {
+      "w": 360,
+      "l": "en",
+      "name": "viewer",
+      "details": [
+        "contain",
+        "hidden",
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "w": 768,
+      "l": "ru",
+      "name": "keyboard",
+      "details": {
+        "menu": [
+          true,
+          "solid",
+          "rgb(183, 210, 255)",
+          "2px"
+        ],
+        "language": [
+          true,
+          "solid",
+          "rgb(23, 36, 58)",
+          "2px"
+        ],
+        "nav": [
+          true,
+          "solid",
+          "rgb(183, 210, 255)",
+          "2px"
+        ],
+        "radio": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "next": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "input": [
+          true,
+          "solid",
+          "rgb(168, 204, 255)",
+          "2px"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "w": 768,
+      "l": "ru",
+      "name": "form",
+      "details": {
+        "name": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "email": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "message": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "submit": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "address": "info@college.edu.kg\n+996 226 14 22 22\n\nКыргызстан, Бишкек, ул. Сухэ-Батора, 23",
+        "cursors": [
+          "default",
+          "pointer",
+          "pointer",
+          "text",
+          "text",
+          "text",
+          "pointer"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "w": 768,
+      "l": "ru",
+      "name": "EMI",
+      "details": [
+        [
+          "/",
+          405,
+          "Приятно познакомиться!",
+          2
+        ],
+        [
+          "/technologies",
+          392,
+          "Я тебя вижу!",
+          8
+        ],
+        [
+          "/interactive",
+          243,
+          "Приятно познакомиться!",
+          9
+        ]
+      ],
+      "status": "PASS"
+    },
+    {
+      "w": 768,
+      "l": "ru",
+      "name": "viewer",
+      "details": [
+        "contain",
+        "hidden",
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "w": 768,
+      "l": "en",
+      "name": "keyboard",
+      "details": {
+        "menu": [
+          true,
+          "solid",
+          "rgb(183, 210, 255)",
+          "2px"
+        ],
+        "language": [
+          true,
+          "solid",
+          "rgb(212, 228, 255)",
+          "2px"
+        ],
+        "nav": [
+          true,
+          "solid",
+          "rgb(183, 210, 255)",
+          "2px"
+        ],
+        "radio": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "next": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "input": [
+          true,
+          "solid",
+          "rgb(168, 204, 255)",
+          "2px"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "w": 768,
+      "l": "en",
+      "name": "form",
+      "details": {
+        "name": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "email": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "message": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "submit": [
+          true,
+          "solid",
+          "rgb(37, 99, 235)",
+          "2px"
+        ],
+        "address": "info@college.edu.kg\n+996 226 14 22 22\n\n23 Sukhe-Bator Street, Bishkek, Kyrgyzstan",
+        "cursors": [
+          "default",
+          "pointer",
+          "pointer",
+          "text",
+          "text",
+          "text",
+          "pointer"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "w": 768,
+      "l": "en",
+      "name": "EMI",
+      "details": [
+        [
+          "/",
+          405,
+          "Nice to meet you!",
+          2
+        ],
+        [
+          "/technologies",
+          368,
+          "I see you!",
+          8
+        ],
+        [
+          "/interactive",
+          218,
+          "Nice to meet you!",
+          9
+        ]
+      ],
+      "status": "PASS"
+    },
+    {
+      "w": 768,
+      "l": "en",
+      "name": "viewer",
+      "details": [
+        "contain",
+        "hidden",
+        true,
+        true
+      ],
+      "status": "PASS"
+    }
+  ],
+  "offlineEmptyFixtures": [
+    {
+      "lang": "ru",
+      "route": "/projects",
+      "keys": [
+        "emptyProjects",
+        "emptyAchievements",
+        "emptyStudents"
+      ],
+      "entries": 0,
+      "overflow": 0
+    },
+    {
+      "lang": "ru",
+      "route": "/teachers",
+      "keys": [
+        "emptyTeachers"
+      ],
+      "entries": 0,
+      "overflow": 0
+    },
+    {
+      "lang": "ru",
+      "route": "/news",
+      "keys": [
+        "emptyNews"
+      ],
+      "entries": 0,
+      "overflow": 0
+    },
+    {
+      "lang": "ru",
+      "route": "/career",
+      "keys": [],
+      "entries": 0,
+      "overflow": 0
+    },
+    {
+      "lang": "ru",
+      "route": "/",
+      "keys": [],
+      "entries": 0,
+      "overflow": 0
+    },
+    {
+      "lang": "en",
+      "route": "/projects",
+      "keys": [
+        "emptyProjects",
+        "emptyAchievements",
+        "emptyStudents"
+      ],
+      "entries": 0,
+      "overflow": 0
+    },
+    {
+      "lang": "en",
+      "route": "/teachers",
+      "keys": [
+        "emptyTeachers"
+      ],
+      "entries": 0,
+      "overflow": 0
+    },
+    {
+      "lang": "en",
+      "route": "/news",
+      "keys": [
+        "emptyNews"
+      ],
+      "entries": 0,
+      "overflow": 0
+    },
+    {
+      "lang": "en",
+      "route": "/career",
+      "keys": [],
+      "entries": 0,
+      "overflow": 0
+    },
+    {
+      "lang": "en",
+      "route": "/",
+      "keys": [],
+      "entries": 0,
+      "overflow": 0
+    }
+  ],
+  "previewRowsInOrder": [
+    [
+      1440,
+      [
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    ],
+    [
+      768,
+      [
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    ],
+    [
+      360,
+      [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ]
+    ]
+  ],
+  "axeVersion": "4.14.1",
+  "layout": [
+    {
+      "lang": "ru",
+      "route": "/",
+      "width": 360,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 29
+    },
+    {
+      "lang": "ru",
+      "route": "/",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 29
+    },
+    {
+      "lang": "ru",
+      "route": "/about",
+      "width": 360,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 28
+    },
+    {
+      "lang": "ru",
+      "route": "/about",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 28
+    },
+    {
+      "lang": "ru",
+      "route": "/curriculum",
+      "width": 360,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 30
+    },
+    {
+      "lang": "ru",
+      "route": "/curriculum",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 30
+    },
+    {
+      "lang": "ru",
+      "route": "/interactive",
+      "width": 360,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 31
+    },
+    {
+      "lang": "ru",
+      "route": "/interactive",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 31
+    },
+    {
+      "lang": "ru",
+      "route": "/teachers",
+      "width": 360,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 28
+    },
+    {
+      "lang": "ru",
+      "route": "/teachers",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 28
+    },
+    {
+      "lang": "ru",
+      "route": "/projects",
+      "width": 360,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 30
+    },
+    {
+      "lang": "ru",
+      "route": "/projects",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 30
+    },
+    {
+      "lang": "ru",
+      "route": "/technologies",
+      "width": 360,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 28
+    },
+    {
+      "lang": "ru",
+      "route": "/technologies",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 28
+    },
+    {
+      "lang": "ru",
+      "route": "/career",
+      "width": 360,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 32
+    },
+    {
+      "lang": "ru",
+      "route": "/career",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 32
+    },
+    {
+      "lang": "ru",
+      "route": "/news",
+      "width": 360,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 30
+    },
+    {
+      "lang": "ru",
+      "route": "/news",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 30
+    },
+    {
+      "lang": "ru",
+      "route": "/news/ai-open-lecture-2026",
+      "width": 360,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 26
+    },
+    {
+      "lang": "ru",
+      "route": "/news/ai-open-lecture-2026",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 26
+    },
+    {
+      "lang": "ru",
+      "route": "/contacts",
+      "width": 360,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 30
+    },
+    {
+      "lang": "ru",
+      "route": "/contacts",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 30
+    },
+    {
+      "lang": "ru",
+      "route": "/style-guide.html",
+      "width": 360,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 34
+    },
+    {
+      "lang": "ru",
+      "route": "/style-guide.html",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 34
+    },
+    {
+      "lang": "en",
+      "route": "/",
+      "width": 360,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 29
+    },
+    {
+      "lang": "en",
+      "route": "/",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 29
+    },
+    {
+      "lang": "en",
+      "route": "/about",
+      "width": 360,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 28
+    },
+    {
+      "lang": "en",
+      "route": "/about",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 28
+    },
+    {
+      "lang": "en",
+      "route": "/curriculum",
+      "width": 360,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 30
+    },
+    {
+      "lang": "en",
+      "route": "/curriculum",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 30
+    },
+    {
+      "lang": "en",
+      "route": "/interactive",
+      "width": 360,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 31
+    },
+    {
+      "lang": "en",
+      "route": "/interactive",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 31
+    },
+    {
+      "lang": "en",
+      "route": "/teachers",
+      "width": 360,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 28
+    },
+    {
+      "lang": "en",
+      "route": "/teachers",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 28
+    },
+    {
+      "lang": "en",
+      "route": "/projects",
+      "width": 360,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 30
+    },
+    {
+      "lang": "en",
+      "route": "/projects",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 30
+    },
+    {
+      "lang": "en",
+      "route": "/technologies",
+      "width": 360,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 28
+    },
+    {
+      "lang": "en",
+      "route": "/technologies",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 28
+    },
+    {
+      "lang": "en",
+      "route": "/career",
+      "width": 360,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 32
+    },
+    {
+      "lang": "en",
+      "route": "/career",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 32
+    },
+    {
+      "lang": "en",
+      "route": "/news",
+      "width": 360,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 30
+    },
+    {
+      "lang": "en",
+      "route": "/news",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 30
+    },
+    {
+      "lang": "en",
+      "route": "/news/ai-open-lecture-2026",
+      "width": 360,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 26
+    },
+    {
+      "lang": "en",
+      "route": "/news/ai-open-lecture-2026",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 26
+    },
+    {
+      "lang": "en",
+      "route": "/contacts",
+      "width": 360,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 30
+    },
+    {
+      "lang": "en",
+      "route": "/contacts",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passed": 30
+    }
+  ],
+  "overflowByWidth": [
+    {
+      "width": 320,
+      "cases": 23,
+      "max": 0
+    },
+    {
+      "width": 360,
+      "cases": 23,
+      "max": 0
+    },
+    {
+      "width": 768,
+      "cases": 23,
+      "max": 0
+    },
+    {
+      "width": 1440,
+      "cases": 23,
+      "max": 0
+    }
+  ],
+  "links": [
+    "https://college.edu.kg/about",
+    "https://college.edu.kg/student-life/internships",
+    "https://play.google.com/store/apps/details?id=com.easygo.mobile",
+    "https://webprograming-final.netlify.app/",
+    "https://webprograming-final.netlify.app/#main-content",
+    "https://webprograming-final.netlify.app/about",
+    "https://webprograming-final.netlify.app/about#main-content",
+    "https://webprograming-final.netlify.app/career",
+    "https://webprograming-final.netlify.app/career#main-content",
+    "https://webprograming-final.netlify.app/contacts",
+    "https://webprograming-final.netlify.app/contacts#contact-map",
+    "https://webprograming-final.netlify.app/contacts#main-content",
+    "https://webprograming-final.netlify.app/curriculum",
+    "https://webprograming-final.netlify.app/curriculum#main-content",
+    "https://webprograming-final.netlify.app/interactive",
+    "https://webprograming-final.netlify.app/interactive#it-challenge",
+    "https://webprograming-final.netlify.app/interactive#main-content",
+    "https://webprograming-final.netlify.app/interactive#se-terminal",
+    "https://webprograming-final.netlify.app/news",
+    "https://webprograming-final.netlify.app/news#main-content",
+    "https://webprograming-final.netlify.app/news/ai-open-lecture-2026",
+    "https://webprograming-final.netlify.app/news/ai-open-lecture-2026#main-content",
+    "https://webprograming-final.netlify.app/news/icpc-2026",
+    "https://webprograming-final.netlify.app/news/malaysia-education-fair-2026",
+    "https://webprograming-final.netlify.app/news/math-olympiad-2026",
+    "https://webprograming-final.netlify.app/news/student-day-2026",
+    "https://webprograming-final.netlify.app/news/zharatman-hackathon-2026",
+    "https://webprograming-final.netlify.app/projects",
+    "https://webprograming-final.netlify.app/projects#main-content",
+    "https://webprograming-final.netlify.app/projects#project-achievements",
+    "https://webprograming-final.netlify.app/style-guide.html#cards",
+    "https://webprograming-final.netlify.app/style-guide.html#components",
+    "https://webprograming-final.netlify.app/style-guide.html#fields",
+    "https://webprograming-final.netlify.app/style-guide.html#guide-main",
+    "https://webprograming-final.netlify.app/style-guide.html#motion",
+    "https://webprograming-final.netlify.app/style-guide.html#palette",
+    "https://webprograming-final.netlify.app/teachers",
+    "https://webprograming-final.netlify.app/teachers#main-content",
+    "https://webprograming-final.netlify.app/technologies",
+    "https://webprograming-final.netlify.app/technologies#main-content",
+    "https://webprograming-final.netlify.app/technologies#tech-git",
+    "https://webprograming-final.netlify.app/technologies#tech-javascript",
+    "https://webprograming-final.netlify.app/technologies#tech-node",
+    "https://webprograming-final.netlify.app/technologies#tech-python",
+    "https://webprograming-final.netlify.app/technologies#tech-react",
+    "https://webprograming-final.netlify.app/technologies#tech-sql",
+    "https://webprograming-final.netlify.app/technologies#tech-typescript",
+    "https://webprograming-final.netlify.app/technologies#tech-vitest",
+    "https://www.google.com/maps/search/?api=1&query=Engineering+College+LA%2C+Suhe+Bator+23%2C+Bishkek",
+    "mailto:info@college.edu.kg",
+    "tel:+996226142222"
+  ],
+  "images": 33,
+  "network": {
+    "initialConnectionClosed": "/curriculum",
+    "initialTimeouts": [
+      "/interactive",
+      "/curriculum",
+      "/teachers"
+    ],
+    "forcedImageLoadErrors": [
+      [
+        "net::ERR_HTTP2_PROTOCOL_ERROR",
+        "https://webprograming-final.netlify.app/images/achievements/icpc-2026-awards.webp"
+      ],
+      [
+        "net::ERR_HTTP2_PROTOCOL_ERROR",
+        "https://webprograming-final.netlify.app/images/achievements/technofest-2026.webp"
+      ],
+      [
+        "net::ERR_HTTP2_PROTOCOL_ERROR",
+        "https://webprograming-final.netlify.app/images/achievements/nfactorial-2026.webp"
+      ],
+      [
+        "net::ERR_HTTP2_PROTOCOL_ERROR",
+        "https://webprograming-final.netlify.app/images/news/zharatman-2026.webp"
+      ],
+      [
+        "net::ERR_HTTP2_PROTOCOL_ERROR",
+        "https://webprograming-final.netlify.app/images/achievements/alatoo-hub-battle-2026.webp"
+      ],
+      [
+        "net::ERR_HTTP2_PROTOCOL_ERROR",
+        "https://webprograming-final.netlify.app/images/news/icpc-2026-team.webp"
+      ],
+      [
+        "net::ERR_HTTP2_PROTOCOL_ERROR",
+        "https://webprograming-final.netlify.app/images/news/ai-open-lecture-2026.webp"
+      ],
+      [
+        "net::ERR_HTTP2_PROTOCOL_ERROR",
+        "https://webprograming-final.netlify.app/images/news/student-day-2026.webp"
+      ]
+    ],
+    "repeatErrors": [
+      [
+        "net::ERR_ABORTED",
+        "https://www.openstreetmap.org/assets/embed-9b9799083392a82674cc2f6d9b8aaf3b727e893232ac8a0ec27cb046cb4777f7.js"
+      ]
+    ],
+    "rapidNavigationAborts": [
+      [
+        "https://webprograming-final.netlify.app/favicon.svg?v=ec",
+        "net::ERR_ABORTED"
+      ],
+      [
+        "https://webprograming-final.netlify.app/images/projects/ecobrew.webp",
+        "net::ERR_ABORTED"
+      ],
+      [
+        "https://webprograming-final.netlify.app/images/achievements/alatoo-hub-battle-2026.webp",
+        "net::ERR_ABORTED"
+      ],
+      [
+        "https://webprograming-final.netlify.app/images/news/ai-open-lecture-2026.webp",
+        "net::ERR_ABORTED"
+      ]
+    ]
+  }
+}

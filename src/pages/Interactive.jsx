@@ -35,10 +35,6 @@ export default function Interactive() {
             title={t('nav.interactive')}
             description={t('interactive.description')}
         >
-            <nav className="interactive-jump" aria-label={t('interactive.onPage')}>
-                <a href="#it-challenge" lang="en" translate="no">IT Challenge</a>
-                <a href="#se-terminal" lang="en" translate="no">SE Terminal</a>
-            </nav>
             <div className="interactive-grid emi-interactive-grid" onFocusCapture={observePanel} onPointerDownCapture={observePanel}>
                 <Challenge questions={challengeQuestions} onReaction={(event, options) => cue('challenge', event, options)} />
                 <Terminal

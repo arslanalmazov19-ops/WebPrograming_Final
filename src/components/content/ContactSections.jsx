@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next';
-import { Mail, MapPin, Phone } from 'lucide-react';
+import { ArrowUpRight, Mail, MapPin, Phone } from 'lucide-react';
 import Link from '../SiteLink';
 
 export function ContactDetails({ contacts }) {
@@ -11,7 +11,9 @@ export function ContactDetails({ contacts }) {
                 <a href={'tel:' + contacts.phone.value}><Phone size={21} aria-hidden="true" />{contacts.phone.label}</a>
                 <p><MapPin size={21} aria-hidden="true" />{t(contacts.address)}</p>
             </address>
-            <a className="editorial-link" href={contacts.sourceUrl}>{t('contacts.official')}</a>
+            <a className="editorial-link" href={contacts.sourceUrl}>
+                {t('contacts.official')} <ArrowUpRight size={16} aria-hidden="true" />
+            </a>
         </div>
     );
 }
@@ -20,7 +22,9 @@ export function CollegeMap({ mapUrl, mapEmbedUrl }) {
     const { t } = useTranslation();
     return (
         <div className="college-map">
-            <a className="editorial-link" href={mapUrl}>{t('contacts.openMap')}</a>
+            <a className="editorial-link" href={mapUrl}>
+                {t('contacts.openMap')} <ArrowUpRight size={16} aria-hidden="true" />
+            </a>
             {mapEmbedUrl ? (
                 <iframe
                     src={mapEmbedUrl}

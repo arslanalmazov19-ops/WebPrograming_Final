@@ -1,9 +1,9 @@
 # Software Requirements Specification: Software Engineering at Engineering College
 
 **Project:** WebPrograming_Final  
-**Revision:** v2 after independent AI review, 6 December 2026  
+**Revision:** v3, 13 December 2026, incorporating the project owner's decisions on FR-02, FR-04 and FR-09\
 **Basis:** [Live Netlify site](https://webprograming-final.netlify.app/), [project repository](https://github.com/arslanalmazov19-ops/WebPrograming_Final) and the [OCS assignment](https://ocs.college.edu.kg/mod/assign/view.php?id=9375).  
-**Review status:** Independent AI findings are recorded in [the review log](srs-review.md); remaining team decisions are marked below. “To clarify” denotes an unconfirmed team decision. “Must” describes required behavior, not a claim that it is already deployed.
+**Review status:** The [review log](srs-review.md) preserves the v1-to-v2 review and records the owner's later decisions. “To clarify” denotes an unconfirmed team decision. “Must” describes required behavior.
 
 ## 1. Goal and audience
 
@@ -32,15 +32,16 @@ MoSCoW: **Must** = release requirement; **Should** = important if time permits; 
 **FR-01 [Must] — Program navigation (US-01).** The home page shall link to the program overview, curriculum, interactive page and contacts. The program overview shall describe the SE program and expected graduate skills.  
 **Acceptance:** Given Home is open, when I activate any entry in this test set, then I see its destination and the corresponding page heading: About the Program → `/about` (program overview and graduate skills), Curriculum → `/curriculum`, Interactive → `/interactive`, Contact → `/contacts`. Run once for each entry.
 
-**FR-02 [Must] — Curriculum stages (US-02).** The curriculum page shall display three stages and present the selected stage’s learning topics and milestones.  
-**Acceptance:** Given a different curriculum stage is selected, when I select Year 1, Year 2 or Year 3, then that year is marked selected and the visible topics and milestones match its reference dataset. Run once for each year. Verify rendering against the project dataset now; approval of its official curriculum claims remains to clarify.
+**FR-02 [Must] — Curriculum stages (US-02).** The curriculum page shall display the two Software Engineering stages, Year 2 and Year 3, and present the selected stage’s learning topics and milestones. Year 1 is general education and falls outside the program-specific roadmap.
+
+**Acceptance:** Given one of the two stages is selected, when I select the other stage, then that year is marked selected and the visible topics and milestones match its reference dataset. Run once for each year in the roadmap. Verify that the controls offer exactly Year 2 and Year 3 and that the page contains no Year 1 subjects.
 
 **FR-03 [Must] — Language switching (US-04).** The language control shall offer RU and EN, update navigation, translated headings and EMI dialogue without leaving the current route, and retain the choice on refresh. The site shall start in Russian when there is no supported saved selection.
 
 **Acceptance:** Given Home, Curriculum, Interactive or Contact is open, when I select RU or EN, then the route is unchanged, the current navigation labels and page heading use the selected language, and the HTML language is respectively `ru` or `en`. Where EMI is present, her dialogue uses the selected language. Refresh preserves either supported choice. An unsupported saved value is replaced with `ru`. Run the matrix for all four routes and both languages on the release host.
 
 **FR-04 [Must] — Admissions contact (US-03).** The home page shall provide an admissions link to the contact page, which shall display the college’s official contact information. It shall not begin an online admission application.  
-**Acceptance:** Given Home is open, when I select **Learn About Admissions**, then `/contacts` opens, displays the college email address as selectable text and a link to that same address, and does not display an application form. Verify the address against the college-approved reference before release; the approver is to clarify. A phone number or address may be published after verification but is not an FR-04 pass criterion.
+**Acceptance:** Given Home is open, when I select **Learn About Admissions**, then `/contacts` opens, displays the college email address as selectable text and a link to that same address, and does not display an application form. Verify the address against a college-approved reference before release. The [decision log](srs-review.md#project-owner-decisions--13-december-2026) records the owner's confirmation of the displayed details and the status of independent institutional evidence. A phone number or address may be published after verification but is not an FR-04 pass criterion.
 
 **FR-05 [Must] — Quiz (US-05).** IT Challenge shall present eight multiple-choice questions, show the current question number out of eight, and report a score with answer explanations after completion.  
 **Acceptance:** Given any of the eight questions is shown without an answer selected, when I try to advance or finish, then the action is unavailable and the indicator still reads Question N of 8 for the current item. Given the documented quiz answer key and an attempt with exactly six correct answers, when I finish after selecting an answer to question 8, then the score is 6/8 and the review shows the selected answer, correct answer and a non-empty explanation for each of the eight questions.
@@ -57,7 +58,7 @@ MoSCoW: **Must** = release requirement; **Should** = important if time permits; 
 | ID and priority | Requirement |
 | --- | --- |
 | FR-08 [Should] | Require name, email and message. Valid input shall prepare a draft addressed to the displayed college email and include the visitor’s name, reply address and message; do not send or store it on the site. If a field is empty or the email is invalid, show the field error without opening a draft. Keep the college email visible and selectable as a fallback if no mail app opens. |
-| FR-09 [Should] | Group technologies by subject and present the selected technology’s short description. |
+| FR-09 [Should] | Group technologies by subject and show their short descriptions. The Technologies header shall provide eight anchor links to the corresponding descriptions on the same page. |
 | FR-10 [Should] | If no projects are published, show a “No projects published yet” state on initial load. Otherwise show project categories; a filter with no matches shall display a distinct no-results message and allow the visitor to clear the filter. |
 | FR-11 [Should] | List published news and allow a visitor to open an individual published article. If none is published, show an explicit empty state. |
 | FR-12 [Should] | Show teacher profiles and student achievements only when verified records exist. An empty collection shall display a localised message instead of invented profiles or achievements. |
@@ -66,9 +67,11 @@ MoSCoW: **Must** = release requirement; **Should** = important if time permits; 
 | FR-15 [Could] | The quiz may provide a restart control that clears the previous attempt and returns to question 1. |
 | FR-16 [Won't] | This release will not add website accounts, online application submission, quiz leaderboards or a content administration panel. |
 
-### Release planning check
+**FR-09 acceptance:** Given the Technologies page is open, when I activate any of the eight links in the header with a pointer or Enter, then I remain on `/technologies` and focus moves to the matching technology heading beside its existing short description. Run once for each link in RU and EN and verify that the descriptions are grouped by subject.
 
-These are provisional QA and document-work estimates, not a team commitment or a production test report.
+### Release planning snapshot from v2 — 6 December 2026
+
+The table preserves the provisional estimates and observations from the v2 review. The [retrospective plan](PLAN.md) records the current status and evidence.
 
 | Must | Current evidence | Provisional remaining effort |
 | --- | --- | --- |
@@ -98,8 +101,8 @@ At the start of the three-week window, assign the curriculum approver, email ver
 | --- | --- |
 | `/` | Program introduction, admissions link, highlights, content previews and links to Interactive and Curriculum. |
 | `/about` | Program description, benefits and expected graduate skills. |
-| `/curriculum` | Three-stage interactive learning roadmap. |
-| `/technologies` | Languages, development frameworks and tools by subject. |
+| `/curriculum` | Interactive roadmap for Software Engineering Years 2 and 3. |
+| `/technologies` | Languages, frameworks and tools by subject, with eight header links to the matching descriptions. |
 | `/teachers` | Published instructor profiles or an empty state. |
 | `/career` | General career overview; verified role and opportunity examples are optional (FR-14). |
 | `/projects` | Student projects by category and published achievements. |
@@ -110,7 +113,7 @@ At the start of the three-week window, assign the curriculum approver, email ver
 
 ## 6. Data and content
 
-- Base the program overview, curriculum and admissions information on college-approved material. The roadmap is illustrative until the team confirms the official curriculum source and an approver.
+- Base the program overview, curriculum and admissions information on college-approved material. The owner confirmed that the roadmap covers the two program-specific years. Keep the [content team's source record](content-plan.md) with the published curriculum and verify changes to individual topics and milestones against the reference material.
 - Store translated interface strings in the project’s locale files and content records in its data modules. See the [content guide](https://github.com/arslanalmazov19-ops/WebPrograming_Final/blob/main/docs/content-guide.md) for record placement and image metadata.
 - Publish teacher and student profiles, photographs, projects, achievements and news only after checking source, permission and accuracy. Keep unavailable records unpublished and show the applicable empty state. Do not invent names, dates, images or news to fill gaps.
 - Use the official college contact details for admissions. The visitor’s email client, not the website, handles final sending.
