@@ -61,6 +61,7 @@ function Home() {
                     entries={achievements}
                     emptyMessage={t('content.emptyAchievements')}
                     link={{ to: '/projects#project-achievements', label: t('home.viewAchievements') }}
+                    getLink={id => '/projects#achievement-' + id}
                 />
 
                 <PreviewSection

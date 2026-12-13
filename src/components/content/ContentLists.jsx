@@ -1,4 +1,5 @@
 import { useTranslation } from 'react-i18next';
+import { useLocation } from 'react-router-dom';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import { languages } from '../../i18n';
 import { localizeEntry } from '../../data/localizeEntry';
@@ -57,8 +58,9 @@ export function ProfileGrid({ profiles, emptyMessage, kind }) {
     );
 }
 
-export function EntryList({ entries, emptyMessage, categories = [], getRoute, layout = 'grid', kind, renderImage }) {
+export function EntryList({ entries, emptyMessage, categories = [], getRoute, layout = 'grid', kind, renderImage, anchorPrefix }) {
     const { t, i18n } = useTranslation();
+    const { hash } = useLocation();
     if (!entries.length) return kind
         ? <ContentPlaceholder kind={kind} message={emptyMessage} />
         : <p className="editorial-empty">{emptyMessage}</p>;
@@ -69,7 +71,11 @@ export function EntryList({ entries, emptyMessage, categories = [], getRoute, la
                 const { id, title, summary, image, date, category, url, author } = localizeEntry(entry, i18n.resolvedLanguage);
                 const label = categories.find(item => item.id === category)?.label;
                 return (
-                    <li key={id}>
+                    <li
+                        key={id}
+                        id={anchorPrefix ? anchorPrefix + id : undefined}
+                        className={anchorPrefix && hash === '#' + anchorPrefix + id ? 'entry-targeted' : undefined}
+                    >
                         <article className={kind === 'partner' ? 'entry entry-partner' : 'entry'}>
                             {image
                                 ? renderImage?.({ id, image, title }) ?? <ContentImage image={image} className="entry-image" />

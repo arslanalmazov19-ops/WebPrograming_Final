@@ -18,7 +18,7 @@ export default function Projects() {
             </div>
             <div className="editorial-reveal">
                 <ProgramSection id="project-achievements" title={t('projects.achievements')} focusableHeading>
-                    <EntryList entries={achievements} kind="achievement" emptyMessage={t('content.emptyAchievements')} layout="feed" />
+                    <EntryList entries={achievements} kind="achievement" emptyMessage={t('content.emptyAchievements')} layout="feed" anchorPrefix="achievement-" />
                 </ProgramSection>
             </div>
             <div className="editorial-reveal">
