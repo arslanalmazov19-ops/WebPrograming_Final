@@ -1,0 +1,752 @@
+{
+  "date": "2026-12-13",
+  "browser": "Chrome 159.0.8154.58",
+  "touchInput": "Chrome DevTools Protocol, emulation",
+  "baseline": "0764a43",
+  "fixes": {
+    "carousel": "2e157f1",
+    "achievementsFocus": "cd9bda8"
+  },
+  "swipeThenTap": {
+    "before": {
+      "width": 390,
+      "language": "ru",
+      "attempts": 22,
+      "misses": 22,
+      "eventSequenceOnArrow": [
+        "pointerdown",
+        "touchstart",
+        "gotpointercapture",
+        "pointerup",
+        "lostpointercapture",
+        "touchend"
+      ]
+    },
+    "after": {
+      "cases": [
+        {
+          "w": 320,
+          "lang": "ru",
+          "firstTaps": 20,
+          "resetToFirst": 12,
+          "consecutivePairs": 8,
+          "rapidSwipes": 3,
+          "shortSwipeIgnored": true,
+          "swipeEndingOnArrowSuppressed": true,
+          "verticalScroll": true,
+          "wrap": true,
+          "counterAndProfile": true,
+          "keyboardAndFocus": true,
+          "arrow": [
+            44,
+            44
+          ],
+          "noOverflow": true
+        },
+        {
+          "w": 320,
+          "lang": "en",
+          "firstTaps": 20,
+          "resetToFirst": 12,
+          "consecutivePairs": 8,
+          "rapidSwipes": 3,
+          "shortSwipeIgnored": true,
+          "swipeEndingOnArrowSuppressed": true,
+          "verticalScroll": true,
+          "wrap": true,
+          "counterAndProfile": true,
+          "keyboardAndFocus": true,
+          "arrow": [
+            44,
+            44
+          ],
+          "noOverflow": true
+        },
+        {
+          "w": 360,
+          "lang": "ru",
+          "firstTaps": 20,
+          "resetToFirst": 12,
+          "consecutivePairs": 8,
+          "rapidSwipes": 3,
+          "shortSwipeIgnored": true,
+          "swipeEndingOnArrowSuppressed": true,
+          "verticalScroll": true,
+          "wrap": true,
+          "counterAndProfile": true,
+          "keyboardAndFocus": true,
+          "arrow": [
+            44,
+            44
+          ],
+          "noOverflow": true
+        },
+        {
+          "w": 360,
+          "lang": "en",
+          "firstTaps": 20,
+          "resetToFirst": 12,
+          "consecutivePairs": 8,
+          "rapidSwipes": 3,
+          "shortSwipeIgnored": true,
+          "swipeEndingOnArrowSuppressed": true,
+          "verticalScroll": true,
+          "wrap": true,
+          "counterAndProfile": true,
+          "keyboardAndFocus": true,
+          "arrow": [
+            44,
+            44
+          ],
+          "noOverflow": true
+        },
+        {
+          "w": 390,
+          "lang": "ru",
+          "firstTaps": 20,
+          "resetToFirst": 12,
+          "consecutivePairs": 8,
+          "rapidSwipes": 3,
+          "shortSwipeIgnored": true,
+          "swipeEndingOnArrowSuppressed": true,
+          "verticalScroll": true,
+          "wrap": true,
+          "counterAndProfile": true,
+          "keyboardAndFocus": true,
+          "arrow": [
+            44,
+            44
+          ],
+          "noOverflow": true
+        },
+        {
+          "w": 390,
+          "lang": "en",
+          "firstTaps": 20,
+          "resetToFirst": 12,
+          "consecutivePairs": 8,
+          "rapidSwipes": 3,
+          "shortSwipeIgnored": true,
+          "swipeEndingOnArrowSuppressed": true,
+          "verticalScroll": true,
+          "wrap": true,
+          "counterAndProfile": true,
+          "keyboardAndFocus": true,
+          "arrow": [
+            44,
+            44
+          ],
+          "noOverflow": true
+        },
+        {
+          "w": 412,
+          "lang": "ru",
+          "firstTaps": 20,
+          "resetToFirst": 12,
+          "consecutivePairs": 8,
+          "rapidSwipes": 3,
+          "shortSwipeIgnored": true,
+          "swipeEndingOnArrowSuppressed": true,
+          "verticalScroll": true,
+          "wrap": true,
+          "counterAndProfile": true,
+          "keyboardAndFocus": true,
+          "arrow": [
+            44,
+            44
+          ],
+          "noOverflow": true
+        },
+        {
+          "w": 412,
+          "lang": "en",
+          "firstTaps": 20,
+          "resetToFirst": 12,
+          "consecutivePairs": 8,
+          "rapidSwipes": 3,
+          "shortSwipeIgnored": true,
+          "swipeEndingOnArrowSuppressed": true,
+          "verticalScroll": true,
+          "wrap": true,
+          "counterAndProfile": true,
+          "keyboardAndFocus": true,
+          "arrow": [
+            44,
+            44
+          ],
+          "noOverflow": true
+        },
+        {
+          "w": 430,
+          "lang": "ru",
+          "firstTaps": 20,
+          "resetToFirst": 12,
+          "consecutivePairs": 8,
+          "rapidSwipes": 3,
+          "shortSwipeIgnored": true,
+          "swipeEndingOnArrowSuppressed": true,
+          "verticalScroll": true,
+          "wrap": true,
+          "counterAndProfile": true,
+          "keyboardAndFocus": true,
+          "arrow": [
+            44,
+            44
+          ],
+          "noOverflow": true
+        },
+        {
+          "w": 430,
+          "lang": "en",
+          "firstTaps": 20,
+          "resetToFirst": 12,
+          "consecutivePairs": 8,
+          "rapidSwipes": 3,
+          "shortSwipeIgnored": true,
+          "swipeEndingOnArrowSuppressed": true,
+          "verticalScroll": true,
+          "wrap": true,
+          "counterAndProfile": true,
+          "keyboardAndFocus": true,
+          "arrow": [
+            44,
+            44
+          ],
+          "noOverflow": true
+        }
+      ],
+      "total": 200,
+      "failures": 0,
+      "exampleAt390Ru": [
+        {
+          "event": "pointerup",
+          "target": "slide",
+          "counter": "1 / 14"
+        },
+        {
+          "event": "lostpointercapture",
+          "target": "slide",
+          "counter": "2 / 14"
+        },
+        {
+          "event": "touchend",
+          "target": "slide",
+          "counter": "2 / 14"
+        },
+        {
+          "event": "pointerup",
+          "target": "arrow",
+          "counter": "2 / 14"
+        },
+        {
+          "event": "lostpointercapture",
+          "target": "arrow",
+          "counter": "2 / 14"
+        },
+        {
+          "event": "touchend",
+          "target": "arrow",
+          "counter": "2 / 14"
+        },
+        {
+          "event": "click",
+          "target": "arrow",
+          "counter": "2 / 14"
+        }
+      ]
+    }
+  },
+  "reducedMotion": {
+    "before": {
+      "before": {
+        "run": [
+          {
+            "type": "CSSTransition",
+            "state": "running",
+            "duration": 160,
+            "transform": [
+              null,
+              null
+            ]
+          },
+          {
+            "type": "Animation",
+            "state": "running",
+            "duration": 220,
+            "transform": [
+              "translateX(28px)",
+              "none"
+            ]
+          }
+        ],
+        "transform": "matrix(1, 0, 0, 1, 28, 0)",
+        "translate": "-48px"
+      },
+      "during": {
+        "run": [
+          {
+            "type": "Animation",
+            "state": "running",
+            "duration": 220,
+            "transform": [
+              "translateX(28px)",
+              "none"
+            ]
+          }
+        ],
+        "transform": "matrix(1, 0, 0, 1, 15.4336, 0)",
+        "translate": "none"
+      },
+      "index": 2
+    },
+    "after": [
+      {
+        "width": 320,
+        "language": "ru",
+        "animationCountWithPreferenceAlreadyReduced": 0,
+        "activeSlideDuration": 220,
+        "animationCountAfterSwitchToReduced": 0,
+        "transformAfterSwitchToReduced": "none",
+        "resumedSlideDuration": 220,
+        "animationCountAfterSwitchWhenFinished": 0,
+        "synchronized": true
+      },
+      {
+        "width": 320,
+        "language": "en",
+        "animationCountWithPreferenceAlreadyReduced": 0,
+        "activeSlideDuration": 220,
+        "animationCountAfterSwitchToReduced": 0,
+        "transformAfterSwitchToReduced": "none",
+        "resumedSlideDuration": 220,
+        "animationCountAfterSwitchWhenFinished": 0,
+        "synchronized": true
+      },
+      {
+        "width": 360,
+        "language": "ru",
+        "animationCountWithPreferenceAlreadyReduced": 0,
+        "activeSlideDuration": 220,
+        "animationCountAfterSwitchToReduced": 0,
+        "transformAfterSwitchToReduced": "none",
+        "resumedSlideDuration": 220,
+        "animationCountAfterSwitchWhenFinished": 0,
+        "synchronized": true
+      },
+      {
+        "width": 360,
+        "language": "en",
+        "animationCountWithPreferenceAlreadyReduced": 0,
+        "activeSlideDuration": 220,
+        "animationCountAfterSwitchToReduced": 0,
+        "transformAfterSwitchToReduced": "none",
+        "resumedSlideDuration": 220,
+        "animationCountAfterSwitchWhenFinished": 0,
+        "synchronized": true
+      },
+      {
+        "width": 390,
+        "language": "ru",
+        "animationCountWithPreferenceAlreadyReduced": 0,
+        "activeSlideDuration": 220,
+        "animationCountAfterSwitchToReduced": 0,
+        "transformAfterSwitchToReduced": "none",
+        "resumedSlideDuration": 220,
+        "animationCountAfterSwitchWhenFinished": 0,
+        "synchronized": true
+      },
+      {
+        "width": 390,
+        "language": "en",
+        "animationCountWithPreferenceAlreadyReduced": 0,
+        "activeSlideDuration": 220,
+        "animationCountAfterSwitchToReduced": 0,
+        "transformAfterSwitchToReduced": "none",
+        "resumedSlideDuration": 220,
+        "animationCountAfterSwitchWhenFinished": 0,
+        "synchronized": true
+      },
+      {
+        "width": 412,
+        "language": "ru",
+        "animationCountWithPreferenceAlreadyReduced": 0,
+        "activeSlideDuration": 220,
+        "animationCountAfterSwitchToReduced": 0,
+        "transformAfterSwitchToReduced": "none",
+        "resumedSlideDuration": 220,
+        "animationCountAfterSwitchWhenFinished": 0,
+        "synchronized": true
+      },
+      {
+        "width": 412,
+        "language": "en",
+        "animationCountWithPreferenceAlreadyReduced": 0,
+        "activeSlideDuration": 220,
+        "animationCountAfterSwitchToReduced": 0,
+        "transformAfterSwitchToReduced": "none",
+        "resumedSlideDuration": 220,
+        "animationCountAfterSwitchWhenFinished": 0,
+        "synchronized": true
+      },
+      {
+        "width": 430,
+        "language": "ru",
+        "animationCountWithPreferenceAlreadyReduced": 0,
+        "activeSlideDuration": 220,
+        "animationCountAfterSwitchToReduced": 0,
+        "transformAfterSwitchToReduced": "none",
+        "resumedSlideDuration": 220,
+        "animationCountAfterSwitchWhenFinished": 0,
+        "synchronized": true
+      },
+      {
+        "width": 430,
+        "language": "en",
+        "animationCountWithPreferenceAlreadyReduced": 0,
+        "activeSlideDuration": 220,
+        "animationCountAfterSwitchToReduced": 0,
+        "transformAfterSwitchToReduced": "none",
+        "resumedSlideDuration": 220,
+        "animationCountAfterSwitchWhenFinished": 0,
+        "synchronized": true
+      }
+    ]
+  },
+  "achievementsFocus": {
+    "before": [
+      {
+        "w": 390,
+        "lang": "ru",
+        "active": {
+          "id": "main-content",
+          "tag": "MAIN"
+        },
+        "scroll": 73.796875,
+        "nextFocus": {
+          "id": "",
+          "tag": "BUTTON",
+          "above": true
+        }
+      },
+      {
+        "w": 390,
+        "lang": "en",
+        "active": {
+          "id": "main-content",
+          "tag": "MAIN"
+        },
+        "scroll": 74.421875,
+        "nextFocus": {
+          "id": "",
+          "tag": "BUTTON",
+          "above": true
+        }
+      },
+      {
+        "w": 1440,
+        "lang": "ru",
+        "active": {
+          "id": "main-content",
+          "tag": "MAIN"
+        },
+        "scroll": 85.921875,
+        "nextFocus": {
+          "id": "",
+          "tag": "BUTTON",
+          "above": true
+        }
+      },
+      {
+        "w": 1440,
+        "lang": "en",
+        "active": {
+          "id": "main-content",
+          "tag": "MAIN"
+        },
+        "scroll": 85.609375,
+        "nextFocus": {
+          "id": "",
+          "tag": "BUTTON",
+          "above": true
+        }
+      }
+    ],
+    "after": [
+      {
+        "w": 390,
+        "lang": "ru",
+        "motion": "reduce",
+        "input": "Enter",
+        "beforeTab": {
+          "id": "project-achievements",
+          "outline": "solid",
+          "y": 73.796875
+        },
+        "nextFocus": {
+          "tag": "A",
+          "href": "/contacts",
+          "after": true,
+          "blockedByFilter": false,
+          "scope": "footer"
+        }
+      },
+      {
+        "w": 390,
+        "lang": "ru",
+        "motion": "reduce",
+        "input": "tap",
+        "beforeTab": {
+          "id": "project-achievements",
+          "outline": "none",
+          "y": 73.796875
+        }
+      },
+      {
+        "w": 390,
+        "lang": "ru",
+        "motion": "no-preference",
+        "input": "Enter",
+        "beforeTab": {
+          "id": "project-achievements",
+          "outline": "solid",
+          "y": 73.796875
+        },
+        "nextFocus": {
+          "tag": "A",
+          "href": "/contacts",
+          "after": true,
+          "blockedByFilter": false,
+          "scope": "footer"
+        }
+      },
+      {
+        "w": 390,
+        "lang": "ru",
+        "motion": "no-preference",
+        "input": "tap",
+        "beforeTab": {
+          "id": "project-achievements",
+          "outline": "none",
+          "y": 73.796875
+        }
+      },
+      {
+        "w": 390,
+        "lang": "en",
+        "motion": "reduce",
+        "input": "Enter",
+        "beforeTab": {
+          "id": "project-achievements",
+          "outline": "solid",
+          "y": 74.421875
+        },
+        "nextFocus": {
+          "tag": "A",
+          "href": "/contacts",
+          "after": true,
+          "blockedByFilter": false,
+          "scope": "footer"
+        }
+      },
+      {
+        "w": 390,
+        "lang": "en",
+        "motion": "reduce",
+        "input": "tap",
+        "beforeTab": {
+          "id": "project-achievements",
+          "outline": "none",
+          "y": 74.421875
+        }
+      },
+      {
+        "w": 390,
+        "lang": "en",
+        "motion": "no-preference",
+        "input": "Enter",
+        "beforeTab": {
+          "id": "project-achievements",
+          "outline": "solid",
+          "y": 74.421875
+        },
+        "nextFocus": {
+          "tag": "A",
+          "href": "/contacts",
+          "after": true,
+          "blockedByFilter": false,
+          "scope": "footer"
+        }
+      },
+      {
+        "w": 390,
+        "lang": "en",
+        "motion": "no-preference",
+        "input": "tap",
+        "beforeTab": {
+          "id": "project-achievements",
+          "outline": "none",
+          "y": 74.421875
+        }
+      },
+      {
+        "w": 1440,
+        "lang": "ru",
+        "motion": "reduce",
+        "input": "Enter",
+        "beforeTab": {
+          "id": "project-achievements",
+          "outline": "solid",
+          "y": 85.921875
+        },
+        "nextFocus": {
+          "tag": "A",
+          "href": "/contacts",
+          "after": true,
+          "blockedByFilter": false,
+          "scope": "footer"
+        }
+      },
+      {
+        "w": 1440,
+        "lang": "ru",
+        "motion": "reduce",
+        "input": "click",
+        "beforeTab": {
+          "id": "project-achievements",
+          "outline": "none",
+          "y": 85.921875
+        }
+      },
+      {
+        "w": 1440,
+        "lang": "ru",
+        "motion": "no-preference",
+        "input": "Enter",
+        "beforeTab": {
+          "id": "project-achievements",
+          "outline": "solid",
+          "y": 85.921875
+        },
+        "nextFocus": {
+          "tag": "A",
+          "href": "/contacts",
+          "after": true,
+          "blockedByFilter": false,
+          "scope": "footer"
+        }
+      },
+      {
+        "w": 1440,
+        "lang": "ru",
+        "motion": "no-preference",
+        "input": "click",
+        "beforeTab": {
+          "id": "project-achievements",
+          "outline": "none",
+          "y": 85.921875
+        }
+      },
+      {
+        "w": 1440,
+        "lang": "en",
+        "motion": "reduce",
+        "input": "Enter",
+        "beforeTab": {
+          "id": "project-achievements",
+          "outline": "solid",
+          "y": 85.609375
+        },
+        "nextFocus": {
+          "tag": "A",
+          "href": "/contacts",
+          "after": true,
+          "blockedByFilter": false,
+          "scope": "footer"
+        }
+      },
+      {
+        "w": 1440,
+        "lang": "en",
+        "motion": "reduce",
+        "input": "click",
+        "beforeTab": {
+          "id": "project-achievements",
+          "outline": "none",
+          "y": 85.609375
+        }
+      },
+      {
+        "w": 1440,
+        "lang": "en",
+        "motion": "no-preference",
+        "input": "Enter",
+        "beforeTab": {
+          "id": "project-achievements",
+          "outline": "solid",
+          "y": 85.609375
+        },
+        "nextFocus": {
+          "tag": "A",
+          "href": "/contacts",
+          "after": true,
+          "blockedByFilter": false,
+          "scope": "footer"
+        }
+      },
+      {
+        "w": 1440,
+        "lang": "en",
+        "motion": "no-preference",
+        "input": "click",
+        "beforeTab": {
+          "id": "project-achievements",
+          "outline": "none",
+          "y": 85.609375
+        }
+      }
+    ]
+  },
+  "desktopComparison": [
+    {
+      "w": 1440,
+      "lang": "ru",
+      "layoutIdentical": true,
+      "mouse": true,
+      "keyboardFocus": true
+    },
+    {
+      "w": 1440,
+      "lang": "en",
+      "layoutIdentical": true,
+      "mouse": true,
+      "keyboardFocus": true
+    }
+  ],
+  "approvedHomepage": [
+    {
+      "w": 390,
+      "lang": "ru",
+      "approvedHero": true,
+      "interactiveNavigation": true
+    },
+    {
+      "w": 390,
+      "lang": "en",
+      "approvedHero": true,
+      "interactiveNavigation": true
+    },
+    {
+      "w": 1440,
+      "lang": "ru",
+      "approvedHero": true,
+      "interactiveNavigation": true
+    },
+    {
+      "w": 1440,
+      "lang": "en",
+      "approvedHero": true,
+      "interactiveNavigation": true
+    }
+  ],
+  "errors": []
+}
