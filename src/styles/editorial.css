@@ -456,4 +456,10 @@
     .entry-list-feed {
         grid-template-columns: 1fr;
     }
+
+    /* На телефоне показываем фото целиком, без обрезки */
+    .entry-list-feed .entry-image {
+        aspect-ratio: auto 4 / 5;
+        object-fit: contain;
+    }
 }

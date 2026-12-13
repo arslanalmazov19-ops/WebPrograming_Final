@@ -317,6 +317,14 @@
     aspect-ratio: 4 / 5;
 }
 
+/* На телефоне показываем фото достижений целиком, без обрезки */
+@media (width <= 560px) {
+    .home-preview-achievement :is(img, .media-placeholder-art) {
+        aspect-ratio: auto 4 / 5;
+        object-fit: contain;
+    }
+}
+
 .home-preview time {
     display: block;
     margin-bottom: 4px;
