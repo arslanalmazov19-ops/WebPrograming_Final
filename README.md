@@ -6,6 +6,12 @@
 
 This final web programming project introduces the Software Engineering program at Engineering College. It combines a program guide with a quiz and a browser-based terminal demonstration. The site is a responsive React single-page application with route navigation, local content, and Russian and English language options.
 
+## Release verification
+
+The [Netlify release](https://webprograming-final.netlify.app/) at `9e97be5` passed all seven Must scenarios in [SRS v3](docs/SRS.md) on 13 December 2026. Three cold mobile Lighthouse runs had a median LCP of 2.284 seconds. Overall acceptance is **PARTIAL** pending confirmation of publication permissions for identifiable photographs and partner logos. The [acceptance report](docs/acceptance.md) records all 16 requirements, accessibility limits, intermittent network failures and the robots.txt finding.
+
+[Development plan](docs/PLAN.md) · [Brand guide](docs/BRAND.md) · [Live style guide](https://webprograming-final.netlify.app/style-guide.html) · [Evidence](docs/evidence/README.md) · [Repository workflow](AGENTS.md)
+
 ## Team Members and Responsibilities
 
 The contributor labels below come from the repository history. The labels alone do not establish separate identities.
@@ -14,7 +20,7 @@ The contributor labels below come from the repository history. The labels alone 
 | --- | --- |
 | `arslan` | Application structure and routes, program and content pages, contact map, IT Challenge, SE Terminal, localization, and EMI integration. |
 | `F52` | Repository initialization, site redesign, and improvements to the interactive experience. |
-| Content partner workflow | Prepare verified records, approved photographs, and localized content through the [Content Guide](docs/content-guide.md). |
+| `amina` | Program content, photographs, factual verification and content translations. See the [content report](docs/content-report.md) and [content guide](docs/content-guide.md). |
 
 ## Main Features
 
@@ -156,6 +162,8 @@ The [skills guide](docs/skills.md) records the pinned sources, verified uses, an
 See the [earliest recoverable site](docs/naive.md) for the comparison with the current implementation and the [development log](docs/log.md) for documented corrections and their evidence.
 
 ## Screenshots
+
+See the [release screenshots](docs/acceptance.md#снимки-опубликованного-сайта) for the verified build. The examples below are earlier development captures.
 
 **Home on desktop**
 
