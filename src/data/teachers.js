@@ -20,10 +20,13 @@ export const teachers = [
         id: 'zhibek-alykulova',
         name: { ru: 'Жибек Эргешовна Алыкулова', en: 'Zhibek Ergeshovna Alykulova' },
         bio: {
-            ru: 'Завуч по воспитательной части.',
-            en: 'Deputy Head for Student Affairs.'
+            ru: 'Завуч по воспитательной части и эдвайзер команды Enactus E|C. Ведёт производственную практику.',
+            en: 'Deputy Head for Student Affairs and advisor of the Enactus E|C team. Teaches Industrial Internship.'
         },
-        subjects: { ru: [], en: [] }
+        subjects: {
+            ru: ['Производственная практика'],
+            en: ['Industrial Internship']
+        }
     },
     {
         id: 'diana-zhumataeva',
