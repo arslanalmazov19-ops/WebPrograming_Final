@@ -39,5 +39,25 @@ export const students = [
             width: 380,
             height: 285
         }
+    },
+    {
+        id: 'akmaral-amatova',
+        name: {
+            ru: 'Акмарал Аматова',
+            en: 'Akmaral Amatova'
+        },
+        bio: {
+            ru: 'Была ментором на хакатоне «Жаратман» и получила сертификат за менторство. Также имеет сертификат за участие в Physical AI.',
+            en: 'Mentored at the Zharatman hackathon and received a mentoring certificate. She also holds a certificate of participation in Physical AI.'
+        },
+        image: {
+            src: '/images/students/akmaral-amatova.webp',
+            alt: {
+                ru: 'Акмарал Аматова в белой футболке рядом с флагом Кыргызстана',
+                en: 'Akmaral Amatova in a white T-shirt next to the flag of Kyrgyzstan'
+            },
+            width: 620,
+            height: 465
+        }
     }
 ];
