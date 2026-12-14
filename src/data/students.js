@@ -19,5 +19,25 @@ export const students = [
             width: 577,
             height: 433
         }
+    },
+    {
+        id: 'ulukbek-aliev',
+        name: {
+            ru: 'Улукбек Алиев',
+            en: 'Ulukbek Aliev'
+        },
+        bio: {
+            ru: 'Староста третьего курса Software Engineering и капитан команды Enactus E|C. Основатель проекта AIVORA. Участвует в хакатонах, в том числе от Bakai, и в соревнованиях Enactus; на хакатоне получил награду Fintech Award. Активист колледжа.',
+            en: 'Group leader of the third-year Software Engineering students and captain of the Enactus E|C team. Founder of the AIVORA project. Takes part in hackathons, including those run by Bakai, and in Enactus competitions; won the Fintech Award at a hackathon. An active member of college life.'
+        },
+        image: {
+            src: '/images/students/ulukbek-aliev.webp',
+            alt: {
+                ru: 'Улукбек Алиев в чёрном костюме с бордовым галстуком',
+                en: 'Ulukbek Aliev in a black suit and a burgundy tie'
+            },
+            width: 380,
+            height: 285
+        }
     }
 ];
