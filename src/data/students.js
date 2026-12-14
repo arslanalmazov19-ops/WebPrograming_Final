@@ -59,5 +59,25 @@ export const students = [
             width: 620,
             height: 465
         }
+    },
+    {
+        id: 'askar-asylbekov',
+        name: {
+            ru: 'Аскар Асылбеков',
+            en: 'Askar Asylbekov'
+        },
+        bio: {
+            ru: '1 место на Techo Fest Hackathon 2026. Участие в Ethereum Hackathon 2025 и Ala-too hub 2026.',
+            en: '1st place at Techo Fest Hackathon 2026. Participation in Ethereum Hackathon 2025 and Ala-too hub 2026.'
+        },
+        image: {
+            src: '/images/students/askar-asylbekov.webp',
+            alt: {
+                ru: 'Аскар Асылбеков стоит спиной на берегу, раскинув руки',
+                en: 'Askar Asylbekov on the shore, seen from behind with arms outstretched'
+            },
+            width: 620,
+            height: 465
+        }
     }
 ];
