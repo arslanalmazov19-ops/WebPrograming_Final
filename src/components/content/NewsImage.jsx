@@ -4,13 +4,10 @@ import { Expand, X } from 'lucide-react';
 import { ContentImage } from './ContentLists';
 import '../../styles/news-images.css';
 
-const posterIds = new Set(['ai-open-lecture-2026']);
-
-export default function NewsImage({ id, image, title, cover = false }) {
+export default function NewsImage({ image, title, cover = false }) {
     const { t } = useTranslation();
     const trigger = useRef(null);
     const dialog = useRef(null);
-    const contained = cover || posterIds.has(id) || image.height > image.width;
     const frame = cover ? 'news-cover' : 'entry-image';
 
     function openImage() {
@@ -37,7 +34,7 @@ export default function NewsImage({ id, image, title, cover = false }) {
             <button
                 ref={trigger}
                 type="button"
-                className={frame + ' news-image-trigger' + (contained ? ' news-image-contained' : '')}
+                className={frame + ' news-image-trigger' + (cover ? ' news-image-contained' : '')}
                 aria-haspopup="dialog"
                 aria-label={t('news.openImage', { title })}
                 onClick={openImage}

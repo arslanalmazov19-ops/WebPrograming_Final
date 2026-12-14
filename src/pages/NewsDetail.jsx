@@ -25,7 +25,7 @@ export default function NewsDetail() {
                     {category ? <span>{t(category)}</span> : null}
                     <ContentDate date={article.date} />
                 </div>
-                {article.image ? <NewsImage id={id} image={article.image} title={article.title} cover /> : (
+                {article.image ? <NewsImage image={article.image} title={article.title} cover /> : (
                     <PhotoFeature kind="news" label="content.newsImage" />
                 )}
                 {article.paragraphs.map((paragraph, index) => <p key={index}>{paragraph}</p>)}

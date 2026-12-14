@@ -38,7 +38,8 @@ export const news = [
                 en: 'Poster for the open lecture “How to Turn Ideas into Products with AI”: speaker Zukhra Akylbek kyzy, December 8, 12:00, room 403'
             },
             width: 1000,
-            height: 1250
+            height: 1250,
+            position: 'center 52%'
         }
     },
     // Source: the college's Instagram post of 2026-11-26 (instagram.com/reel/DgMyGcqOR9y).
@@ -160,7 +161,8 @@ export const news = [
                 en: 'College students working as a team on laptops at the Zharatman 20.26 hackathon'
             },
             width: 759,
-            height: 1386
+            height: 1386,
+            position: 'center 42%'
         }
     },
     // Sources: https://college.edu.kg/news/icpc-2026 and the college's Student Day 2026 presentation (slides 5–8).
@@ -199,7 +201,8 @@ export const news = [
                 en: 'Team EC_CompetitivePromptEngineers holding certificates on stage at ICPC Kyrgyzstan 2026 beside the ceremony host'
             },
             width: 1200,
-            height: 1245
+            height: 1245,
+            position: 'center 60%'
         }
     }
 ];
