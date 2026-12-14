@@ -17,6 +17,15 @@ export const teachers = [
         }
     },
     {
+        id: 'zhibek-alykulova',
+        name: { ru: 'Жибек Эргешовна Алыкулова', en: 'Zhibek Ergeshovna Alykulova' },
+        bio: {
+            ru: 'Завуч по воспитательной части.',
+            en: 'Deputy Head for Student Affairs.'
+        },
+        subjects: { ru: [], en: [] }
+    },
+    {
         id: 'diana-zhumataeva',
         name: { ru: 'Диана Жуматаева', en: 'Diana Zhumataeva' },
         bio: {
